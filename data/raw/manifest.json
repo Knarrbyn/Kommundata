@@ -3509,5 +3509,45 @@
     "pdfUrl": "https://sammantradesportal.alingsas.se/committees/vard-och-omsorgsnamnden/mote-2020-01-27/protocol/protokoll-skapad-von-2020-02-06-115255pdf-28583?downloadMode=open",
     "relativePath": "data/raw/vard-och-omsorgsnamnden/2020-01-27/protokoll.pdf",
     "repo": "Knarrbyn/Kommundata-arkiv"
+  },
+  {
+    "pdfUrl": "https://sammantradesportal.alingsas.se/committees/barn-och-ungdomsnamnden/mote-2026-11-24/protocol/protokoll-skapad-bun-2026-11-25-133503pdf?downloadMode=open",
+    "relativePath": "data/raw/barn-och-ungdomsnamnden/2026-11-24/protokoll.pdf",
+    "repo": "Knarrbyn/Kommundata-arkiv"
+  },
+  {
+    "pdfUrl": "https://sammantradesportal.alingsas.se/committees/kommunstyrelsen/mote-2026-11-23/protocol/protokoll-ks-2026-11-23pdf?downloadMode=open",
+    "relativePath": "data/raw/kommunstyrelsen/2026-11-23/protokoll.pdf",
+    "repo": "Knarrbyn/Kommundata-arkiv"
+  },
+  {
+    "pdfUrl": "https://sammantradesportal.alingsas.se/committees/tekniska-namnden/mote-2026-11-23/protocol/protokoll-skapad-ten-2026-11-27-135730pdf?downloadMode=open",
+    "relativePath": "data/raw/tekniska-namnden/2026-11-23/protokoll.pdf",
+    "repo": "Knarrbyn/Kommundata-arkiv"
+  },
+  {
+    "pdfUrl": "https://sammantradesportal.alingsas.se/committees/samhallsbyggnadsnamnden/mote-2020-01-27/protocol/protokoll-sbn-2020-01-27pdf-56123?downloadMode=open",
+    "relativePath": "data/raw/samhallsbyggnadsnamnden/2020-01-27/protokoll.pdf",
+    "repo": "Knarrbyn/Kommundata-arkiv"
+  },
+  {
+    "pdfUrl": "https://sammantradesportal.alingsas.se/committees/socialnamnden/mote-2020-01-21/protocol/protokoll-sn-2020-01-21pdf?downloadMode=open",
+    "relativePath": "data/raw/socialnamnden/2020-01-21/protokoll.pdf",
+    "repo": "Knarrbyn/Kommundata-arkiv"
+  },
+  {
+    "pdfUrl": "https://sammantradesportal.alingsas.se/committees/kommunstyrelsen/mote-2019-12-30/protocol/protokoll-ks-den-30-december-2019pdf-64511?downloadMode=open",
+    "relativePath": "data/raw/kommunstyrelsen/2019-12-30/protokoll.pdf",
+    "repo": "Knarrbyn/Kommundata-arkiv"
+  },
+  {
+    "pdfUrl": "https://sammantradesportal.alingsas.se/committees/kultur-och-utbildningsnamnden/mote-2019-12-18/protocol/protokoll-skapad-kun-2019-12-20-104321pdf?downloadMode=open",
+    "relativePath": "data/raw/kultur-och-utbildningsnamnden/2019-12-18/protokoll.pdf",
+    "repo": "Knarrbyn/Kommundata-arkiv"
+  },
+  {
+    "pdfUrl": "https://sammantradesportal.alingsas.se/committees/socialnamnden/mote-2019-12-17/protocol/protokoll-sn-allmanna-arenden-2019-12-17pdf-28751?downloadMode=open",
+    "relativePath": "data/raw/socialnamnden/2019-12-17/protokoll.pdf",
+    "repo": "Knarrbyn/Kommundata-arkiv"
   }
 ]

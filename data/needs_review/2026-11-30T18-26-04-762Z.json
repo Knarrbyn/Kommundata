@@ -1,0 +1,470 @@
+[
+  {
+    "arende": {
+      "title": "Utbetalning av partistöd 2027",
+      "initiativ_typ": "styrelseforslag",
+      "initiators": [],
+      "category": "demokrati",
+      "status": "pågående",
+      "diarienummer": "2026.015 KS",
+      "steps": [
+        {
+          "step_id": "ks-172-beslut",
+          "instance": "kommunstyrelsen",
+          "type": "beslut",
+          "date": "2026-11-23",
+          "quote": "Partistöd för 2027 utbetalas utifrån \"Regler för partistöd i Alingsås kommun\"",
+          "decision": "bifall",
+          "voting": null,
+          "reservations": [],
+          "protocol_anteckning": [],
+          "source": {
+            "protocol_ref": "§172 KOMMUNSTYRELSEN 2026-11-23",
+            "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunstyrelsen/mote-2026-11-23/protocol/protokoll-ks-2026-11-23pdf?downloadMode=open"
+          }
+        }
+      ]
+    },
+    "passed": false,
+    "checks": [
+      {
+        "step_id": "ks-172-beslut",
+        "field": "quote",
+        "quote": "Partistöd för 2027 utbetalas utifrån \"Regler för partistöd i Alingsås kommun\"",
+        "passed": false,
+        "reason": "KUNDE INTE ÅTERFINNAS ordagrant i källdokumentet — needs_review.json, publiceras EJ (R2)"
+      }
+    ]
+  },
+  {
+    "arende": {
+      "title": "Motion gällande att utreda och stärka insatserna inom det kommunala aktivitetsansvaret - Camilla Stensson (S) med flera",
+      "initiativ_typ": "motion",
+      "initiators": [
+        {
+          "name": "Camilla Stensson",
+          "party": "s"
+        },
+        {
+          "name": "Anton César",
+          "party": "s"
+        },
+        {
+          "name": "Anita Hedén Unosson",
+          "party": "s"
+        }
+      ],
+      "category": "barn-utbildning",
+      "status": "pågående",
+      "diarienummer": "2026.182 KS",
+      "steps": [
+        {
+          "step_id": "ks-173-motion-inlamnad",
+          "instance": "kommunfullmaktige",
+          "type": "motion_inlamnad",
+          "date": "2026-03-25",
+          "quote": "Camilla Stensson (S), Anton César (S) och Anita Hedén Unosson (S) har den 25 mars 2026 lämnat in en motion gällande att utreda och stärka insatserna inom det kommunala aktivitetsansvaret.",
+          "decision": null,
+          "voting": null,
+          "reservations": [],
+          "protocol_anteckning": [],
+          "source": {
+            "protocol_ref": "§173 KOMMUNSTYRELSEN 2026-11-23",
+            "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunstyrelsen/mote-2026-11-23/protocol/protokoll-ks-2026-11-23pdf?downloadMode=open"
+          }
+        },
+        {
+          "step_id": "ks-173-kf-remiss",
+          "instance": "kommunfullmaktige",
+          "type": "beslut",
+          "date": "2026-03-25",
+          "quote": "Kommunfullmäktige beslutade den 25 mars 2026 § 74 att lämna motionen till kommunstyrelsen för beredning.",
+          "decision": null,
+          "voting": null,
+          "reservations": [],
+          "protocol_anteckning": [],
+          "source": {
+            "protocol_ref": "§173 KOMMUNSTYRELSEN 2026-11-23",
+            "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunstyrelsen/mote-2026-11-23/protocol/protokoll-ks-2026-11-23pdf?downloadMode=open"
+          }
+        },
+        {
+          "step_id": "ks-173-kun-yttrande",
+          "instance": "kultur-och-utbildningsnamnden",
+          "type": "namndyttrande",
+          "date": "2026-06-17",
+          "quote": "Kultur- och utbildningsnämnden beslutade den 17 juni 2026, § 70, att tillstyrka motionen.",
+          "decision": "tillstyrker",
+          "voting": null,
+          "reservations": [],
+          "protocol_anteckning": [],
+          "source": {
+            "protocol_ref": "§173 KOMMUNSTYRELSEN 2026-11-23",
+            "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunstyrelsen/mote-2026-11-23/protocol/protokoll-ks-2026-11-23pdf?downloadMode=open"
+          }
+        },
+        {
+          "step_id": "ks-173-ks-beslut",
+          "instance": "kommunstyrelsen",
+          "type": "beslut",
+          "date": "2026-11-23",
+          "quote": "Kommunledningskontoret bedömer att motionens förslag bör utredas vidare och föreslår därför att motionen ska bifallas.",
+          "decision": "bifall",
+          "voting": null,
+          "reservations": [],
+          "protocol_anteckning": [],
+          "source": {
+            "protocol_ref": "§173 KOMMUNSTYRELSEN 2026-11-23",
+            "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunstyrelsen/mote-2026-11-23/protocol/protokoll-ks-2026-11-23pdf?downloadMode=open"
+          }
+        }
+      ]
+    },
+    "passed": false,
+    "checks": [
+      {
+        "step_id": "ks-173-motion-inlamnad",
+        "field": "quote",
+        "quote": "Camilla Stensson (S), Anton César (S) och Anita Hedén Unosson (S) har den 25 mars 2026 lämnat in en motion gällande att utreda och stärka insatserna inom det kommunala aktivitetsansvaret.",
+        "passed": true,
+        "reason": "Citat verifierat ordagrant mot källdokumentet"
+      },
+      {
+        "step_id": "ks-173-kf-remiss",
+        "field": "quote",
+        "quote": "Kommunfullmäktige beslutade den 25 mars 2026 § 74 att lämna motionen till kommunstyrelsen för beredning.",
+        "passed": true,
+        "reason": "Citat verifierat ordagrant mot källdokumentet"
+      },
+      {
+        "step_id": "ks-173-kun-yttrande",
+        "field": "quote",
+        "quote": "Kultur- och utbildningsnämnden beslutade den 17 juni 2026, § 70, att tillstyrka motionen.",
+        "passed": true,
+        "reason": "Citat verifierat ordagrant mot källdokumentet"
+      },
+      {
+        "step_id": "ks-173-ks-beslut",
+        "field": "quote",
+        "quote": "Kommunledningskontoret bedömer att motionens förslag bör utredas vidare och föreslår därför att motionen ska bifallas.",
+        "passed": false,
+        "reason": "KUNDE INTE ÅTERFINNAS ordagrant i källdokumentet — needs_review.json, publiceras EJ (R2)"
+      }
+    ]
+  },
+  {
+    "arende": {
+      "title": "Motion gällande att ta tillvara EPA-ungdomars engagemang i Alingsås - Marcus Wallin (V)",
+      "initiativ_typ": "motion",
+      "initiators": [
+        {
+          "name": "Marcus Wallin",
+          "party": "v"
+        }
+      ],
+      "category": "vård-omsorg",
+      "status": "pågående",
+      "diarienummer": "2026.233 KS",
+      "steps": [
+        {
+          "step_id": "ks-174-motion-inlamnad",
+          "instance": "kommunfullmaktige",
+          "type": "motion_inlamnad",
+          "date": "2026-05-06",
+          "quote": "Marcus Wallin (V) har i en motion till kommunfullmäktige den 6 maj 2026 lämnat in en motion om att tillvarata EPA-ungdomars engagemang i Alingsås.",
+          "decision": null,
+          "voting": null,
+          "reservations": [],
+          "protocol_anteckning": [],
+          "source": {
+            "protocol_ref": "§174 KOMMUNSTYRELSEN 2026-11-23",
+            "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunstyrelsen/mote-2026-11-23/protocol/protokoll-ks-2026-11-23pdf?downloadMode=open"
+          }
+        },
+        {
+          "step_id": "ks-174-kf-remiss",
+          "instance": "kommunfullmaktige",
+          "type": "beslut",
+          "date": "2026-05-06",
+          "quote": "Kommunfullmäktige beslutade den 6 maj 2026, § 98 att lämna motionen till kommunstyrelsen för beredning.",
+          "decision": null,
+          "voting": null,
+          "reservations": [],
+          "protocol_anteckning": [],
+          "source": {
+            "protocol_ref": "§174 KOMMUNSTYRELSEN 2026-11-23",
+            "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunstyrelsen/mote-2026-11-23/protocol/protokoll-ks-2026-11-23pdf?downloadMode=open"
+          }
+        },
+        {
+          "step_id": "ks-174-von-yttrande",
+          "instance": "vard-och-omsorgsnamnden",
+          "type": "namndyttrande",
+          "date": "2026-09-21",
+          "quote": "Vård- och omsorgsnämnden har den 21 september 2026, § 61 besvarat motionen. Vård- och omsorgsnämnden har beslutat att tillstyrka motionen om att ta tillvara EPA-ungdomars engagemang i Alingsås.",
+          "decision": "tillstyrker",
+          "voting": null,
+          "reservations": [],
+          "protocol_anteckning": [],
+          "source": {
+            "protocol_ref": "§174 KOMMUNSTYRELSEN 2026-11-23",
+            "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunstyrelsen/mote-2026-11-23/protocol/protokoll-ks-2026-11-23pdf?downloadMode=open"
+          }
+        },
+        {
+          "step_id": "ks-174-ks-beslut",
+          "instance": "kommunstyrelsen",
+          "type": "beslut",
+          "date": "2026-11-23",
+          "quote": "Kommunledningskontoret föreslår att motionen ska bifallas.",
+          "decision": "bifall",
+          "voting": null,
+          "reservations": [],
+          "protocol_anteckning": [],
+          "source": {
+            "protocol_ref": "§174 KOMMUNSTYRELSEN 2026-11-23",
+            "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunstyrelsen/mote-2026-11-23/protocol/protokoll-ks-2026-11-23pdf?downloadMode=open"
+          }
+        }
+      ]
+    },
+    "passed": false,
+    "checks": [
+      {
+        "step_id": "ks-174-motion-inlamnad",
+        "field": "quote",
+        "quote": "Marcus Wallin (V) har i en motion till kommunfullmäktige den 6 maj 2026 lämnat in en motion om att tillvarata EPA-ungdomars engagemang i Alingsås.",
+        "passed": true,
+        "reason": "Citat verifierat ordagrant mot källdokumentet"
+      },
+      {
+        "step_id": "ks-174-kf-remiss",
+        "field": "quote",
+        "quote": "Kommunfullmäktige beslutade den 6 maj 2026, § 98 att lämna motionen till kommunstyrelsen för beredning.",
+        "passed": true,
+        "reason": "Citat verifierat ordagrant mot källdokumentet"
+      },
+      {
+        "step_id": "ks-174-von-yttrande",
+        "field": "quote",
+        "quote": "Vård- och omsorgsnämnden har den 21 september 2026, § 61 besvarat motionen. Vård- och omsorgsnämnden har beslutat att tillstyrka motionen om att ta tillvara EPA-ungdomars engagemang i Alingsås.",
+        "passed": false,
+        "reason": "KUNDE INTE ÅTERFINNAS ordagrant i källdokumentet — needs_review.json, publiceras EJ (R2)"
+      },
+      {
+        "step_id": "ks-174-ks-beslut",
+        "field": "quote",
+        "quote": "Kommunledningskontoret föreslår att motionen ska bifallas.",
+        "passed": true,
+        "reason": "Citat verifierat ordagrant mot källdokumentet"
+      }
+    ]
+  },
+  {
+    "arende": {
+      "title": "Uppföljning gällande byggnation av läktare, Alströmervallen",
+      "initiativ_typ": "styrelseforslag",
+      "initiators": [],
+      "category": "övrigt",
+      "status": "avgjort",
+      "diarienummer": "2026.489 KS",
+      "steps": [
+        {
+          "step_id": "ks-191-beslut",
+          "instance": "kommunstyrelsen",
+          "type": "beslut",
+          "date": "2026-11-23",
+          "quote": "1. Kommunstyrelsen beslutar att avbryta projektet byggnation av läktare, Alströmervallen. 2. Kommunstyrelsen beslutar vidare att genomföra en ny förstudie med syfte att utreda möjligheter att tillgodose Alströmergymnasiets och föreningarnas behov utan att framtida utbyggnad av Alströmervallen förhindras. 3. Kommunstyrelsen beslutar även att uppdra åt samhällsbyggnadsförvaltningen att upprätta en strukturplan för området.",
+          "decision": "bifall",
+          "voting": null,
+          "reservations": [],
+          "protocol_anteckning": [
+            {
+              "parties": [
+                "l"
+              ],
+              "quote": "Utöver beslutet att avbryta projektet byggnation av läktare vid Alströmervallen är kommunstyrelsens beslut framför allt inriktat på att kortsiktigt hantera konsekvenserna av att detta."
+            }
+          ],
+          "source": {
+            "protocol_ref": "§191 KOMMUNSTYRELSEN 2026-11-23",
+            "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunstyrelsen/mote-2026-11-23/protocol/protokoll-ks-2026-11-23pdf?downloadMode=open"
+          }
+        }
+      ]
+    },
+    "passed": false,
+    "checks": [
+      {
+        "step_id": "ks-191-beslut",
+        "field": "quote",
+        "quote": "1. Kommunstyrelsen beslutar att avbryta projektet byggnation av läktare, Alströmervallen. 2. Kommunstyrelsen beslutar vidare att genomföra en ny förstudie med syfte att utreda möjligheter att tillgodose Alströmergymnasiets och föreningarnas behov utan att framtida utbyggnad av Alströmervallen förhindras. 3. Kommunstyrelsen beslutar även att uppdra åt samhällsbyggnadsförvaltningen att upprätta en strukturplan för området.",
+        "passed": false,
+        "reason": "Citat överskrider 40 ord (51 ord) — se spec §4.2 R2"
+      },
+      {
+        "step_id": "ks-191-beslut",
+        "field": "protocol_anteckning[l]",
+        "quote": "Utöver beslutet att avbryta projektet byggnation av läktare vid Alströmervallen är kommunstyrelsens beslut framför allt inriktat på att kortsiktigt hantera konsekvenserna av att detta.",
+        "passed": true,
+        "reason": "Citat verifierat ordagrant mot källdokumentet"
+      }
+    ]
+  },
+  {
+    "arende": {
+      "title": "Investeringsbidrag för driving range och tillbyggnader - Alingsås Golfklubb",
+      "initiativ_typ": "styrelseforslag",
+      "initiators": [],
+      "category": "övrigt",
+      "status": "avgjort",
+      "diarienummer": "2026.405 KS",
+      "steps": [
+        {
+          "step_id": "ks-192-beslut",
+          "instance": "kommunstyrelsen",
+          "type": "beslut",
+          "date": "2026-11-23",
+          "quote": "Föreningen Alingsås Golfklubb (org.nr. 864000-7160) beviljas ett investeringsbidrag om maximalt hälften av föreningens totala utgift för den investering som detta ärende avser, men maximalt 3,0 miljoner kronor, under förutsättning att föreningen ensamt eller tillsammans med andra medfinansiärer bidrar till fullständig finansiering.",
+          "decision": "bifall",
+          "voting": null,
+          "reservations": [],
+          "protocol_anteckning": [
+            {
+              "parties": [
+                "kd"
+              ],
+              "quote": "Vi i Kristdemokraterna är glada över att kommunstyrelsen har beviljat ansökan och att sökanden därmed får möjlighet att fortsätta utveckla sin verksamhet."
+            }
+          ],
+          "source": {
+            "protocol_ref": "§192 KOMMUNSTYRELSEN 2026-11-23",
+            "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunstyrelsen/mote-2026-11-23/protocol/protokoll-ks-2026-11-23pdf?downloadMode=open"
+          }
+        }
+      ]
+    },
+    "passed": false,
+    "checks": [
+      {
+        "step_id": "ks-192-beslut",
+        "field": "quote",
+        "quote": "Föreningen Alingsås Golfklubb (org.nr. 864000-7160) beviljas ett investeringsbidrag om maximalt hälften av föreningens totala utgift för den investering som detta ärende avser, men maximalt 3,0 miljoner kronor, under förutsättning att föreningen ensamt eller tillsammans med andra medfinansiärer bidrar till fullständig finansiering.",
+        "passed": false,
+        "reason": "Citat överskrider 40 ord (41 ord) — se spec §4.2 R2"
+      },
+      {
+        "step_id": "ks-192-beslut",
+        "field": "protocol_anteckning[kd]",
+        "quote": "Vi i Kristdemokraterna är glada över att kommunstyrelsen har beviljat ansökan och att sökanden därmed får möjlighet att fortsätta utveckla sin verksamhet.",
+        "passed": true,
+        "reason": "Citat verifierat ordagrant mot källdokumentet"
+      }
+    ]
+  },
+  {
+    "arende": {
+      "title": "Anmälda initiativärenden",
+      "initiativ_typ": "initiativarende",
+      "initiators": [
+        {
+          "name": "Anton César",
+          "party": "s"
+        },
+        {
+          "name": "Jens Christian Berlin",
+          "party": "l"
+        }
+      ],
+      "category": "övrigt",
+      "status": "pågående",
+      "diarienummer": null,
+      "steps": [
+        {
+          "step_id": "ks-199-anmalan",
+          "instance": "kommunstyrelsen",
+          "type": "initiativarende_vackt",
+          "date": "2026-11-23",
+          "quote": "Anton César (S) har inkommit med ett initiativärende gällande omprövning av planärende Kristina 4. Jens Christian Berlin (L) har inkommit med ett initiativärende gällande sevidering av regler för flaggning",
+          "decision": null,
+          "voting": null,
+          "reservations": [],
+          "protocol_anteckning": [],
+          "source": {
+            "protocol_ref": "§199 KOMMUNSTYRELSEN 2026-11-23",
+            "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunstyrelsen/mote-2026-11-23/protocol/protokoll-ks-2026-11-23pdf?downloadMode=open"
+          }
+        },
+        {
+          "step_id": "ks-199-beslut",
+          "instance": "kommunstyrelsen",
+          "type": "beslut",
+          "date": "2026-11-23",
+          "quote": "Initiativärendena tas emot och listas till kommande sammanträde i kommunstyrelsen.",
+          "decision": null,
+          "voting": null,
+          "reservations": [],
+          "protocol_anteckning": [],
+          "source": {
+            "protocol_ref": "§199 KOMMUNSTYRELSEN 2026-11-23",
+            "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunstyrelsen/mote-2026-11-23/protocol/protokoll-ks-2026-11-23pdf?downloadMode=open"
+          }
+        }
+      ]
+    },
+    "passed": false,
+    "checks": [
+      {
+        "step_id": "ks-199-anmalan",
+        "field": "quote",
+        "quote": "Anton César (S) har inkommit med ett initiativärende gällande omprövning av planärende Kristina 4. Jens Christian Berlin (L) har inkommit med ett initiativärende gällande sevidering av regler för flaggning",
+        "passed": false,
+        "reason": "KUNDE INTE ÅTERFINNAS ordagrant i källdokumentet — needs_review.json, publiceras EJ (R2)"
+      },
+      {
+        "step_id": "ks-199-beslut",
+        "field": "quote",
+        "quote": "Initiativärendena tas emot och listas till kommande sammanträde i kommunstyrelsen.",
+        "passed": true,
+        "reason": "Citat verifierat ordagrant mot källdokumentet"
+      }
+    ]
+  },
+  {
+    "arende": {
+      "title": "Gymnasiestudier på svenska skolor utomlands",
+      "initiativ_typ": "styrelseforslag",
+      "initiators": [],
+      "category": "barn-utbildning",
+      "status": "avgjort",
+      "diarienummer": "2019.389 KUN",
+      "steps": [
+        {
+          "step_id": "kun-157-beslut",
+          "instance": "kultur-och-utbildningsnamnden",
+          "type": "beslut",
+          "date": "2019-12-18",
+          "quote": "Kultur- och utbildningsnämnden beslutar att endast ersätta utlandsskolor som står under Skolinspektionens tillsyn och som följs upp av Skolverket. Den ersättning som utgår ska inte överstiga det belopp som beslutas om avseende interkommunala ersättningar inom Göteborgsregionens kommunalförbund.",
+          "decision": "bifall",
+          "voting": null,
+          "reservations": [],
+          "protocol_anteckning": [],
+          "source": {
+            "protocol_ref": "§157 KULTUR-OCH-UTBILDNINGSNAMNDEN 2019-12-18",
+            "pdf_url": "https://sammantradesportal.alingsas.se/committees/kultur-och-utbildningsnamnden/mote-2019-12-18/protocol/protokoll-skapad-kun-2019-12-20-104321pdf?downloadMode=open"
+          }
+        }
+      ]
+    },
+    "passed": false,
+    "checks": [
+      {
+        "step_id": "kun-157-beslut",
+        "field": "quote",
+        "quote": "Kultur- och utbildningsnämnden beslutar att endast ersätta utlandsskolor som står under Skolinspektionens tillsyn och som följs upp av Skolverket. Den ersättning som utgår ska inte överstiga det belopp som beslutas om avseende interkommunala ersättningar inom Göteborgsregionens kommunalförbund.",
+        "passed": false,
+        "reason": "KUNDE INTE ÅTERFINNAS ordagrant i källdokumentet — needs_review.json, publiceras EJ (R2)"
+      }
+    ]
+  }
+]
