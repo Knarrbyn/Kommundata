@@ -1,0 +1,519 @@
+[
+  {
+    "arende": {
+      "title": "Utbetalning av partistöd 2027",
+      "initiativ_typ": "styrelseforslag",
+      "initiators": [],
+      "category": "demokrati",
+      "status": "avgjort",
+      "diarienummer": "2026.015 KS",
+      "steps": [
+        {
+          "step_id": "ks-226-beredning",
+          "instance": "kommunstyrelsen",
+          "type": "beredning",
+          "date": "2026-11-23",
+          "quote": "Kommunstyrelsen har den 23 november 2026, § 172 behandlat ärendet.",
+          "decision": null,
+          "voting": null,
+          "reservations": [],
+          "protocol_anteckning": [],
+          "source": {
+            "protocol_ref": "§226 KOMMUNFULLMAKTIGE 2026-12-09",
+            "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunfullmaktige/mote-2026-12-09/protocol/protokoll-skapad-kf-2026-12-21-093039pdf?downloadMode=open"
+          }
+        },
+        {
+          "step_id": "kf-226-beslut",
+          "instance": "kommunfullmaktige",
+          "type": "beslut",
+          "date": "2026-12-09",
+          "quote": "Partistöd för 2027 utbetalas utifrån \"Regler för partistöd i Alingsås kommun\" enligt följande: • Socialdemokraterna 473 600 kronor • Moderaterna 384 800 kronor • Sverigedemokraterna 266 400 kronor • Vänsterpartiet 207 200 kronor • Kristdemokraterna 207 200 kronor • Centerpartiet 177 600 kronor • Miljöpartiet 148 000 kronor • Liberalerna 118 400 kronor",
+          "decision": "bifall",
+          "voting": null,
+          "reservations": [],
+          "protocol_anteckning": [],
+          "source": {
+            "protocol_ref": "§226 KOMMUNFULLMAKTIGE 2026-12-09",
+            "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunfullmaktige/mote-2026-12-09/protocol/protokoll-skapad-kf-2026-12-21-093039pdf?downloadMode=open"
+          }
+        }
+      ]
+    },
+    "passed": false,
+    "checks": [
+      {
+        "step_id": "ks-226-beredning",
+        "field": "quote",
+        "quote": "Kommunstyrelsen har den 23 november 2026, § 172 behandlat ärendet.",
+        "passed": true,
+        "reason": "Citat verifierat ordagrant mot källdokumentet"
+      },
+      {
+        "step_id": "kf-226-beslut",
+        "field": "quote",
+        "quote": "Partistöd för 2027 utbetalas utifrån \"Regler för partistöd i Alingsås kommun\" enligt följande: • Socialdemokraterna 473 600 kronor • Moderaterna 384 800 kronor • Sverigedemokraterna 266 400 kronor • Vänsterpartiet 207 200 kronor • Kristdemokraterna 207 200 kronor • Centerpartiet 177 600 kronor • Miljöpartiet 148 000 kronor • Liberalerna 118 400 kronor",
+        "passed": false,
+        "reason": "Citat överskrider 40 ord (53 ord) — se spec §4.2 R2"
+      }
+    ]
+  },
+  {
+    "arende": {
+      "title": "Motion gällande att ta tillvara EPA-ungdomars engagemang i Alingsås - Marcus Wallin (V)",
+      "initiativ_typ": "motion",
+      "initiators": [
+        {
+          "name": "Marcus Wallin",
+          "party": "v"
+        }
+      ],
+      "category": "vård-omsorg",
+      "status": "avgjort",
+      "diarienummer": "2026.233 KS",
+      "steps": [
+        {
+          "step_id": "kf-241-motion-inlamnad",
+          "instance": "kommunfullmaktige",
+          "type": "motion_inlamnad",
+          "date": "2026-05-06",
+          "quote": "Marcus Wallin (V) har i en motion till kommunfullmäktige den 6 maj 2026 lämnat in en motion om att tillvarata EPA-ungdomars engagemang i Alingsås.",
+          "decision": null,
+          "voting": null,
+          "reservations": [],
+          "protocol_anteckning": [],
+          "source": {
+            "protocol_ref": "§241 KOMMUNFULLMAKTIGE 2026-12-09",
+            "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunfullmaktige/mote-2026-12-09/protocol/protokoll-skapad-kf-2026-12-21-093039pdf?downloadMode=open"
+          }
+        },
+        {
+          "step_id": "von-241-yttrande",
+          "instance": "vard-och-omsorgsnamnden",
+          "type": "namndyttrande",
+          "date": "2026-09-21",
+          "quote": "Vård- och omsorgsnämnden har den 21 september 2026, § 61 besvarat motionen. Vård- och omsorgsnämnden har beslutat att tillstyrka motionen om att ta tillvara EPA-ungdomars engagemang i Alingsås.",
+          "decision": "tillstyrker",
+          "voting": null,
+          "reservations": [],
+          "protocol_anteckning": [],
+          "source": {
+            "protocol_ref": "§241 KOMMUNFULLMAKTIGE 2026-12-09",
+            "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunfullmaktige/mote-2026-12-09/protocol/protokoll-skapad-kf-2026-12-21-093039pdf?downloadMode=open"
+          }
+        },
+        {
+          "step_id": "ks-241-beredning",
+          "instance": "kommunstyrelsen",
+          "type": "beredning",
+          "date": "2026-11-23",
+          "quote": "Kommunstyrelsen har den 23 november 2026, § 174 behandlat ärendet.",
+          "decision": null,
+          "voting": null,
+          "reservations": [],
+          "protocol_anteckning": [],
+          "source": {
+            "protocol_ref": "§241 KOMMUNFULLMAKTIGE 2026-12-09",
+            "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunfullmaktige/mote-2026-12-09/protocol/protokoll-skapad-kf-2026-12-21-093039pdf?downloadMode=open"
+          }
+        },
+        {
+          "step_id": "kf-241-beslut",
+          "instance": "kommunfullmaktige",
+          "type": "beslut",
+          "date": "2026-12-09",
+          "quote": "Motionen bifalls.",
+          "decision": "bifall",
+          "voting": null,
+          "reservations": [],
+          "protocol_anteckning": [],
+          "source": {
+            "protocol_ref": "§241 KOMMUNFULLMAKTIGE 2026-12-09",
+            "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunfullmaktige/mote-2026-12-09/protocol/protokoll-skapad-kf-2026-12-21-093039pdf?downloadMode=open"
+          }
+        }
+      ]
+    },
+    "passed": false,
+    "checks": [
+      {
+        "step_id": "kf-241-motion-inlamnad",
+        "field": "quote",
+        "quote": "Marcus Wallin (V) har i en motion till kommunfullmäktige den 6 maj 2026 lämnat in en motion om att tillvarata EPA-ungdomars engagemang i Alingsås.",
+        "passed": true,
+        "reason": "Citat verifierat ordagrant mot källdokumentet"
+      },
+      {
+        "step_id": "von-241-yttrande",
+        "field": "quote",
+        "quote": "Vård- och omsorgsnämnden har den 21 september 2026, § 61 besvarat motionen. Vård- och omsorgsnämnden har beslutat att tillstyrka motionen om att ta tillvara EPA-ungdomars engagemang i Alingsås.",
+        "passed": false,
+        "reason": "KUNDE INTE ÅTERFINNAS ordagrant i källdokumentet — needs_review.json, publiceras EJ (R2)"
+      },
+      {
+        "step_id": "ks-241-beredning",
+        "field": "quote",
+        "quote": "Kommunstyrelsen har den 23 november 2026, § 174 behandlat ärendet.",
+        "passed": true,
+        "reason": "Citat verifierat ordagrant mot källdokumentet"
+      },
+      {
+        "step_id": "kf-241-beslut",
+        "field": "quote",
+        "quote": "Motionen bifalls.",
+        "passed": true,
+        "reason": "Citat verifierat ordagrant mot källdokumentet"
+      }
+    ]
+  },
+  {
+    "arende": {
+      "title": "Budget 2020-2022 Barn-och ungdomsnämnden",
+      "initiativ_typ": "styrelseforslag",
+      "initiators": [],
+      "category": "ekonomi",
+      "status": "avgjort",
+      "diarienummer": "2019.395 BUN",
+      "steps": [
+        {
+          "step_id": "bun-116-beslut",
+          "instance": "barn-och-ungdomsnamnden",
+          "type": "beslut",
+          "date": "2019-12-17",
+          "quote": "Barn- och ungdomsnämnden fastställer följande delar i Budget 2020-2022: Internkontrollplan Omedelbar åtgärd Mål och nyckeltal Resultaträkning Satsningar 2020 Åtgärder och förutsättningar Elev- och omsorgspeng kommunal verksamhet 2020 Elev- och omsorgspeng fristående verksamhet 2020 Övrig resursfördelning Investeringsbudget",
+          "decision": "bifall",
+          "voting": {
+            "recorded": false,
+            "note": "Röstfördelning ej redovisad i protokollet"
+          },
+          "reservations": [
+            {
+              "parties": [
+                "v"
+              ],
+              "quote": "Beatrice Scherberg (V) reserverar sig mot beslutet."
+            }
+          ],
+          "protocol_anteckning": [
+            {
+              "parties": [
+                "v"
+              ],
+              "quote": "Vänsterpartiet ser med stor oro på budgeten som har beslutats om idag på nämndmötet. Vi ser allvarligt på de risker som som förvaltningen lägger fram, bland annat angående risker och utmaningar som kvarstår med att upprätthålla kvalitet och måluppfyllelse inom nämndens samtliga verksamheter."
+            },
+            {
+              "parties": [
+                "s"
+              ],
+              "quote": "Under budgetberedningen för barn- och ungdomsnämnden reagerade vi socialdemokrater starkt mot ett av de första utkasten till budget och särskilt mot förslaget att helt ta bort den kommunala öppna förskolan samt upphöra med verksamheten Nattugglan - barnomsorg på obekväm arbetstid."
+            }
+          ],
+          "source": {
+            "protocol_ref": "§116 BARN-OCH-UNGDOMSNAMNDEN 2019-12-17",
+            "pdf_url": "https://sammantradesportal.alingsas.se/committees/barn-och-ungdomsnamnden/mote-2019-12-17/protocol/protokoll-skapad-bun-2019-12-19-151254pdf-61807?downloadMode=open"
+          }
+        }
+      ]
+    },
+    "passed": false,
+    "checks": [
+      {
+        "step_id": "bun-116-beslut",
+        "field": "quote",
+        "quote": "Barn- och ungdomsnämnden fastställer följande delar i Budget 2020-2022: Internkontrollplan Omedelbar åtgärd Mål och nyckeltal Resultaträkning Satsningar 2020 Åtgärder och förutsättningar Elev- och omsorgspeng kommunal verksamhet 2020 Elev- och omsorgspeng fristående verksamhet 2020 Övrig resursfördelning Investeringsbudget",
+        "passed": false,
+        "reason": "KUNDE INTE ÅTERFINNAS ordagrant i källdokumentet — needs_review.json, publiceras EJ (R2)"
+      },
+      {
+        "step_id": "bun-116-beslut",
+        "field": "reservation[v]",
+        "quote": "Beatrice Scherberg (V) reserverar sig mot beslutet.",
+        "passed": true,
+        "reason": "Citat verifierat ordagrant mot källdokumentet"
+      },
+      {
+        "step_id": "bun-116-beslut",
+        "field": "protocol_anteckning[v]",
+        "quote": "Vänsterpartiet ser med stor oro på budgeten som har beslutats om idag på nämndmötet. Vi ser allvarligt på de risker som som förvaltningen lägger fram, bland annat angående risker och utmaningar som kvarstår med att upprätthålla kvalitet och måluppfyllelse inom nämndens samtliga verksamheter.",
+        "passed": true,
+        "reason": "Citat verifierat ordagrant mot källdokumentet"
+      },
+      {
+        "step_id": "bun-116-beslut",
+        "field": "protocol_anteckning[s]",
+        "quote": "Under budgetberedningen för barn- och ungdomsnämnden reagerade vi socialdemokrater starkt mot ett av de första utkasten till budget och särskilt mot förslaget att helt ta bort den kommunala öppna förskolan samt upphöra med verksamheten Nattugglan - barnomsorg på obekväm arbetstid.",
+        "passed": true,
+        "reason": "Citat verifierat ordagrant mot källdokumentet"
+      }
+    ]
+  },
+  {
+    "arende": {
+      "title": "Svar på motion - Levandegör kommunens parker - Camilla Stensson (S), Leif Hansson (S) och Simon Waern (S)",
+      "initiativ_typ": "motion",
+      "initiators": [
+        {
+          "name": "Camilla Stensson",
+          "party": "s"
+        },
+        {
+          "name": "Leif Hansson",
+          "party": "s"
+        },
+        {
+          "name": "Simon Waern",
+          "party": "s"
+        }
+      ],
+      "category": "övrigt",
+      "status": "pågående",
+      "diarienummer": "2019.396 KS",
+      "steps": [
+        {
+          "step_id": "ks-223-motion-inlamnad",
+          "instance": "kommunfullmaktige",
+          "type": "motion_inlamnad",
+          "date": "2019-05-29",
+          "quote": "Camilla Stensson (S), Leif Hansson (S) och Simon Waern (S) har till kommunfullmäktige den 29 maj 2019 § 109 lämnat en motion om att levandegöra kommunens parker.",
+          "decision": null,
+          "voting": null,
+          "reservations": [],
+          "protocol_anteckning": [],
+          "source": {
+            "protocol_ref": "§223 KOMMUNSTYRELSEN 2019-12-09",
+            "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunstyrelsen/mote-2019-12-09/protocol/protokoll-for-ks-den-9-december-2019pdf-49349?downloadMode=open"
+          }
+        },
+        {
+          "step_id": "ks-223-namndyttrande",
+          "instance": "kommunstyrelsen",
+          "type": "namndyttrande",
+          "date": "2019-12-09",
+          "quote": "Kultur- och utbildningsnämnden behandlade ärendet den 24 september 2019, § 10, med beslutet att motionen tillstyrks, förutsatt att extra medel tillkommer uppdraget om utökade aktiviteter i parkerna. Kommunledningskontoret föreslår att motionen ska bifallas.",
+          "decision": "tillstyrker",
+          "voting": null,
+          "reservations": [],
+          "protocol_anteckning": [],
+          "source": {
+            "protocol_ref": "§223 KOMMUNSTYRELSEN 2019-12-09",
+            "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunstyrelsen/mote-2019-12-09/protocol/protokoll-for-ks-den-9-december-2019pdf-49349?downloadMode=open"
+          }
+        },
+        {
+          "step_id": "ks-223-beslut",
+          "instance": "kommunstyrelsen",
+          "type": "beslut",
+          "date": "2019-12-09",
+          "quote": "Kommunledningskontorets yttrande antas som kommunstyrelsens eget. Kommunstyrelsens förslag till kommunfullmäktige för beslut: Motionen bifalls.",
+          "decision": "bifall",
+          "voting": {
+            "recorded": false,
+            "note": "Röstfördelning ej redovisad i protokollet"
+          },
+          "reservations": [],
+          "protocol_anteckning": [],
+          "source": {
+            "protocol_ref": "§223 KOMMUNSTYRELSEN 2019-12-09",
+            "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunstyrelsen/mote-2019-12-09/protocol/protokoll-for-ks-den-9-december-2019pdf-49349?downloadMode=open"
+          }
+        }
+      ]
+    },
+    "passed": false,
+    "checks": [
+      {
+        "step_id": "ks-223-motion-inlamnad",
+        "field": "quote",
+        "quote": "Camilla Stensson (S), Leif Hansson (S) och Simon Waern (S) har till kommunfullmäktige den 29 maj 2019 § 109 lämnat en motion om att levandegöra kommunens parker.",
+        "passed": true,
+        "reason": "Citat verifierat ordagrant mot källdokumentet"
+      },
+      {
+        "step_id": "ks-223-namndyttrande",
+        "field": "quote",
+        "quote": "Kultur- och utbildningsnämnden behandlade ärendet den 24 september 2019, § 10, med beslutet att motionen tillstyrks, förutsatt att extra medel tillkommer uppdraget om utökade aktiviteter i parkerna. Kommunledningskontoret föreslår att motionen ska bifallas.",
+        "passed": false,
+        "reason": "KUNDE INTE ÅTERFINNAS ordagrant i källdokumentet — needs_review.json, publiceras EJ (R2)"
+      },
+      {
+        "step_id": "ks-223-beslut",
+        "field": "quote",
+        "quote": "Kommunledningskontorets yttrande antas som kommunstyrelsens eget. Kommunstyrelsens förslag till kommunfullmäktige för beslut: Motionen bifalls.",
+        "passed": true,
+        "reason": "Citat verifierat ordagrant mot källdokumentet"
+      }
+    ]
+  },
+  {
+    "arende": {
+      "title": "Partistöd 2020",
+      "initiativ_typ": "styrelseforslag",
+      "initiators": [],
+      "category": "ekonomi",
+      "status": "avgjort",
+      "diarienummer": "2019.696 KS",
+      "steps": [
+        {
+          "step_id": "ks-beredning-217",
+          "instance": "kommunstyrelsen",
+          "type": "beredning",
+          "date": "2019-11-11",
+          "quote": "Kommunstyrelsen har den 11 november 2019, § 193 och lämnat följande förslag till kommunfullmäktige för beslut:",
+          "decision": null,
+          "voting": null,
+          "reservations": [],
+          "protocol_anteckning": [],
+          "source": {
+            "protocol_ref": "§217 KOMMUNFULLMAKTIGE 2019-11-27",
+            "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunfullmaktige/mote-2019-11-27/protocol/protokoll-for-kf-den-27-november-2019pdf-85448?downloadMode=open"
+          }
+        },
+        {
+          "step_id": "kf-beslut-217",
+          "instance": "kommunfullmaktige",
+          "type": "beslut",
+          "date": "2019-11-27",
+          "quote": "Partistöd för 2020 utbetalas enligt Regler för partistöd i Alingsås kommun; Centerpartiet 190 200 kr Kristdemokraterna 142 300 kr Liberalerna 190 200 kr Miljöpartiet 118 350 kr Moderaterna 238 100 kr Socialdemokraterna 381 800 kr Sverigedemokraterna 190 200 kr Vänsterpartiet 142 300 kr",
+          "decision": "bifall",
+          "voting": {
+            "recorded": false,
+            "note": "Röstfördelning ej redovisad i protokollet"
+          },
+          "reservations": [
+            {
+              "parties": [
+                "sd"
+              ],
+              "quote": "Boris Pettersson (SD) reserverar sig till förmån för eget förslag."
+            }
+          ],
+          "protocol_anteckning": [],
+          "source": {
+            "protocol_ref": "§217 KOMMUNFULLMAKTIGE 2019-11-27",
+            "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunfullmaktige/mote-2019-11-27/protocol/protokoll-for-kf-den-27-november-2019pdf-85448?downloadMode=open"
+          }
+        }
+      ]
+    },
+    "passed": false,
+    "checks": [
+      {
+        "step_id": "ks-beredning-217",
+        "field": "quote",
+        "quote": "Kommunstyrelsen har den 11 november 2019, § 193 och lämnat följande förslag till kommunfullmäktige för beslut:",
+        "passed": true,
+        "reason": "Citat verifierat ordagrant mot källdokumentet"
+      },
+      {
+        "step_id": "kf-beslut-217",
+        "field": "quote",
+        "quote": "Partistöd för 2020 utbetalas enligt Regler för partistöd i Alingsås kommun; Centerpartiet 190 200 kr Kristdemokraterna 142 300 kr Liberalerna 190 200 kr Miljöpartiet 118 350 kr Moderaterna 238 100 kr Socialdemokraterna 381 800 kr Sverigedemokraterna 190 200 kr Vänsterpartiet 142 300 kr",
+        "passed": false,
+        "reason": "Citat överskrider 40 ord (43 ord) — se spec §4.2 R2"
+      },
+      {
+        "step_id": "kf-beslut-217",
+        "field": "reservation[sd]",
+        "quote": "Boris Pettersson (SD) reserverar sig till förmån för eget förslag.",
+        "passed": true,
+        "reason": "Citat verifierat ordagrant mot källdokumentet"
+      }
+    ]
+  },
+  {
+    "arende": {
+      "title": "Riktlinjer pension för anställda i Alingsås kommun",
+      "initiativ_typ": "styrelseforslag",
+      "initiators": [],
+      "category": "övrigt",
+      "status": "avgjort",
+      "diarienummer": "2019.640 KS",
+      "steps": [
+        {
+          "step_id": "ks-beredning-219",
+          "instance": "kommunstyrelsen",
+          "type": "beredning",
+          "date": "2019-11-11",
+          "quote": "Kommunstyrelsen har den 11 november 2019, § 196 behandlat ärendet och för egen del beslutat att under förutsättning av att kommunfullmäktige beslutar att upphäva nuvarande riktlinjer för pension, anta riktlinjer pension för anställda i Alingsås kommun.",
+          "decision": null,
+          "voting": null,
+          "reservations": [],
+          "protocol_anteckning": [],
+          "source": {
+            "protocol_ref": "§219 KOMMUNFULLMAKTIGE 2019-11-27",
+            "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunfullmaktige/mote-2019-11-27/protocol/protokoll-for-kf-den-27-november-2019pdf-85448?downloadMode=open"
+          }
+        },
+        {
+          "step_id": "kf-beslut-219",
+          "instance": "kommunfullmaktige",
+          "type": "beslut",
+          "date": "2019-11-27",
+          "quote": "1. Nuvarande riktlinjer för pension upphävs. 2. Kommunstyrelsens reglemente § 14 ändras så att det framgår att bestämmelser för förtroendevaldas pension hanteras i \"Ersättningar för förtroendevalda\" samt att bestämmelserna för anställda framgår av \"Riktlinjer för pension för anställda\".",
+          "decision": "bifall",
+          "voting": null,
+          "reservations": [],
+          "protocol_anteckning": [],
+          "source": {
+            "protocol_ref": "§219 KOMMUNFULLMAKTIGE 2019-11-27",
+            "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunfullmaktige/mote-2019-11-27/protocol/protokoll-for-kf-den-27-november-2019pdf-85448?downloadMode=open"
+          }
+        }
+      ]
+    },
+    "passed": false,
+    "checks": [
+      {
+        "step_id": "ks-beredning-219",
+        "field": "quote",
+        "quote": "Kommunstyrelsen har den 11 november 2019, § 196 behandlat ärendet och för egen del beslutat att under förutsättning av att kommunfullmäktige beslutar att upphäva nuvarande riktlinjer för pension, anta riktlinjer pension för anställda i Alingsås kommun.",
+        "passed": true,
+        "reason": "Citat verifierat ordagrant mot källdokumentet"
+      },
+      {
+        "step_id": "kf-beslut-219",
+        "field": "quote",
+        "quote": "1. Nuvarande riktlinjer för pension upphävs. 2. Kommunstyrelsens reglemente § 14 ändras så att det framgår att bestämmelser för förtroendevaldas pension hanteras i \"Ersättningar för förtroendevalda\" samt att bestämmelserna för anställda framgår av \"Riktlinjer för pension för anställda\".",
+        "passed": false,
+        "reason": "KUNDE INTE ÅTERFINNAS ordagrant i källdokumentet — needs_review.json, publiceras EJ (R2)"
+      }
+    ]
+  },
+  {
+    "arende": {
+      "title": "Uppdrag: Scenarier framtida organisation inkl konsekvensanalyser",
+      "initiativ_typ": "styrelseforslag",
+      "initiators": [],
+      "category": "barn-utbildning",
+      "status": "avgjort",
+      "diarienummer": "2012.335 BUN",
+      "steps": [
+        {
+          "step_id": "bun-106-beslut",
+          "instance": "barn-och-ungdomsnamnden",
+          "type": "beslut",
+          "date": "2019-11-26",
+          "quote": "Barn- och ungdomsnämnden tar del av delrapporteringen av det påbörjade arbetet med vision för framtida skolorganisation, se bilaga. Som en fortsättning av arbetet med vision för framtida skolorganisation ges förvaltningen i uppdrag att ta fram förslag till framtida skolorganisation i respektive delområde",
+          "decision": "bifall",
+          "voting": null,
+          "reservations": [],
+          "protocol_anteckning": [],
+          "source": {
+            "protocol_ref": "§106 BARN-OCH-UNGDOMSNAMNDEN 2019-11-26",
+            "pdf_url": "https://sammantradesportal.alingsas.se/committees/barn-och-ungdomsnamnden/mote-2019-11-26/protocol/protokoll-skapad-bun-2019-11-26-185618pdf-60828?downloadMode=open"
+          }
+        }
+      ]
+    },
+    "passed": false,
+    "checks": [
+      {
+        "step_id": "bun-106-beslut",
+        "field": "quote",
+        "quote": "Barn- och ungdomsnämnden tar del av delrapporteringen av det påbörjade arbetet med vision för framtida skolorganisation, se bilaga. Som en fortsättning av arbetet med vision för framtida skolorganisation ges förvaltningen i uppdrag att ta fram förslag till framtida skolorganisation i respektive delområde",
+        "passed": false,
+        "reason": "Citat överskrider 40 ord (42 ord) — se spec §4.2 R2"
+      }
+    ]
+  }
+]
