@@ -157838,5 +157838,3221 @@
       }
     ],
     "title": "Delegationsbeslut 2019"
+  },
+  {
+    "category": "infrastruktur",
+    "diarienummer": "2019.422 KS",
+    "id": "a-2019-0116",
+    "initiativ_typ": "styrelseforslag",
+    "initiators": [],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "avgjort",
+    "steps": [
+      {
+        "date": "2019-11-25",
+        "decision": "bifall",
+        "instance": "kommunstyrelsen",
+        "protocol_anteckning": [],
+        "quote": "Trafikverkets förslag till avtal om utökning av Alingsås kommuns väghållningsansvar vid före detta Vardsjöns rastplats för aktuell väg som ligger inom Alingsås kommuns väghållningsområde godkänns. Kommundirektören får i uppdrag att underteckna avtalet med Trafikverket.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/kommunstyrelsen/2019-11-25/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunstyrelsen/mote-2019-11-25/protocol/protokoll-ks-25-nov-2020pdf-89780?downloadMode=open",
+          "protocol_ref": "§200 KOMMUNSTYRELSEN 2019-11-25"
+        },
+        "step_id": "ks-200-beslut",
+        "type": "beslut",
+        "voting": null
+      }
+    ],
+    "title": "Övertagande av väghållningsansvar vid Vardsjön"
+  },
+  {
+    "_link_flag": "Möjlig dubblett av a-2019-0082 (titel-likhet 0.90) — ej auto-sammanslagen",
+    "category": "ekonomi",
+    "diarienummer": "2019.707 KS",
+    "id": "a-2019-0117",
+    "initiativ_typ": "styrelseforslag",
+    "initiators": [],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "avgjort",
+    "steps": [
+      {
+        "date": "2019-11-25",
+        "decision": "bifall",
+        "instance": "kommunstyrelsen",
+        "protocol_anteckning": [],
+        "quote": "Taxa för offentlig kontroll inom livsmedelslagstiftningen godkänns och börjar gälla den 14 december 2019.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/kommunstyrelsen/2019-11-25/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunstyrelsen/mote-2019-11-25/protocol/protokoll-ks-25-nov-2020pdf-89780?downloadMode=open",
+          "protocol_ref": "§201 KOMMUNSTYRELSEN 2019-11-25"
+        },
+        "step_id": "ks-201-beslut",
+        "type": "beslut",
+        "voting": null
+      }
+    ],
+    "title": "Förslag till taxa för avgifter inom livsmedelslagstiftningen (E 2019-2035)"
+  },
+  {
+    "_link_flag": "Möjlig dubblett av a-2019-0083 (titel-likhet 1.00) — ej auto-sammanslagen",
+    "category": "miljö-klimat",
+    "diarienummer": "2019.717 KS",
+    "id": "a-2019-0118",
+    "initiativ_typ": "styrelseforslag",
+    "initiators": [],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "avgjort",
+    "steps": [
+      {
+        "date": "2019-11-25",
+        "decision": "bifall",
+        "instance": "kommunstyrelsen",
+        "protocol_anteckning": [],
+        "quote": "Samhällsbyggnadsnämndens förslag till renhållningstaxa 2020 med förtydliganden som framgår i kommunledningskontorets yttrande godkänns och träder i kraft 1 januari 2020.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/kommunstyrelsen/2019-11-25/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunstyrelsen/mote-2019-11-25/protocol/protokoll-ks-25-nov-2020pdf-89780?downloadMode=open",
+          "protocol_ref": "§202 KOMMUNSTYRELSEN 2019-11-25"
+        },
+        "step_id": "ks-202-beslut",
+        "type": "beslut",
+        "voting": null
+      }
+    ],
+    "title": "Förslag till ny renhållningstaxa 2020"
+  },
+  {
+    "_link_flag": "Möjlig dubblett av a-2019-0084 (titel-likhet 1.00) — ej auto-sammanslagen",
+    "category": "ekonomi",
+    "diarienummer": "2019.718 KS",
+    "id": "a-2019-0119",
+    "initiativ_typ": "styrelseforslag",
+    "initiators": [],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "avgjort",
+    "steps": [
+      {
+        "date": "2019-11-25",
+        "decision": "bifall",
+        "instance": "kommunstyrelsen",
+        "protocol_anteckning": [],
+        "quote": "Samhällsbyggnadsnämndens förslag till ny brukningstaxa för VA med förtydliganden som framgår i kommunledningskontorets yttrande godkänns och börjar gälla från den 1 januari 2020.",
+        "reservations": [
+          {
+            "parties": [
+              "sd"
+            ],
+            "quote": "Boris Jernskiegg (SD) reserverar sig till förmån för eget förslag."
+          }
+        ],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/kommunstyrelsen/2019-11-25/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunstyrelsen/mote-2019-11-25/protocol/protokoll-ks-25-nov-2020pdf-89780?downloadMode=open",
+          "protocol_ref": "§203 KOMMUNSTYRELSEN 2019-11-25"
+        },
+        "step_id": "ks-203-beslut",
+        "type": "beslut",
+        "voting": {
+          "note": "Röstfördelning ej redovisad i protokollet",
+          "recorded": false
+        }
+      }
+    ],
+    "title": "Förslag till ny brukningstaxa för VA 2020"
+  },
+  {
+    "_link_flag": "Möjlig dubblett av a-2019-0085 (titel-likhet 1.00) — ej auto-sammanslagen",
+    "category": "övrigt",
+    "diarienummer": "2019.697 KS",
+    "id": "a-2019-0120",
+    "initiativ_typ": "styrelseforslag",
+    "initiators": [],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "avgjort",
+    "steps": [
+      {
+        "date": "2019-11-25",
+        "decision": "bifall",
+        "instance": "kommunstyrelsen",
+        "protocol_anteckning": [],
+        "quote": "Informationssäkerhetspolicy Alingsås kommun antas.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/kommunstyrelsen/2019-11-25/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunstyrelsen/mote-2019-11-25/protocol/protokoll-ks-25-nov-2020pdf-89780?downloadMode=open",
+          "protocol_ref": "§204 KOMMUNSTYRELSEN 2019-11-25"
+        },
+        "step_id": "ks-204-beslut",
+        "type": "beslut",
+        "voting": null
+      }
+    ],
+    "title": "Informationssäkerhetspolicy Alingsås Kommun"
+  },
+  {
+    "_link_flag": "Möjlig dubblett av a-2026-0435 (titel-likhet 0.63) — ej auto-sammanslagen",
+    "category": "demokrati",
+    "diarienummer": "2019.618 KS",
+    "id": "a-2019-0121",
+    "initiativ_typ": "styrelseforslag",
+    "initiators": [],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "avgjort",
+    "steps": [
+      {
+        "date": "2019-11-25",
+        "decision": "bifall",
+        "instance": "kommunstyrelsen",
+        "protocol_anteckning": [],
+        "quote": "Reviderade reglementen för kommunstyrelsen och krisledningsnämnden antas.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/kommunstyrelsen/2019-11-25/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunstyrelsen/mote-2019-11-25/protocol/protokoll-ks-25-nov-2020pdf-89780?downloadMode=open",
+          "protocol_ref": "§205 KOMMUNSTYRELSEN 2019-11-25"
+        },
+        "step_id": "ks-205-beslut",
+        "type": "beslut",
+        "voting": null
+      }
+    ],
+    "title": "Revidering av reglementen för kommunstyrelsen och krisledningsnämnden"
+  },
+  {
+    "_link_flag": "Möjlig dubblett av a-2020-0630 (titel-likhet 0.78) — ej auto-sammanslagen",
+    "category": "övrigt",
+    "diarienummer": "2019.135 KS",
+    "id": "a-2019-0122",
+    "initiativ_typ": "styrelseforslag",
+    "initiators": [],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "avgjort",
+    "steps": [
+      {
+        "date": "2019-11-25",
+        "decision": "bifall",
+        "instance": "kommunstyrelsen",
+        "protocol_anteckning": [],
+        "quote": "Förslag till riktlinjer för styrande dokument i Alingsås kommun fastställs med följande ändring: Under rubriken \"4. Uppföljning\", sid 12 i dokument: Ny lydelse: Riktlinjer för styrande dokument i Alingsås kommun ska aktualiseras varje mandatperiod och revideras vid behov.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/kommunstyrelsen/2019-11-25/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunstyrelsen/mote-2019-11-25/protocol/protokoll-ks-25-nov-2020pdf-89780?downloadMode=open",
+          "protocol_ref": "§206 KOMMUNSTYRELSEN 2019-11-25"
+        },
+        "step_id": "ks-206-beslut",
+        "type": "beslut",
+        "voting": null
+      }
+    ],
+    "title": "Riktlinjer för styrande dokument i Alingsås kommun"
+  },
+  {
+    "category": "infrastruktur",
+    "diarienummer": "2019.556 KS",
+    "id": "a-2019-0123",
+    "initiativ_typ": "styrelseforslag",
+    "initiators": [],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "avgjort",
+    "steps": [
+      {
+        "date": "2019-11-25",
+        "decision": "bifall",
+        "instance": "kommunstyrelsen",
+        "protocol_anteckning": [],
+        "quote": "1. Förslag till planprioritering 2019-2020 godkänns. 2. Revidering av fastställd planprioritering ändras från att beslutas en gång per kvartal eller vid behov till att beslutas en gång per år eller vid behov.",
+        "reservations": [
+          {
+            "parties": [
+              "mp"
+            ],
+            "quote": "Anna Hansson (MP) reserverar sig till förmån för eget förslag."
+          }
+        ],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/kommunstyrelsen/2019-11-25/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunstyrelsen/mote-2019-11-25/protocol/protokoll-ks-25-nov-2020pdf-89780?downloadMode=open",
+          "protocol_ref": "§207 KOMMUNSTYRELSEN 2019-11-25"
+        },
+        "step_id": "ks-207-beslut",
+        "type": "beslut",
+        "voting": {
+          "note": "Röstfördelning ej redovisad i protokollet",
+          "recorded": false
+        }
+      }
+    ],
+    "title": "Planprioritering 2019-2020"
+  },
+  {
+    "category": "infrastruktur",
+    "diarienummer": "2018.396 KS",
+    "id": "a-2018-0002",
+    "initiativ_typ": "initiativarende",
+    "initiators": [
+      {
+        "name": "Anita Brodén",
+        "party": "l"
+      }
+    ],
+    "mandatperioder": [
+      "2014-2018",
+      "2018-2022"
+    ],
+    "status": "avgjort",
+    "steps": [
+      {
+        "date": "2018-06-13",
+        "decision": null,
+        "instance": "kommunstyrelsen",
+        "protocol_anteckning": [],
+        "quote": "Vid Kommunstyrelsens arbetsutskotts sammanträde den 13 juni 2018 lämnade Anita Brodén (L) förslag om att ta fram planprogram samt en samlad detaljplan över stationsområdet",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/kommunstyrelsen/2019-11-25/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunstyrelsen/mote-2019-11-25/protocol/protokoll-ks-25-nov-2020pdf-89780?downloadMode=open",
+          "protocol_ref": "§208 KOMMUNSTYRELSEN 2019-11-25"
+        },
+        "step_id": "ks-208-vackt",
+        "type": "initiativarende_vackt",
+        "voting": null
+      },
+      {
+        "date": "2019-11-25",
+        "decision": "besvarad",
+        "instance": "kommunstyrelsen",
+        "protocol_anteckning": [],
+        "quote": "Förslaget om att ta fram planprogram samt detaljplan över stationsområdet är hanterat i och med beslut om planprioritering 2019-2020.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/kommunstyrelsen/2019-11-25/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunstyrelsen/mote-2019-11-25/protocol/protokoll-ks-25-nov-2020pdf-89780?downloadMode=open",
+          "protocol_ref": "§208 KOMMUNSTYRELSEN 2019-11-25"
+        },
+        "step_id": "ks-208-beslut",
+        "type": "beslut",
+        "voting": null
+      }
+    ],
+    "title": "Förslag till kommunstyrelsen - Uppdrag att ta fram ett planprogram samt detaljplan över stationsområdet - Anita Brodén (L)"
+  },
+  {
+    "category": "demokrati",
+    "diarienummer": "2019.692 KS",
+    "id": "a-2019-0124",
+    "initiativ_typ": "initiativarende",
+    "initiators": [
+      {
+        "name": "Anna Hansson",
+        "party": "mp"
+      }
+    ],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "avgjort",
+    "steps": [
+      {
+        "date": "2019-10-14",
+        "decision": null,
+        "instance": "kommunstyrelsen",
+        "protocol_anteckning": [],
+        "quote": "Anna Hansson (MP) lämnade vid kommunstyrelsen sammanträde den 14 oktober 2019, § 189 förslaget att kommunstyrelsen ska ha dialogmöten med de olika avdelningarna inom den egna verksamheten vid minst två tillfällen per år.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/kommunstyrelsen/2019-11-25/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunstyrelsen/mote-2019-11-25/protocol/protokoll-ks-25-nov-2020pdf-89780?downloadMode=open",
+          "protocol_ref": "§209 KOMMUNSTYRELSEN 2019-11-25"
+        },
+        "step_id": "ks-209-vackt",
+        "type": "initiativarende_vackt",
+        "voting": null
+      },
+      {
+        "date": "2019-11-25",
+        "decision": "bifall",
+        "instance": "kommunstyrelsen",
+        "protocol_anteckning": [],
+        "quote": "Dialogmöten införs med samtliga avdelningar på kommunledningskontoret i samband med delårs- och årsbokslut.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/kommunstyrelsen/2019-11-25/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunstyrelsen/mote-2019-11-25/protocol/protokoll-ks-25-nov-2020pdf-89780?downloadMode=open",
+          "protocol_ref": "§209 KOMMUNSTYRELSEN 2019-11-25"
+        },
+        "step_id": "ks-209-beslut",
+        "type": "beslut",
+        "voting": null
+      }
+    ],
+    "title": "Förslag till kommunstyrelsen - Dialog om kommunstyrelsens egna verksamhet - Anna Hansson (MP)"
+  },
+  {
+    "_link_flag": "Möjlig dubblett av a-2020-0111 (titel-likhet 1.00) — ej auto-sammanslagen",
+    "category": "demokrati",
+    "diarienummer": "2019.092 KS",
+    "id": "a-2019-0125",
+    "initiativ_typ": "styrelseforslag",
+    "initiators": [],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "avgjort",
+    "steps": [
+      {
+        "date": "2019-11-25",
+        "decision": "bifall",
+        "instance": "kommunstyrelsen",
+        "protocol_anteckning": [],
+        "quote": "Redovisning av obesvarade förslag till kommunstyrelsen godkänns.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/kommunstyrelsen/2019-11-25/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunstyrelsen/mote-2019-11-25/protocol/protokoll-ks-25-nov-2020pdf-89780?downloadMode=open",
+          "protocol_ref": "§210 KOMMUNSTYRELSEN 2019-11-25"
+        },
+        "step_id": "ks-210-beslut",
+        "type": "beslut",
+        "voting": null
+      }
+    ],
+    "title": "Redovisning av obesvarade förslag till kommunstyrelsen"
+  },
+  {
+    "_link_flag": "Möjlig dubblett av a-2019-0095 (titel-likhet 0.71) — ej auto-sammanslagen",
+    "category": "ekonomi",
+    "diarienummer": "2019.176 KS",
+    "id": "a-2019-0126",
+    "initiativ_typ": "styrelseforslag",
+    "initiators": [],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "avgjort",
+    "steps": [
+      {
+        "date": "2019-11-25",
+        "decision": "bifall",
+        "instance": "kommunstyrelsen",
+        "protocol_anteckning": [],
+        "quote": "Kommunstyrelsens uppföljning per september och prognos per helår godkänns.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/kommunstyrelsen/2019-11-25/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunstyrelsen/mote-2019-11-25/protocol/protokoll-ks-25-nov-2020pdf-89780?downloadMode=open",
+          "protocol_ref": "§211 KOMMUNSTYRELSEN 2019-11-25"
+        },
+        "step_id": "ks-211-beslut",
+        "type": "beslut",
+        "voting": null
+      }
+    ],
+    "title": "Månadsuppföljning 2019 kommunstyrelsen, september"
+  },
+  {
+    "_link_flag": "Möjlig dubblett av a-2019-0097 (titel-likhet 0.78) — ej auto-sammanslagen",
+    "category": "ekonomi",
+    "diarienummer": "2019.175 KS",
+    "id": "a-2019-0127",
+    "initiativ_typ": "styrelseforslag",
+    "initiators": [],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "avgjort",
+    "steps": [
+      {
+        "date": "2019-11-25",
+        "decision": "bifall",
+        "instance": "kommunstyrelsen",
+        "protocol_anteckning": [],
+        "quote": "1. Driftuppföljning för september och prognos om -30,0 mnkr för kommunens nämnder godkänns. 2. De nämnder som prognosticerar underskott ska verka för en ekonomi i balans till nästkommande år.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/kommunstyrelsen/2019-11-25/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunstyrelsen/mote-2019-11-25/protocol/protokoll-ks-25-nov-2020pdf-89780?downloadMode=open",
+          "protocol_ref": "§212 KOMMUNSTYRELSEN 2019-11-25"
+        },
+        "step_id": "ks-212-beslut",
+        "type": "beslut",
+        "voting": null
+      }
+    ],
+    "title": "Månadsuppföljning 2019 Alingsås kommun, september"
+  },
+  {
+    "_link_flag": "Möjlig dubblett av a-2020-0686 (titel-likhet 0.67) — ej auto-sammanslagen",
+    "category": "ekonomi",
+    "diarienummer": "2019.010 KS",
+    "id": "a-2019-0128",
+    "initiativ_typ": "styrelseforslag",
+    "initiators": [],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "avgjort",
+    "steps": [
+      {
+        "date": "2019-11-25",
+        "decision": "bifall",
+        "instance": "kommunstyrelsen",
+        "protocol_anteckning": [],
+        "quote": "Kommunstyrelsen godkänner månadsrapportering för finanshantering september och oktober.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/kommunstyrelsen/2019-11-25/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunstyrelsen/mote-2019-11-25/protocol/protokoll-ks-25-nov-2020pdf-89780?downloadMode=open",
+          "protocol_ref": "§213 KOMMUNSTYRELSEN 2019-11-25"
+        },
+        "step_id": "ks-213-beslut",
+        "type": "beslut",
+        "voting": null
+      }
+    ],
+    "title": "Månadsrapport finanshantering 2019, september och oktober"
+  },
+  {
+    "category": "demokrati",
+    "diarienummer": "2019.130 KS",
+    "id": "a-2019-0129",
+    "initiativ_typ": "styrelseforslag",
+    "initiators": [],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "pågående",
+    "steps": [
+      {
+        "date": "2019-11-25",
+        "decision": null,
+        "instance": "kommunstyrelsen",
+        "protocol_anteckning": [
+          {
+            "parties": [
+              "sd"
+            ],
+            "quote": "SD Alingsås emotsätter sig ett råd för mänskliga rättigheter då dessa frågor styrs till stor del av regler och förordningar samt Agenda 2030 m m. Att inrätta och bekosta ett råd bestående av icke förtroendevalda, att tillsammans med tjänstemän och politiker, beakta något vi redan har regler för är slöseri med skattemedel"
+          }
+        ],
+        "quote": "Ärendet återremitteras.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/kommunstyrelsen/2019-11-25/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunstyrelsen/mote-2019-11-25/protocol/protokoll-ks-25-nov-2020pdf-89780?downloadMode=open",
+          "protocol_ref": "§214 KOMMUNSTYRELSEN 2019-11-25"
+        },
+        "step_id": "ks-214-beslut",
+        "type": "beslut",
+        "voting": {
+          "note": "Röstfördelning ej redovisad i protokollet",
+          "recorded": false
+        }
+      }
+    ],
+    "title": "Råd för mänskliga rättigheter, förslag"
+  },
+  {
+    "_link_flag": "Möjlig dubblett av a-2022-0438 (titel-likhet 0.75) — ej auto-sammanslagen",
+    "category": "övrigt",
+    "diarienummer": "2019.673 KS",
+    "id": "a-2019-0130",
+    "initiativ_typ": "styrelseforslag",
+    "initiators": [],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "avgjort",
+    "steps": [
+      {
+        "date": "2019-11-25",
+        "decision": "bifall",
+        "instance": "kommunstyrelsen",
+        "protocol_anteckning": [],
+        "quote": "1. Uppföljning av Handlingsplan Digital målbild Alingsås kommun – öppen och smart godkänns. 2. En uppdaterad Handlingsplan Digital målbild Alingsås kommun – öppen och smart tas fram för 2020-2022. Handlingsplanen fastställs senast den 31 mars 2020.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/kommunstyrelsen/2019-11-25/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunstyrelsen/mote-2019-11-25/protocol/protokoll-ks-25-nov-2020pdf-89780?downloadMode=open",
+          "protocol_ref": "§215 KOMMUNSTYRELSEN 2019-11-25"
+        },
+        "step_id": "ks-215-beslut",
+        "type": "beslut",
+        "voting": null
+      }
+    ],
+    "title": "Uppföljning av handlingsplan Digital Målbild för Alingsås kommun - öppen och smart"
+  },
+  {
+    "category": "barn-utbildning",
+    "diarienummer": "2019.444 KS",
+    "id": "a-2019-0131",
+    "initiativ_typ": "styrelseforslag",
+    "initiators": [],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "avgjort",
+    "steps": [
+      {
+        "date": "2019-11-25",
+        "decision": "bifall",
+        "instance": "kommunstyrelsen",
+        "protocol_anteckning": [],
+        "quote": "1. Förslag till markanvisningsavtal med AB Alingsåshem på del av Ingared 5:114 godkänns. 2. Kommundirektören bemyndigas att underteckna markanvisningsavtal för del av Ingared 5:114.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/kommunstyrelsen/2019-11-25/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunstyrelsen/mote-2019-11-25/protocol/protokoll-ks-25-nov-2020pdf-89780?downloadMode=open",
+          "protocol_ref": "§216 KOMMUNSTYRELSEN 2019-11-25"
+        },
+        "step_id": "ks-216-beslut",
+        "type": "beslut",
+        "voting": null
+      }
+    ],
+    "title": "Markanvisning avseende del av Ingared 5:114"
+  },
+  {
+    "category": "ekonomi",
+    "diarienummer": "2019.620 KS",
+    "id": "a-2019-0132",
+    "initiativ_typ": "styrelseforslag",
+    "initiators": [],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "avgjort",
+    "steps": [
+      {
+        "date": "2019-11-25",
+        "decision": "bifall",
+        "instance": "kommunstyrelsen",
+        "protocol_anteckning": [],
+        "quote": "1. Området vid Krangatan 3 ska säljas via anbudsförfarande och fastighetsmäklare. 2. Tillväxt- och exploateringschefen får i uppdrag att underteckna köpehandlingar för försäljning av området vid Krangatan 3.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/kommunstyrelsen/2019-11-25/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunstyrelsen/mote-2019-11-25/protocol/protokoll-ks-25-nov-2020pdf-89780?downloadMode=open",
+          "protocol_ref": "§217 KOMMUNSTYRELSEN 2019-11-25"
+        },
+        "step_id": "ks-217-beslut",
+        "type": "beslut",
+        "voting": null
+      }
+    ],
+    "title": "Försäljning av Krangatan 3"
+  },
+  {
+    "category": "barn-utbildning",
+    "diarienummer": "2019.378 KUN",
+    "id": "a-2019-0133",
+    "initiativ_typ": "styrelseforslag",
+    "initiators": [],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "avgjort",
+    "steps": [
+      {
+        "date": "2019-11-20",
+        "decision": null,
+        "instance": "kultur-och-utbildningsnamnden",
+        "protocol_anteckning": [],
+        "quote": "Kultur- och utbildningsnämnden lägger informationen till handlingarna.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/kultur-och-utbildningsnamnden/2019-11-20/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/kultur-och-utbildningsnamnden/mote-2019-11-20/protocol/protokoll-skapad-kun-2019-11-21-155026pdf?downloadMode=open",
+          "protocol_ref": "§137 KULTUR-OCH-UTBILDNINGSNAMNDEN 2019-11-20"
+        },
+        "step_id": "kun-137-beslut",
+        "type": "beslut",
+        "voting": null
+      }
+    ],
+    "title": "Uppföljning av kunskapsresultat i svenska, engelska och matematik"
+  },
+  {
+    "category": "barn-utbildning",
+    "diarienummer": "2019.309 KUN",
+    "id": "a-2019-0134",
+    "initiativ_typ": "styrelseforslag",
+    "initiators": [],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "avgjort",
+    "steps": [
+      {
+        "date": "2019-11-20",
+        "decision": "bifall",
+        "instance": "kultur-och-utbildningsnamnden",
+        "protocol_anteckning": [],
+        "quote": "Kultur- och utbildningsnämnden antar Klagomålsrutin för Alströmergymnasiet och Campus Alingsås.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/kultur-och-utbildningsnamnden/2019-11-20/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/kultur-och-utbildningsnamnden/mote-2019-11-20/protocol/protokoll-skapad-kun-2019-11-21-155026pdf?downloadMode=open",
+          "protocol_ref": "§138 KULTUR-OCH-UTBILDNINGSNAMNDEN 2019-11-20"
+        },
+        "step_id": "kun-138-beslut",
+        "type": "beslut",
+        "voting": null
+      }
+    ],
+    "title": "Klagomålsrutin för Alströmergymnasiet och Campus Alingsås"
+  },
+  {
+    "category": "miljö-klimat",
+    "diarienummer": "2019.019 KUN",
+    "id": "a-2019-0135",
+    "initiativ_typ": "styrelseforslag",
+    "initiators": [],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "avgjort",
+    "steps": [
+      {
+        "date": "2019-11-20",
+        "decision": "bifall",
+        "instance": "kultur-och-utbildningsnamnden",
+        "protocol_anteckning": [],
+        "quote": "Orienteringsklubben Skogshjortarna beviljas 125 000 kronor per år i tre år. Föreningen skall årligen lämna en skriftlig rapport om hur verksamheten fortlöper.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/kultur-och-utbildningsnamnden/2019-11-20/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/kultur-och-utbildningsnamnden/mote-2019-11-20/protocol/protokoll-skapad-kun-2019-11-21-155026pdf?downloadMode=open",
+          "protocol_ref": "§139 KULTUR-OCH-UTBILDNINGSNAMNDEN 2019-11-20"
+        },
+        "step_id": "kun-139-beslut",
+        "type": "beslut",
+        "voting": null
+      }
+    ],
+    "title": "Ansökan om folkhälsa- och miljöbidrag"
+  },
+  {
+    "_link_flag": "Möjlig dubblett av a-2021-0091 (titel-likhet 0.87) — ej auto-sammanslagen",
+    "category": "barn-utbildning",
+    "diarienummer": "2019.350 KUN",
+    "id": "a-2019-0136",
+    "initiativ_typ": "styrelseforslag",
+    "initiators": [],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "avgjort",
+    "steps": [
+      {
+        "date": "2019-11-20",
+        "decision": "bifall",
+        "instance": "kultur-och-utbildningsnamnden",
+        "protocol_anteckning": [],
+        "quote": "Förslag till interkommunal ersättning (IKE) inom kommunal vuxenutbildning i GR för år 2020 godkänns.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/kultur-och-utbildningsnamnden/2019-11-20/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/kultur-och-utbildningsnamnden/mote-2019-11-20/protocol/protokoll-skapad-kun-2019-11-21-155026pdf?downloadMode=open",
+          "protocol_ref": "§140 KULTUR-OCH-UTBILDNINGSNAMNDEN 2019-11-20"
+        },
+        "step_id": "kun-140-beslut",
+        "type": "beslut",
+        "voting": null
+      }
+    ],
+    "title": "Förslag till interkommunal ersättning (IKE) inom kommunal vuxenutbildning i Göteborgsregionen år 2020"
+  },
+  {
+    "_link_flag": "Möjlig dubblett av a-2024-0216 (titel-likhet 0.64) — ej auto-sammanslagen",
+    "category": "barn-utbildning",
+    "diarienummer": "2019.351 KUN",
+    "id": "a-2019-0137",
+    "initiativ_typ": "styrelseforslag",
+    "initiators": [],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "avgjort",
+    "steps": [
+      {
+        "date": "2019-11-20",
+        "decision": "bifall",
+        "instance": "kultur-och-utbildningsnamnden",
+        "protocol_anteckning": [],
+        "quote": "Samverkansavtalet godkänns. Nämnden ger förvaltningschefen i uppdrag att skriva under det aktuella avtalet.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/kultur-och-utbildningsnamnden/2019-11-20/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/kultur-och-utbildningsnamnden/mote-2019-11-20/protocol/protokoll-skapad-kun-2019-11-21-155026pdf?downloadMode=open",
+          "protocol_ref": "§141 KULTUR-OCH-UTBILDNINGSNAMNDEN 2019-11-20"
+        },
+        "step_id": "kun-141-beslut",
+        "type": "beslut",
+        "voting": null
+      }
+    ],
+    "title": "Förslag till samverkansavtal kring vuxnas lärande i Göteborgsregionen"
+  },
+  {
+    "_link_flag": "Möjlig dubblett av a-2021-0152 (titel-likhet 0.78) — ej auto-sammanslagen",
+    "category": "övrigt",
+    "diarienummer": "2019.372 KUN",
+    "id": "a-2019-0138",
+    "initiativ_typ": "styrelseforslag",
+    "initiators": [],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "avgjort",
+    "steps": [
+      {
+        "date": "2019-11-20",
+        "decision": "bifall",
+        "instance": "kultur-och-utbildningsnamnden",
+        "protocol_anteckning": [],
+        "quote": "Sammanträdestiderna för 2020 godkänns med tilläggsyrkande att AU och KUN startar kl. 15.00. Den nya starttiden utvärderas efter junisammanträdet.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/kultur-och-utbildningsnamnden/2019-11-20/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/kultur-och-utbildningsnamnden/mote-2019-11-20/protocol/protokoll-skapad-kun-2019-11-21-155026pdf?downloadMode=open",
+          "protocol_ref": "§142 KULTUR-OCH-UTBILDNINGSNAMNDEN 2019-11-20"
+        },
+        "step_id": "kun-142-beslut",
+        "type": "beslut",
+        "voting": {
+          "note": "Röstfördelning ej redovisad i protokollet",
+          "recorded": false
+        }
+      }
+    ],
+    "title": "Sammanträdestider för kultur- och utbildningsnämnden 2020"
+  },
+  {
+    "_link_flag": "Möjlig dubblett av a-2020-0180 (titel-likhet 1.00) — ej auto-sammanslagen",
+    "category": "vård-omsorg",
+    "diarienummer": "2019.346 KUN",
+    "id": "a-2019-0139",
+    "initiativ_typ": "styrelseforslag",
+    "initiators": [],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "avgjort",
+    "steps": [
+      {
+        "date": "2019-11-20",
+        "decision": "bifall",
+        "instance": "kultur-och-utbildningsnamnden",
+        "protocol_anteckning": [],
+        "quote": "Kultur- och utbildningsnämnden godkänner de reviderade riktlinjerna för ekonomiskt bistånd.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/kultur-och-utbildningsnamnden/2019-11-20/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/kultur-och-utbildningsnamnden/mote-2019-11-20/protocol/protokoll-skapad-kun-2019-11-21-155026pdf?downloadMode=open",
+          "protocol_ref": "§143 KULTUR-OCH-UTBILDNINGSNAMNDEN 2019-11-20"
+        },
+        "step_id": "kun-143-beslut",
+        "type": "beslut",
+        "voting": null
+      }
+    ],
+    "title": "Revidering av riktlinjer för ekonomiskt bistånd vid integrationsavdelningen"
+  },
+  {
+    "category": "barn-utbildning",
+    "diarienummer": "2019.187 KUN",
+    "id": "a-2019-0140",
+    "initiativ_typ": "styrelseforslag",
+    "initiators": [],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "avgjort",
+    "steps": [
+      {
+        "date": "2019-11-20",
+        "decision": "bifall",
+        "instance": "kultur-och-utbildningsnamnden",
+        "protocol_anteckning": [],
+        "quote": "Kultur- och utbildningsnämnden godkänner revidering av Rutin och riktlinje för arbetet mot diskriminering, trakasserier och kränkande behandling.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/kultur-och-utbildningsnamnden/2019-11-20/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/kultur-och-utbildningsnamnden/mote-2019-11-20/protocol/protokoll-skapad-kun-2019-11-21-155026pdf?downloadMode=open",
+          "protocol_ref": "§144 KULTUR-OCH-UTBILDNINGSNAMNDEN 2019-11-20"
+        },
+        "step_id": "kun-144-beslut",
+        "type": "beslut",
+        "voting": null
+      }
+    ],
+    "title": "Rutin och riktlinje för arbetet mot diskriminering, trakasserier och kränkande behandling"
+  },
+  {
+    "_link_flag": "Möjlig dubblett av a-2020-0644 (titel-likhet 0.78) — ej auto-sammanslagen",
+    "category": "barn-utbildning",
+    "diarienummer": "2019.380 KUN",
+    "id": "a-2019-0141",
+    "initiativ_typ": "styrelseforslag",
+    "initiators": [],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "avgjort",
+    "steps": [
+      {
+        "date": "2019-11-20",
+        "decision": "bifall",
+        "instance": "kultur-och-utbildningsnamnden",
+        "protocol_anteckning": [],
+        "quote": "Dennis Pavlovic utses till ställföreträdande rektor under perioden den 24 november till den 16 januari.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/kultur-och-utbildningsnamnden/2019-11-20/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/kultur-och-utbildningsnamnden/mote-2019-11-20/protocol/protokoll-skapad-kun-2019-11-21-155026pdf?downloadMode=open",
+          "protocol_ref": "§145 KULTUR-OCH-UTBILDNINGSNAMNDEN 2019-11-20"
+        },
+        "step_id": "kun-145-beslut",
+        "type": "beslut",
+        "voting": null
+      }
+    ],
+    "title": "Ställföreträdare för rektor"
+  },
+  {
+    "_link_flag": "Möjlig dubblett av a-2019-0036 (titel-likhet 1.00) — ej auto-sammanslagen",
+    "category": "ekonomi",
+    "diarienummer": "2019.206 KUN",
+    "id": "a-2019-0142",
+    "initiativ_typ": "styrelseforslag",
+    "initiators": [],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "avgjort",
+    "steps": [
+      {
+        "date": "2019-11-20",
+        "decision": "bifall",
+        "instance": "kultur-och-utbildningsnamnden",
+        "protocol_anteckning": [],
+        "quote": "Kultur- och utbildningsnämnden godkänner den ekonomiska uppföljningen för september månad och översänder den ekonomiska uppföljningen till kommunstyrelsen och kommunledningskontoret.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/kultur-och-utbildningsnamnden/2019-11-20/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/kultur-och-utbildningsnamnden/mote-2019-11-20/protocol/protokoll-skapad-kun-2019-11-21-155026pdf?downloadMode=open",
+          "protocol_ref": "§146 KULTUR-OCH-UTBILDNINGSNAMNDEN 2019-11-20"
+        },
+        "step_id": "kun-146-beslut",
+        "type": "beslut",
+        "voting": null
+      }
+    ],
+    "title": "Ekonomisk uppföljning per månad"
+  },
+  {
+    "_link_flag": "Möjlig dubblett av a-2024-0267 (titel-likhet 1.00) — ej auto-sammanslagen",
+    "category": "övrigt",
+    "diarienummer": "2019.024 KUN",
+    "id": "a-2019-0143",
+    "initiativ_typ": "styrelseforslag",
+    "initiators": [],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "avgjort",
+    "steps": [
+      {
+        "date": "2019-11-20",
+        "decision": null,
+        "instance": "kultur-och-utbildningsnamnden",
+        "protocol_anteckning": [],
+        "quote": "Delegationsbesluten förklaras återrapporterade och läggs till handlingarna.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/kultur-och-utbildningsnamnden/2019-11-20/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/kultur-och-utbildningsnamnden/mote-2019-11-20/protocol/protokoll-skapad-kun-2019-11-21-155026pdf?downloadMode=open",
+          "protocol_ref": "§147 KULTUR-OCH-UTBILDNINGSNAMNDEN 2019-11-20"
+        },
+        "step_id": "kun-147-beslut",
+        "type": "beslut",
+        "voting": null
+      }
+    ],
+    "title": "Anmälan av delegationsbeslut"
+  },
+  {
+    "_link_flag": "Möjlig dubblett av a-2022-0210 (titel-likhet 0.60) — ej auto-sammanslagen",
+    "category": "övrigt",
+    "diarienummer": "2019.023 KUN",
+    "id": "a-2019-0144",
+    "initiativ_typ": "styrelseforslag",
+    "initiators": [],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "avgjort",
+    "steps": [
+      {
+        "date": "2019-11-20",
+        "decision": null,
+        "instance": "kultur-och-utbildningsnamnden",
+        "protocol_anteckning": [],
+        "quote": "Kultur- och utbildningsnämnden lägger meddelanden till handlingarna.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/kultur-och-utbildningsnamnden/2019-11-20/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/kultur-och-utbildningsnamnden/mote-2019-11-20/protocol/protokoll-skapad-kun-2019-11-21-155026pdf?downloadMode=open",
+          "protocol_ref": "§148 KULTUR-OCH-UTBILDNINGSNAMNDEN 2019-11-20"
+        },
+        "step_id": "kun-148-beslut",
+        "type": "beslut",
+        "voting": null
+      }
+    ],
+    "title": "Meddelanden till kultur- och utbildningsnämnden"
+  },
+  {
+    "category": "vård-omsorg",
+    "diarienummer": "2019.050 SN",
+    "id": "a-2019-0145",
+    "initiativ_typ": "styrelseforslag",
+    "initiators": [],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "avgjort",
+    "steps": [
+      {
+        "date": "2019-11-19",
+        "decision": "bifall",
+        "instance": "socialnamnden",
+        "protocol_anteckning": [],
+        "quote": "Socialnämnden noterar rapporteringen till IVO för kvartal 3 2019 och översänder rapporten till kommunfullmäktige och kommunens revisorer.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/socialnamnden/2019-11-19/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/socialnamnden/mote-2019-11-19/protocol/protokoll-sn-2019-11-19pdf-71739?downloadMode=open",
+          "protocol_ref": "§101 SOCIALNAMNDEN 2019-11-19"
+        },
+        "step_id": "sn-101-beslut",
+        "type": "beslut",
+        "voting": null
+      }
+    ],
+    "title": "Ej verkställda beslut rapporterade till IVO kvartal 3 2019"
+  },
+  {
+    "_link_flag": "Möjlig dubblett av a-2019-0043 (titel-likhet 1.00) — ej auto-sammanslagen",
+    "category": "ekonomi",
+    "diarienummer": "2019.039 SN",
+    "id": "a-2019-0146",
+    "initiativ_typ": "styrelseforslag",
+    "initiators": [],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "avgjort",
+    "steps": [
+      {
+        "date": "2019-11-19",
+        "decision": "bifall",
+        "instance": "socialnamnden",
+        "protocol_anteckning": [],
+        "quote": "Socialnämnden fastställer månadsuppföljning per oktober 2019.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/socialnamnden/2019-11-19/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/socialnamnden/mote-2019-11-19/protocol/protokoll-sn-2019-11-19pdf-71739?downloadMode=open",
+          "protocol_ref": "§102 SOCIALNAMNDEN 2019-11-19"
+        },
+        "step_id": "sn-102-beslut",
+        "type": "beslut",
+        "voting": null
+      }
+    ],
+    "title": "Ekonomisk uppföljning 2019"
+  },
+  {
+    "category": "övrigt",
+    "diarienummer": "2019.151 SN",
+    "id": "a-2019-0147",
+    "initiativ_typ": "styrelseforslag",
+    "initiators": [],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "avgjort",
+    "steps": [
+      {
+        "date": "2019-11-19",
+        "decision": "bifall",
+        "instance": "socialnamnden",
+        "protocol_anteckning": [],
+        "quote": "1. Att Socialnämnden godkänner verksamhetsberättelsen för år 2019. 2. Att POSOM byter namn till Krisstöd vid särskilda händelser",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/socialnamnden/2019-11-19/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/socialnamnden/mote-2019-11-19/protocol/protokoll-sn-2019-11-19pdf-71739?downloadMode=open",
+          "protocol_ref": "§103 SOCIALNAMNDEN 2019-11-19"
+        },
+        "step_id": "sn-103-beslut",
+        "type": "beslut",
+        "voting": null
+      }
+    ],
+    "title": "POSOM"
+  },
+  {
+    "category": "vård-omsorg",
+    "diarienummer": "2019.282 VON",
+    "id": "a-2019-0148",
+    "initiativ_typ": "styrelseforslag",
+    "initiators": [],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "pågående",
+    "steps": [
+      {
+        "date": "2019-11-18",
+        "decision": "bifall",
+        "instance": "vard-och-omsorgsnamnden",
+        "protocol_anteckning": [
+          {
+            "parties": [
+              "m",
+              "c",
+              "l",
+              "kd"
+            ],
+            "quote": "Micaela Kronberg (M), Philip Perdin (M), Zlatibor Sinik (C), Bo Lundbladh (C), Ingela Andreen (L), Bengt Eliasson (KD) lämnar följande anteckning till protokollet: Utifall kommunfullmäktige beslutar att bifalla införandet av LOV, anser vi att Vård- och Omsorgsnämnden noggrant ska utreda olika alternativa ersättningsmodeller som kan tillämpas vid införande av LOV."
+          }
+        ],
+        "quote": "Vård- och omsorgsnämnden föreslår KF att besluta om att införa LOV inom särskilt boende för äldre från och med 1 januari 2022.",
+        "reservations": [
+          {
+            "parties": [
+              "s",
+              "v"
+            ],
+            "quote": "Birgit Börjesson (S), Britt Andersson Näsman (S) Bo Hallberg (S), Sven Helgesson (S), Margareta Gustafsson (S) och Maria Stern (V) reserverar sig mot beslutet till förmån för det egna yrkandet."
+          }
+        ],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/vard-och-omsorgsnamnden/2019-11-18/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/vard-och-omsorgsnamnden/mote-2019-11-18/protocol/protokoll-skapad-von-2019-11-22-072145pdf-22617?downloadMode=open",
+          "protocol_ref": "§97 VARD-OCH-OMSORGSNAMNDEN 2019-11-18"
+        },
+        "step_id": "von-97-beslut",
+        "type": "beslut",
+        "voting": {
+          "question": "Ska beslutspunkt 2 antas?",
+          "recorded": true,
+          "result": {
+            "avstar": 0,
+            "ja": 7,
+            "nej": 6
+          }
+        }
+      }
+    ],
+    "title": "LOV i särskilt boende"
+  },
+  {
+    "_link_flag": "Möjlig dubblett av a-2020-0091 (titel-likhet 0.78) — ej auto-sammanslagen",
+    "category": "ekonomi",
+    "diarienummer": "2019.289 VON",
+    "id": "a-2019-0149",
+    "initiativ_typ": "styrelseforslag",
+    "initiators": [],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "avgjort",
+    "steps": [
+      {
+        "date": "2019-11-18",
+        "decision": "bifall",
+        "instance": "vard-och-omsorgsnamnden",
+        "protocol_anteckning": [],
+        "quote": "Nämnden beslutar att från 2020-01-01 räkna upp hemtjänstens ersättningsnivåer enligt ovanstående tabell.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/vard-och-omsorgsnamnden/2019-11-18/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/vard-och-omsorgsnamnden/mote-2019-11-18/protocol/protokoll-skapad-von-2019-11-22-072145pdf-22617?downloadMode=open",
+          "protocol_ref": "§100 VARD-OCH-OMSORGSNAMNDEN 2019-11-18"
+        },
+        "step_id": "von-100-beslut",
+        "type": "beslut",
+        "voting": null
+      }
+    ],
+    "title": "Hemtjänstens ersättningsnivåer inför 2020"
+  },
+  {
+    "_link_flag": "Möjlig dubblett av a-2020-0092 (titel-likhet 0.78) — ej auto-sammanslagen",
+    "category": "vård-omsorg",
+    "diarienummer": "2019.304 VON",
+    "id": "a-2019-0150",
+    "initiativ_typ": "styrelseforslag",
+    "initiators": [],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "avgjort",
+    "steps": [
+      {
+        "date": "2019-11-18",
+        "decision": "bifall",
+        "instance": "vard-och-omsorgsnamnden",
+        "protocol_anteckning": [],
+        "quote": "Nämnden beslutar att låta ersättningen till privata utförare som utför personlig assistans LSS följa den statliga schablonen för assistansersättning från 2020-01-01",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/vard-och-omsorgsnamnden/2019-11-18/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/vard-och-omsorgsnamnden/mote-2019-11-18/protocol/protokoll-skapad-von-2019-11-22-072145pdf-22617?downloadMode=open",
+          "protocol_ref": "§101 VARD-OCH-OMSORGSNAMNDEN 2019-11-18"
+        },
+        "step_id": "von-101-beslut",
+        "type": "beslut",
+        "voting": null
+      }
+    ],
+    "title": "Ersättning för personlig assistans LSS 2020"
+  },
+  {
+    "_link_flag": "Möjlig dubblett av a-2020-0093 (titel-likhet 0.70) — ej auto-sammanslagen",
+    "category": "vård-omsorg",
+    "diarienummer": "2019.137 VÄN",
+    "id": "a-2019-0151",
+    "initiativ_typ": "styrelseforslag",
+    "initiators": [],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "avgjort",
+    "steps": [
+      {
+        "date": "2019-11-18",
+        "decision": "bifall",
+        "instance": "vard-och-omsorgsnamnden",
+        "protocol_anteckning": [],
+        "quote": "Vård- och omsorgsnämnden godkänner förvaltningens redovisning av avsteg från biståndsriktlinjerna från 2019-05-01 tom 2019-10-31.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/vard-och-omsorgsnamnden/2019-11-18/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/vard-och-omsorgsnamnden/mote-2019-11-18/protocol/protokoll-skapad-von-2019-11-22-072145pdf-22617?downloadMode=open",
+          "protocol_ref": "§102 VARD-OCH-OMSORGSNAMNDEN 2019-11-18"
+        },
+        "step_id": "von-102-beslut",
+        "type": "beslut",
+        "voting": null
+      }
+    ],
+    "title": "Godkännande av återredovisning av avsteg från biståndsriktlinjerna"
+  },
+  {
+    "_link_flag": "Möjlig dubblett av a-2021-0506 (titel-likhet 0.64) — ej auto-sammanslagen",
+    "category": "övrigt",
+    "diarienummer": "2019.284 VON",
+    "id": "a-2019-0152",
+    "initiativ_typ": "styrelseforslag",
+    "initiators": [],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "avgjort",
+    "steps": [
+      {
+        "date": "2019-11-18",
+        "decision": "bifall",
+        "instance": "vard-och-omsorgsnamnden",
+        "protocol_anteckning": [],
+        "quote": "Vård- och omsorgsnämnden godkänner förslag på sammanträdestider för vård- och omsorgsnämnden år 2020.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/vard-och-omsorgsnamnden/2019-11-18/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/vard-och-omsorgsnamnden/mote-2019-11-18/protocol/protokoll-skapad-von-2019-11-22-072145pdf-22617?downloadMode=open",
+          "protocol_ref": "§103 VARD-OCH-OMSORGSNAMNDEN 2019-11-18"
+        },
+        "step_id": "von-103-beslut",
+        "type": "beslut",
+        "voting": null
+      }
+    ],
+    "title": "Sammanträdestider 2020 för vård- och omsorgsnämnden"
+  },
+  {
+    "_link_flag": "Möjlig dubblett av a-2019-0056 (titel-likhet 1.00) — ej auto-sammanslagen",
+    "category": "ekonomi",
+    "diarienummer": "2019.146 VÄN",
+    "id": "a-2019-0153",
+    "initiativ_typ": "styrelseforslag",
+    "initiators": [],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "avgjort",
+    "steps": [
+      {
+        "date": "2019-11-18",
+        "decision": "bifall",
+        "instance": "vard-och-omsorgsnamnden",
+        "protocol_anteckning": [],
+        "quote": "Vård och omsorgsnämnden godkänner förvaltningens månadsuppföljning per oktober månad samt uppföljning av handlingsplan.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/vard-och-omsorgsnamnden/2019-11-18/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/vard-och-omsorgsnamnden/mote-2019-11-18/protocol/protokoll-skapad-von-2019-11-22-072145pdf-22617?downloadMode=open",
+          "protocol_ref": "§104 VARD-OCH-OMSORGSNAMNDEN 2019-11-18"
+        },
+        "step_id": "von-104-beslut",
+        "type": "beslut",
+        "voting": null
+      }
+    ],
+    "title": "Ekonomisk uppföljning 2019 samt uppföljning av handlingsplan"
+  },
+  {
+    "_link_flag": "Möjlig dubblett av a-2020-0701 (titel-likhet 1.00) — ej auto-sammanslagen",
+    "category": "övrigt",
+    "diarienummer": "2019.047 VÄN",
+    "id": "a-2019-0154",
+    "initiativ_typ": "styrelseforslag",
+    "initiators": [],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "avgjort",
+    "steps": [
+      {
+        "date": "2019-11-18",
+        "decision": "bifall",
+        "instance": "vard-och-omsorgsnamnden",
+        "protocol_anteckning": [],
+        "quote": "Vård- och äldreomsorgsnämnden tar del av statistiken för 2019 oktober månad och lägger den till handlingarna.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/vard-och-omsorgsnamnden/2019-11-18/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/vard-och-omsorgsnamnden/mote-2019-11-18/protocol/protokoll-skapad-von-2019-11-22-072145pdf-22617?downloadMode=open",
+          "protocol_ref": "§105 VARD-OCH-OMSORGSNAMNDEN 2019-11-18"
+        },
+        "step_id": "von-105-beslut",
+        "type": "beslut",
+        "voting": null
+      }
+    ],
+    "title": "Statistik per månad 2019"
+  },
+  {
+    "_link_flag": "Möjlig dubblett av a-2020-0702 (titel-likhet 1.00) — ej auto-sammanslagen",
+    "category": "övrigt",
+    "diarienummer": "2019.048 VÄN",
+    "id": "a-2019-0155",
+    "initiativ_typ": "styrelseforslag",
+    "initiators": [],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "avgjort",
+    "steps": [
+      {
+        "date": "2019-11-18",
+        "decision": "bifall",
+        "instance": "vard-och-omsorgsnamnden",
+        "protocol_anteckning": [],
+        "quote": "Vård- och omsorgsnämnden godkänner anmälan av delegationsbeslut för oktober månad 2019.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/vard-och-omsorgsnamnden/2019-11-18/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/vard-och-omsorgsnamnden/mote-2019-11-18/protocol/protokoll-skapad-von-2019-11-22-072145pdf-22617?downloadMode=open",
+          "protocol_ref": "§107 VARD-OCH-OMSORGSNAMNDEN 2019-11-18"
+        },
+        "step_id": "von-107-beslut",
+        "type": "beslut",
+        "voting": null
+      }
+    ],
+    "title": "Anmälan av delegationsbeslut 2019"
+  },
+  {
+    "_link_flag": "Möjlig dubblett av a-2026-0087 (titel-likhet 1.00) — ej auto-sammanslagen",
+    "category": "ekonomi",
+    "diarienummer": "2019.010 SBN",
+    "id": "a-2019-0156",
+    "initiativ_typ": "styrelseforslag",
+    "initiators": [],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "avgjort",
+    "steps": [
+      {
+        "date": "2019-11-18",
+        "decision": "bifall",
+        "instance": "samhallsbyggnadsnamnden",
+        "protocol_anteckning": [],
+        "quote": "Samhällsbyggnadsnämnden godkänner månadsuppföljningen.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/samhallsbyggnadsnamnden/2019-11-18/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/samhallsbyggnadsnamnden/mote-2019-11-18/protocol/protokoll-sbn-2019-11-18pdf?downloadMode=open",
+          "protocol_ref": "§187 SAMHALLSBYGGNADSNAMNDEN 2019-11-18"
+        },
+        "step_id": "sbn-187-beslut",
+        "type": "beslut",
+        "voting": null
+      }
+    ],
+    "title": "Ekonomiuppföljning"
+  },
+  {
+    "category": "övrigt",
+    "diarienummer": "2019.508 SBN",
+    "id": "a-2019-0157",
+    "initiativ_typ": "styrelseforslag",
+    "initiators": [],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "avgjort",
+    "steps": [
+      {
+        "date": "2019-11-18",
+        "decision": "bifall",
+        "instance": "samhallsbyggnadsnamnden",
+        "protocol_anteckning": [],
+        "quote": "Samhällsbyggnadsnämnden beslutar påföra Kommunledningskontoret, som är sökande för bygglovet, en byggsanktionsavgift på 49 105 kronor för byggnation utan bygglov, arbete påbörjat utan startbesked samt ibruktagande av åtgärd som kräver slutbesked",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/samhallsbyggnadsnamnden/2019-11-18/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/samhallsbyggnadsnamnden/mote-2019-11-18/protocol/protokoll-sbn-2019-11-18pdf?downloadMode=open",
+          "protocol_ref": "§192 SAMHALLSBYGGNADSNAMNDEN 2019-11-18"
+        },
+        "step_id": "sbn-192-beslut",
+        "type": "beslut",
+        "voting": null
+      }
+    ],
+    "title": "Centrum 1:18, tillsyn olovligt byggande (2019-0508)"
+  },
+  {
+    "category": "infrastruktur",
+    "diarienummer": "2019.499 SBN",
+    "id": "a-2019-0158",
+    "initiativ_typ": "styrelseforslag",
+    "initiators": [],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "avgjort",
+    "steps": [
+      {
+        "date": "2019-11-18",
+        "decision": "bifall",
+        "instance": "samhallsbyggnadsnamnden",
+        "protocol_anteckning": [],
+        "quote": "Bygglov beviljas med stöd av 9 kap 31 § Plan- och bygglagen (PBL 2010:900).",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/samhallsbyggnadsnamnden/2019-11-18/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/samhallsbyggnadsnamnden/mote-2019-11-18/protocol/protokoll-sbn-2019-11-18pdf?downloadMode=open",
+          "protocol_ref": "§194 SAMHALLSBYGGNADSNAMNDEN 2019-11-18"
+        },
+        "step_id": "sbn-194-beslut",
+        "type": "beslut",
+        "voting": null
+      }
+    ],
+    "title": "Bergsjödal 1:70, bygglov för enbostadshus"
+  },
+  {
+    "category": "infrastruktur",
+    "diarienummer": "2019.510 SBN",
+    "id": "a-2019-0159",
+    "initiativ_typ": "styrelseforslag",
+    "initiators": [],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "avgjort",
+    "steps": [
+      {
+        "date": "2019-11-18",
+        "decision": "bifall",
+        "instance": "samhallsbyggnadsnamnden",
+        "protocol_anteckning": [],
+        "quote": "Positivt bygglov beviljas med stöd av 9 kap 31 § Plan- och bygglagen (PBL)",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/samhallsbyggnadsnamnden/2019-11-18/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/samhallsbyggnadsnamnden/mote-2019-11-18/protocol/protokoll-sbn-2019-11-18pdf?downloadMode=open",
+          "protocol_ref": "§195 SAMHALLSBYGGNADSNAMNDEN 2019-11-18"
+        },
+        "step_id": "sbn-195-beslut",
+        "type": "beslut",
+        "voting": null
+      }
+    ],
+    "title": "Gårdshult 1:30, bygglov nybyggnad av enbostadshus och garage (2019-0320)"
+  },
+  {
+    "category": "infrastruktur",
+    "diarienummer": "2019.511 SBN",
+    "id": "a-2019-0160",
+    "initiativ_typ": "styrelseforslag",
+    "initiators": [],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "avgjort",
+    "steps": [
+      {
+        "date": "2019-11-18",
+        "decision": "bifall",
+        "instance": "samhallsbyggnadsnamnden",
+        "protocol_anteckning": [],
+        "quote": "Positivt bygglov beviljas med stöd av 9 kap 31 §§ Plan- och bygglagen (PBL).",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/samhallsbyggnadsnamnden/2019-11-18/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/samhallsbyggnadsnamnden/mote-2019-11-18/protocol/protokoll-sbn-2019-11-18pdf?downloadMode=open",
+          "protocol_ref": "§196 SAMHALLSBYGGNADSNAMNDEN 2019-11-18"
+        },
+        "step_id": "sbn-196-beslut",
+        "type": "beslut",
+        "voting": null
+      }
+    ],
+    "title": "Hyndered 1:19, bygglov nybyggnad av garage (2019-0199)"
+  },
+  {
+    "category": "infrastruktur",
+    "diarienummer": "2019.518 SBN",
+    "id": "a-2019-0161",
+    "initiativ_typ": "styrelseforslag",
+    "initiators": [],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "avgjort",
+    "steps": [
+      {
+        "date": "2019-11-18",
+        "decision": "bifall",
+        "instance": "samhallsbyggnadsnamnden",
+        "protocol_anteckning": [],
+        "quote": "Bygglov beviljas med stöd av 9 kap. 31 § plan- och bygglagen (2010:900), PBL",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/samhallsbyggnadsnamnden/2019-11-18/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/samhallsbyggnadsnamnden/mote-2019-11-18/protocol/protokoll-sbn-2019-11-18pdf?downloadMode=open",
+          "protocol_ref": "§198 SAMHALLSBYGGNADSNAMNDEN 2019-11-18"
+        },
+        "step_id": "sbn-198-beslut",
+        "type": "beslut",
+        "voting": null
+      }
+    ],
+    "title": "Kvarnabo 1:26, bygglov med lokaliseringsprövning, nybyggnad av enbostadshus med carport (2018-0652)"
+  },
+  {
+    "_link_flag": "Möjlig dubblett av a-2020-0706 (titel-likhet 1.00) — ej auto-sammanslagen",
+    "category": "infrastruktur",
+    "diarienummer": "2019.520 SBN",
+    "id": "a-2019-0162",
+    "initiativ_typ": "styrelseforslag",
+    "initiators": [],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "pågående",
+    "steps": [
+      {
+        "date": "2019-11-18",
+        "decision": "ingen rekommendation",
+        "instance": "samhallsbyggnadsnamnden",
+        "protocol_anteckning": [],
+        "quote": "Ärendet återremitteras för beredning för omprövning av förvaltningens förslag i nämnden, med hänvisning till 9 kap 31 C § p 2 PBL.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/samhallsbyggnadsnamnden/2019-11-18/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/samhallsbyggnadsnamnden/mote-2019-11-18/protocol/protokoll-sbn-2019-11-18pdf?downloadMode=open",
+          "protocol_ref": "§199 SAMHALLSBYGGNADSNAMNDEN 2019-11-18"
+        },
+        "step_id": "sbn-199-beslut",
+        "type": "beslut",
+        "voting": null
+      }
+    ],
+    "title": "Lappland 45, bygglov nybyggnad av mur och staket (2019-0293)"
+  },
+  {
+    "category": "infrastruktur",
+    "diarienummer": "2019.512 SBN",
+    "id": "a-2019-0163",
+    "initiativ_typ": "styrelseforslag",
+    "initiators": [],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "avgjort",
+    "steps": [
+      {
+        "date": "2019-11-18",
+        "decision": "bifall",
+        "instance": "samhallsbyggnadsnamnden",
+        "protocol_anteckning": [],
+        "quote": "Bygglov beviljas med stöd av 9 kap. 31 § plan- och bygglagen (PBL).",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/samhallsbyggnadsnamnden/2019-11-18/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/samhallsbyggnadsnamnden/mote-2019-11-18/protocol/protokoll-sbn-2019-11-18pdf?downloadMode=open",
+          "protocol_ref": "§200 SAMHALLSBYGGNADSNAMNDEN 2019-11-18"
+        },
+        "step_id": "sbn-200-beslut",
+        "type": "beslut",
+        "voting": null
+      }
+    ],
+    "title": "Magra 2:27, bygglov nybyggnad av industribyggnad (2019-0385)"
+  },
+  {
+    "_link_flag": "Möjlig dubblett av a-2020-0709 (titel-likhet 1.00) — ej auto-sammanslagen",
+    "category": "infrastruktur",
+    "diarienummer": "2019.516 SBN",
+    "id": "a-2019-0164",
+    "initiativ_typ": "styrelseforslag",
+    "initiators": [],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "pågående",
+    "steps": [
+      {
+        "date": "2019-11-18",
+        "decision": "ingen rekommendation",
+        "instance": "samhallsbyggnadsnamnden",
+        "protocol_anteckning": [],
+        "quote": "Ärendet återremitteras för beredning för omprövning av förvaltningens förslag i nämnden, med hänvisning till 9 kap 31 C § PBL avseende komplementbyggnad.",
+        "reservations": [
+          {
+            "parties": [
+              "s",
+              "mp",
+              "v"
+            ],
+            "quote": "Bo Olsson (S), Thomas Olofsson (S), Lars Larsson (S), Lennart Pettersson (S), Christian Wiberg (MP) och John Hedlund (V) reserverar sig mot beslutet."
+          }
+        ],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/samhallsbyggnadsnamnden/2019-11-18/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/samhallsbyggnadsnamnden/mote-2019-11-18/protocol/protokoll-sbn-2019-11-18pdf?downloadMode=open",
+          "protocol_ref": "§201 SAMHALLSBYGGNADSNAMNDEN 2019-11-18"
+        },
+        "step_id": "sbn-201-beslut",
+        "type": "beslut",
+        "voting": {
+          "note": "Röstfördelning ej redovisad i protokollet",
+          "recorded": false
+        }
+      }
+    ],
+    "title": "Stensättaren 3, bygglov tillbyggnad av enbostadshus (2019-0337)"
+  },
+  {
+    "_link_flag": "Möjlig dubblett av a-2020-0710 (titel-likhet 1.00) — ej auto-sammanslagen",
+    "category": "infrastruktur",
+    "diarienummer": "2019.517 SBN",
+    "id": "a-2019-0165",
+    "initiativ_typ": "styrelseforslag",
+    "initiators": [],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "pågående",
+    "steps": [
+      {
+        "date": "2019-11-18",
+        "decision": "ingen rekommendation",
+        "instance": "samhallsbyggnadsnamnden",
+        "protocol_anteckning": [],
+        "quote": "Ärendet återremitteras för beredning för omprövning av förvaltningens förslag i nämnden, med hänvisning till 9 kap 31 B § p 1 PBL.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/samhallsbyggnadsnamnden/2019-11-18/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/samhallsbyggnadsnamnden/mote-2019-11-18/protocol/protokoll-sbn-2019-11-18pdf?downloadMode=open",
+          "protocol_ref": "§202 SAMHALLSBYGGNADSNAMNDEN 2019-11-18"
+        },
+        "step_id": "sbn-202-beslut",
+        "type": "beslut",
+        "voting": null
+      }
+    ],
+    "title": "Toresgården 3, bygglov nybyggnad av industribyggnad (2019-0504)"
+  },
+  {
+    "category": "infrastruktur",
+    "diarienummer": "2019.509 SBN",
+    "id": "a-2019-0166",
+    "initiativ_typ": "styrelseforslag",
+    "initiators": [],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "avgjort",
+    "steps": [
+      {
+        "date": "2019-11-18",
+        "decision": "bifall",
+        "instance": "samhallsbyggnadsnamnden",
+        "protocol_anteckning": [],
+        "quote": "Bygglov beviljas med stöd av 9 kap 31 § Plan- och bygglagen (PBL).",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/samhallsbyggnadsnamnden/2019-11-18/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/samhallsbyggnadsnamnden/mote-2019-11-18/protocol/protokoll-sbn-2019-11-18pdf?downloadMode=open",
+          "protocol_ref": "§203 SAMHALLSBYGGNADSNAMNDEN 2019-11-18"
+        },
+        "step_id": "sbn-203-beslut",
+        "type": "beslut",
+        "voting": null
+      }
+    ],
+    "title": "Västerbodarna 1:30, bygglov nybyggnad av enbostadshus och garage med lokaliseringsprövning (2019-0311)"
+  },
+  {
+    "category": "infrastruktur",
+    "diarienummer": "2019.495 SBN",
+    "id": "a-2019-0167",
+    "initiativ_typ": "styrelseforslag",
+    "initiators": [],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "avgjort",
+    "steps": [
+      {
+        "date": "2019-11-18",
+        "decision": "bifall",
+        "instance": "samhallsbyggnadsnamnden",
+        "protocol_anteckning": [],
+        "quote": "Positivt förhandsbesked beviljas med stöd av 9 kapitlet 17§ med nedanstående villkor.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/samhallsbyggnadsnamnden/2019-11-18/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/samhallsbyggnadsnamnden/mote-2019-11-18/protocol/protokoll-sbn-2019-11-18pdf?downloadMode=open",
+          "protocol_ref": "§204 SAMHALLSBYGGNADSNAMNDEN 2019-11-18"
+        },
+        "step_id": "sbn-204-beslut",
+        "type": "beslut",
+        "voting": null
+      }
+    ],
+    "title": "Gårdshult 1:27, förhandsbesked nybyggnad enbostadshus (2018-0789)"
+  },
+  {
+    "_link_flag": "Möjlig dubblett av a-2020-0717 (titel-likhet 0.78) — ej auto-sammanslagen",
+    "category": "infrastruktur",
+    "diarienummer": "2019.502 SBN",
+    "id": "a-2019-0168",
+    "initiativ_typ": "styrelseforslag",
+    "initiators": [],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "pågående",
+    "steps": [
+      {
+        "date": "2019-11-18",
+        "decision": "ingen rekommendation",
+        "instance": "samhallsbyggnadsnamnden",
+        "protocol_anteckning": [],
+        "quote": "Ärendet återremitteras för beredning för omprövning av förvaltningens förslag i nämnden.",
+        "reservations": [
+          {
+            "parties": [
+              "s",
+              "mp",
+              "v"
+            ],
+            "quote": "Bo Olsson (S), Thomas Olofsson (S), Lars Larsson (S), Lennart Pettersson (S), Christian Wiberg (MP) och John Hedlund (V) reserverar sig mot beslutet."
+          }
+        ],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/samhallsbyggnadsnamnden/2019-11-18/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/samhallsbyggnadsnamnden/mote-2019-11-18/protocol/protokoll-sbn-2019-11-18pdf?downloadMode=open",
+          "protocol_ref": "§205 SAMHALLSBYGGNADSNAMNDEN 2019-11-18"
+        },
+        "step_id": "sbn-205-beslut",
+        "type": "beslut",
+        "voting": {
+          "note": "Röstfördelning ej redovisad i protokollet",
+          "recorded": false
+        }
+      }
+    ],
+    "title": "Vekaryd 1:11, förhandsbesked för enbostadshus"
+  },
+  {
+    "_link_flag": "Möjlig dubblett av a-2020-0672 (titel-likhet 0.82) — ej auto-sammanslagen",
+    "category": "infrastruktur",
+    "diarienummer": "2019.500 SBN",
+    "id": "a-2019-0169",
+    "initiativ_typ": "styrelseforslag",
+    "initiators": [],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "pågående",
+    "steps": [
+      {
+        "date": "2019-11-18",
+        "decision": "ingen rekommendation",
+        "instance": "samhallsbyggnadsnamnden",
+        "protocol_anteckning": [],
+        "quote": "Ärendet återremitteras för beredning för omprövning av förvaltningens förslag i nämnden, med motiveringen att nämndens bedömning är att det aktuella ärendet kan prövas genom förhandsbesked.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/samhallsbyggnadsnamnden/2019-11-18/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/samhallsbyggnadsnamnden/mote-2019-11-18/protocol/protokoll-sbn-2019-11-18pdf?downloadMode=open",
+          "protocol_ref": "§206 SAMHALLSBYGGNADSNAMNDEN 2019-11-18"
+        },
+        "step_id": "sbn-206-beslut",
+        "type": "beslut",
+        "voting": null
+      }
+    ],
+    "title": "Västerbodarna 1:11, förhandsbesked för två enbostadshus"
+  },
+  {
+    "category": "miljö-klimat",
+    "diarienummer": "2019.498 SBN",
+    "id": "a-2019-0170",
+    "initiativ_typ": "styrelseforslag",
+    "initiators": [],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "avgjort",
+    "steps": [
+      {
+        "date": "2019-11-18",
+        "decision": "bifall",
+        "instance": "samhallsbyggnadsnamnden",
+        "protocol_anteckning": [],
+        "quote": "Samhällsbyggnadsnämnden beviljar ansökan om strandskyddsdispens för bastu- och förrådsbyggnad på fastigheten Bokö 1:6.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/samhallsbyggnadsnamnden/2019-11-18/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/samhallsbyggnadsnamnden/mote-2019-11-18/protocol/protokoll-sbn-2019-11-18pdf?downloadMode=open",
+          "protocol_ref": "§207 SAMHALLSBYGGNADSNAMNDEN 2019-11-18"
+        },
+        "step_id": "sbn-207-beslut",
+        "type": "beslut",
+        "voting": null
+      }
+    ],
+    "title": "Bokö 1:6, strandskyddsdispens"
+  },
+  {
+    "_link_flag": "Möjlig dubblett av a-2019-0071 (titel-likhet 0.64) — ej auto-sammanslagen",
+    "category": "miljö-klimat",
+    "diarienummer": "2019.458 SBN",
+    "id": "a-2019-0171",
+    "initiativ_typ": "styrelseforslag",
+    "initiators": [],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "avgjort",
+    "steps": [
+      {
+        "date": "2019-11-18",
+        "decision": "bifall",
+        "instance": "samhallsbyggnadsnamnden",
+        "protocol_anteckning": [],
+        "quote": "Samhällsbyggnadsnämnden beviljar ansökan om strandskyddsdispens för nybyggnad av två enbostadshus med garage på fastigheten Ingared 4:5.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/samhallsbyggnadsnamnden/2019-11-18/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/samhallsbyggnadsnamnden/mote-2019-11-18/protocol/protokoll-sbn-2019-11-18pdf?downloadMode=open",
+          "protocol_ref": "§208 SAMHALLSBYGGNADSNAMNDEN 2019-11-18"
+        },
+        "step_id": "sbn-208-beslut",
+        "type": "beslut",
+        "voting": null
+      }
+    ],
+    "title": "Ingared 4:5, strandskyddsdispens för två enbostadshus"
+  },
+  {
+    "_link_flag": "Möjlig dubblett av a-2019-0079 (titel-likhet 1.00) — ej auto-sammanslagen",
+    "category": "övrigt",
+    "diarienummer": "2019.005 SBN",
+    "id": "a-2019-0172",
+    "initiativ_typ": "styrelseforslag",
+    "initiators": [],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "avgjort",
+    "steps": [
+      {
+        "date": "2019-11-18",
+        "decision": "bifall",
+        "instance": "samhallsbyggnadsnamnden",
+        "protocol_anteckning": [],
+        "quote": "Samhällsbyggnadsnämnden tar del av redovisningen och lägger den till handlingarna.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/samhallsbyggnadsnamnden/2019-11-18/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/samhallsbyggnadsnamnden/mote-2019-11-18/protocol/protokoll-sbn-2019-11-18pdf?downloadMode=open",
+          "protocol_ref": "§209 SAMHALLSBYGGNADSNAMNDEN 2019-11-18"
+        },
+        "step_id": "sbn-209-beslut",
+        "type": "beslut",
+        "voting": null
+      }
+    ],
+    "title": "Delegerade beslut 2019"
+  },
+  {
+    "_link_flag": "Möjlig dubblett av a-2019-0080 (titel-likhet 1.00) — ej auto-sammanslagen",
+    "category": "övrigt",
+    "diarienummer": "2019.006 SBN",
+    "id": "a-2019-0173",
+    "initiativ_typ": "styrelseforslag",
+    "initiators": [],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "avgjort",
+    "steps": [
+      {
+        "date": "2019-11-18",
+        "decision": "bifall",
+        "instance": "samhallsbyggnadsnamnden",
+        "protocol_anteckning": [],
+        "quote": "Samhällsbyggnadsnämnden tar del av skrivelserna och lägger dem till handlingarna.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/samhallsbyggnadsnamnden/2019-11-18/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/samhallsbyggnadsnamnden/mote-2019-11-18/protocol/protokoll-sbn-2019-11-18pdf?downloadMode=open",
+          "protocol_ref": "§210 SAMHALLSBYGGNADSNAMNDEN 2019-11-18"
+        },
+        "step_id": "sbn-210-beslut",
+        "type": "beslut",
+        "voting": null
+      }
+    ],
+    "title": "Meddelanden 2019"
+  },
+  {
+    "_link_flag": "Möjlig dubblett av a-2019-0103 (titel-likhet 1.00) — ej auto-sammanslagen",
+    "category": "övrigt",
+    "diarienummer": "2019.617 KS",
+    "id": "a-2019-0174",
+    "initiativ_typ": "styrelseforslag",
+    "initiators": [],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "pågående",
+    "steps": [
+      {
+        "date": "2019-11-11",
+        "decision": "bifall",
+        "instance": "kommunstyrelsen",
+        "protocol_anteckning": [
+          {
+            "parties": [
+              "s"
+            ],
+            "quote": "Socialdemokraterna ser positivt på den nya styrmodellen med ett ökat fokus på mål-och resultatstyrning samt förändringar med fokusområden och färre antal mål. Vi anser dock att avsnittet om kvalitetsstyrning har för låg ambitionsnivå i och med de stora utmaningar som vi har."
+          }
+        ],
+        "quote": "Kommunstyrelsens förslag till kommunfullmäktige för beslut:\n1. Styrmodell för Alingsås kommun antas.\n2. Styrmodellen gäller från 1 januari 2020.\n3. Uppföljning av Agenda 2030 ersätter tidigare miljö- och sociala boksluten.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/kommunstyrelsen/2019-11-11/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunstyrelsen/mote-2019-11-11/protocol/protokoll-for-ks-den-11-november-2019pdf-96947?downloadMode=open",
+          "protocol_ref": "§194 KOMMUNSTYRELSEN 2019-11-11"
+        },
+        "step_id": "ks-194-beslut",
+        "type": "beslut",
+        "voting": {
+          "note": "Röstfördelning ej redovisad i protokollet",
+          "recorded": false
+        }
+      }
+    ],
+    "title": "Styrmodell för Alingsås kommun, revidering"
+  },
+  {
+    "_link_flag": "Möjlig dubblett av a-2019-0104 (titel-likhet 1.00) — ej auto-sammanslagen",
+    "category": "ekonomi",
+    "diarienummer": "2019.006 KS",
+    "id": "a-2019-0175",
+    "initiativ_typ": "styrelseforslag",
+    "initiators": [],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "pågående",
+    "steps": [
+      {
+        "date": "2019-11-11",
+        "decision": "bifall",
+        "instance": "kommunstyrelsen",
+        "protocol_anteckning": [],
+        "quote": "Kommunstyrelsens förslag till kommunfullmäktige för beslut:\n1. Budget för Alingsås kommun 2020-2022 antas.\n2. Skattesatsen är oförändrad och fastställs till 21,36 procent.\n3. Tillväxtprogram 2020-2029 antas.\n4. Policy för ekonomistyrning antas.",
+        "reservations": [
+          {
+            "parties": [
+              "sd",
+              "v",
+              "mp",
+              "s"
+            ],
+            "quote": "Glenn Pettersson (SD), Boris Jernskiegg (SD), Martin Lindberg (V), Anna Hansson (MP), Simon Waern (S), Björn Wallin Salthammer (S), Pär-Göran Björkman (S) och Anita Hedén Unosson (S) reserverar sig till förmån för egna förslag."
+          }
+        ],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/kommunstyrelsen/2019-11-11/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunstyrelsen/mote-2019-11-11/protocol/protokoll-for-ks-den-11-november-2019pdf-96947?downloadMode=open",
+          "protocol_ref": "§195 KOMMUNSTYRELSEN 2019-11-11"
+        },
+        "step_id": "ks-195-beslut",
+        "type": "beslut",
+        "voting": {
+          "note": "Röstfördelning ej redovisad i protokollet",
+          "recorded": false
+        }
+      }
+    ],
+    "title": "Budget 2020-2022 för Alingsås kommun"
+  },
+  {
+    "_link_flag": "Möjlig dubblett av a-2024-0395 (titel-likhet 0.67) — ej auto-sammanslagen",
+    "category": "övrigt",
+    "diarienummer": "2019.640 KS",
+    "id": "a-2019-0176",
+    "initiativ_typ": "styrelseforslag",
+    "initiators": [],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "pågående",
+    "steps": [
+      {
+        "date": "2019-11-11",
+        "decision": "bifall",
+        "instance": "kommunstyrelsen",
+        "protocol_anteckning": [],
+        "quote": "Kommunstyrelsens beslut:\nUnder förutsättning av att kommunfullmäktige beslutar att upphäva nuvarande riktlinjer för pension, antas riktlinjer pension för anställda i Alingsås kommun.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/kommunstyrelsen/2019-11-11/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunstyrelsen/mote-2019-11-11/protocol/protokoll-for-ks-den-11-november-2019pdf-96947?downloadMode=open",
+          "protocol_ref": "§196 KOMMUNSTYRELSEN 2019-11-11"
+        },
+        "step_id": "ks-196-beslut",
+        "type": "beslut",
+        "voting": {
+          "note": "Röstfördelning ej redovisad i protokollet",
+          "recorded": false
+        }
+      }
+    ],
+    "title": "Riktlinjer pension för anställda i Alingsås kommun"
+  },
+  {
+    "_link_flag": "Möjlig dubblett av a-2022-0614 (titel-likhet 0.73) — ej auto-sammanslagen",
+    "category": "ekonomi",
+    "diarienummer": "2019.693 KS",
+    "id": "a-2019-0177",
+    "initiativ_typ": "styrelseforslag",
+    "initiators": [],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "avgjort",
+    "steps": [
+      {
+        "date": "2019-10-30",
+        "decision": "bifall",
+        "instance": "kommunfullmaktige",
+        "protocol_anteckning": [],
+        "quote": "Kommunfullmäktige tar del av revisorernas rapporter för delårsbokslut 2019 som underlag till ställningstagande i ärendet delårsbokslut 2019 Alingsås kommun.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/kommunfullmaktige/2019-10-30/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunfullmaktige/mote-2019-10-30/protocol/protokoll-for-kf-30-oktober-2019pdf-77890?downloadMode=open",
+          "protocol_ref": "§197 KOMMUNFULLMAKTIGE 2019-10-30"
+        },
+        "step_id": "kf-197-beslut",
+        "type": "beslut",
+        "voting": null
+      }
+    ],
+    "title": "Revisorernas bedömning av delårsrapport augusti 2019 för Alingsåskommun samt för Alingsås och Vårgårda Räddningstjänstförbund"
+  },
+  {
+    "_link_flag": "Möjlig dubblett av a-2023-0663 (titel-likhet 0.83) — ej auto-sammanslagen",
+    "category": "övrigt",
+    "diarienummer": "2019.273 KS",
+    "id": "a-2019-0178",
+    "initiativ_typ": "styrelseforslag",
+    "initiators": [],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "avgjort",
+    "steps": [
+      {
+        "date": "2019-10-14",
+        "decision": "tillstyrker",
+        "instance": "kommunstyrelsen",
+        "protocol_anteckning": [],
+        "quote": "Kommunstyrelsen har den 14 oktober 2019, § 168 behandlat ärendet och lämnat följande förslag till kommunfullmäktige för beslut: Strategi för Alingsås kommuns arbete med krisberedskap och civilt försvar 2019-2022 antas.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/kommunfullmaktige/2019-10-30/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunfullmaktige/mote-2019-10-30/protocol/protokoll-for-kf-30-oktober-2019pdf-77890?downloadMode=open",
+          "protocol_ref": "§199 KOMMUNFULLMAKTIGE 2019-10-30"
+        },
+        "step_id": "ks-199-beredning",
+        "type": "beredning",
+        "voting": null
+      },
+      {
+        "date": "2019-10-30",
+        "decision": "bifall",
+        "instance": "kommunfullmaktige",
+        "protocol_anteckning": [],
+        "quote": "Strategi för Alingsås kommuns arbete med krisberedskap och civilt försvar 2019-2022 antas.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/kommunfullmaktige/2019-10-30/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunfullmaktige/mote-2019-10-30/protocol/protokoll-for-kf-30-oktober-2019pdf-77890?downloadMode=open",
+          "protocol_ref": "§199 KOMMUNFULLMAKTIGE 2019-10-30"
+        },
+        "step_id": "kf-199-beslut",
+        "type": "beslut",
+        "voting": {
+          "note": "Röstfördelning ej redovisad i protokollet",
+          "recorded": false
+        }
+      }
+    ],
+    "title": "Strategi för Alingsås kommuns arbete med krisberedskap och civilt försvar"
+  },
+  {
+    "category": "miljö-klimat",
+    "diarienummer": "2016.813 KS",
+    "id": "a-2016-0001",
+    "initiativ_typ": "motion",
+    "initiators": [
+      {
+        "name": "Thomas Pettersson",
+        "party": "c"
+      }
+    ],
+    "mandatperioder": [
+      "2014-2018",
+      "2018-2022"
+    ],
+    "status": "avgjort",
+    "steps": [
+      {
+        "date": "2016-12-14",
+        "decision": null,
+        "instance": "kommunfullmaktige",
+        "protocol_anteckning": [],
+        "quote": "Thomas Pettersson (C) lämnade till kommunfullmäktige den 14 december 2016, § 286 en motion om att införa strukturerade riskanalyser inom dricksvattenförsörjning.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/kommunfullmaktige/2019-10-30/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunfullmaktige/mote-2019-10-30/protocol/protokoll-for-kf-30-oktober-2019pdf-77890?downloadMode=open",
+          "protocol_ref": "§200 KOMMUNFULLMAKTIGE 2019-10-30"
+        },
+        "step_id": "kf-200-motion-inlamnad",
+        "type": "motion_inlamnad",
+        "voting": null
+      },
+      {
+        "date": "2018-05-30",
+        "decision": null,
+        "instance": "kommunfullmaktige",
+        "protocol_anteckning": [],
+        "quote": "Kommunfullmäktige behandlade motionssvaret den 30 maj 2018, § 100 och beslutade att återremittera ärendet för att erhålla fördjupad kunskap, då ny information fördes fram från talarstolen under kommunfullmäktiges sammanträde.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/kommunfullmaktige/2019-10-30/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunfullmaktige/mote-2019-10-30/protocol/protokoll-for-kf-30-oktober-2019pdf-77890?downloadMode=open",
+          "protocol_ref": "§200 KOMMUNFULLMAKTIGE 2019-10-30"
+        },
+        "step_id": "kf-200-aterremiss-1",
+        "type": "beslut",
+        "voting": null
+      },
+      {
+        "date": "2019-04-08",
+        "decision": null,
+        "instance": "kommunstyrelsen",
+        "protocol_anteckning": [],
+        "quote": "Kommunstyrelsen behandlade ett nytt motionssvar den 8 april 2019, § 69 och beslutade att återremittera motionen för kostnadsberäkning av ett genomförande av strukturerade riskanalyser.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/kommunfullmaktige/2019-10-30/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunfullmaktige/mote-2019-10-30/protocol/protokoll-for-kf-30-oktober-2019pdf-77890?downloadMode=open",
+          "protocol_ref": "§200 KOMMUNFULLMAKTIGE 2019-10-30"
+        },
+        "step_id": "ks-200-aterremiss-2",
+        "type": "beredning",
+        "voting": null
+      },
+      {
+        "date": "2019-10-14",
+        "decision": null,
+        "instance": "kommunstyrelsen",
+        "protocol_anteckning": [],
+        "quote": "Kommunstyrelsen har den 14 oktober 2019, § 169 behandlat ärendet.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/kommunfullmaktige/2019-10-30/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunfullmaktige/mote-2019-10-30/protocol/protokoll-for-kf-30-oktober-2019pdf-77890?downloadMode=open",
+          "protocol_ref": "§200 KOMMUNFULLMAKTIGE 2019-10-30"
+        },
+        "step_id": "ks-200-beredning-2",
+        "type": "beredning",
+        "voting": null
+      },
+      {
+        "date": "2019-10-30",
+        "decision": "avslag",
+        "instance": "kommunfullmaktige",
+        "protocol_anteckning": [],
+        "quote": "Motionen avslås.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/kommunfullmaktige/2019-10-30/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunfullmaktige/mote-2019-10-30/protocol/protokoll-for-kf-30-oktober-2019pdf-77890?downloadMode=open",
+          "protocol_ref": "§200 KOMMUNFULLMAKTIGE 2019-10-30"
+        },
+        "step_id": "kf-200-beslut",
+        "type": "beslut",
+        "voting": null
+      }
+    ],
+    "title": "Svar på motion angående införande av strukturerade riskanalyser inom dricksvattenförsörjning - Thomas Pettersson (C)"
+  },
+  {
+    "category": "övrigt",
+    "diarienummer": "2019.192 KS",
+    "id": "a-2019-0179",
+    "initiativ_typ": "motion",
+    "initiators": [
+      {
+        "name": "Birgitta Larsson",
+        "party": "s"
+      },
+      {
+        "name": "Simon Wærn",
+        "party": "s"
+      },
+      {
+        "name": "Sebastian Aronsson",
+        "party": "s"
+      }
+    ],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "avgjort",
+    "steps": [
+      {
+        "date": "2019-02-27",
+        "decision": null,
+        "instance": "kommunfullmaktige",
+        "protocol_anteckning": [],
+        "quote": "Birgitta Larsson (S), Simon Waern (S) och Sebastian Aronsson (S) har till kommunfullmäktige den 27 februari 2019, § 42 lämnat in en motion om ökat utnyttjande av kommunala lokaler för ett stärkt föreningsliv.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/kommunfullmaktige/2019-10-30/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunfullmaktige/mote-2019-10-30/protocol/protokoll-for-kf-30-oktober-2019pdf-77890?downloadMode=open",
+          "protocol_ref": "§201 KOMMUNFULLMAKTIGE 2019-10-30"
+        },
+        "step_id": "kf-201-motion-inlamnad",
+        "type": "motion_inlamnad",
+        "voting": null
+      },
+      {
+        "date": "2019-10-14",
+        "decision": null,
+        "instance": "kommunstyrelsen",
+        "protocol_anteckning": [],
+        "quote": "Kommunstyrelsen har den 14 oktober 2019, § 201 behandlat ärendet.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/kommunfullmaktige/2019-10-30/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunfullmaktige/mote-2019-10-30/protocol/protokoll-for-kf-30-oktober-2019pdf-77890?downloadMode=open",
+          "protocol_ref": "§201 KOMMUNFULLMAKTIGE 2019-10-30"
+        },
+        "step_id": "ks-201-beredning",
+        "type": "beredning",
+        "voting": null
+      },
+      {
+        "date": "2019-10-30",
+        "decision": "besvarad",
+        "instance": "kommunfullmaktige",
+        "protocol_anteckning": [
+          {
+            "parties": [
+              "s"
+            ],
+            "quote": "Det är positivt att föreningslivet redan idag har möjlighet att nyttja vissa kommunala lokaler och att ett E-tjänstsystem för bokningar har införts. Vi kan dock konstatera att kunskapen om denna möjligheten bland föreningarna i Alingsås tycks vara mycket låg."
+          }
+        ],
+        "quote": "Motionen anses besvarad.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/kommunfullmaktige/2019-10-30/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunfullmaktige/mote-2019-10-30/protocol/protokoll-for-kf-30-oktober-2019pdf-77890?downloadMode=open",
+          "protocol_ref": "§201 KOMMUNFULLMAKTIGE 2019-10-30"
+        },
+        "step_id": "kf-201-beslut",
+        "type": "beslut",
+        "voting": null
+      }
+    ],
+    "title": "Svar på motion angående ökat samnyttjande av kommunala lokaler: för ett stärkt föreningsliv! - Birgitta Larsson (S), Simon Wærn (S) och Sebastian Aronsson (S)"
+  },
+  {
+    "category": "vård-omsorg",
+    "diarienummer": "2019.408 KS",
+    "id": "a-2019-0180",
+    "initiativ_typ": "motion",
+    "initiators": [
+      {
+        "name": "Glenn Pettersson",
+        "party": "sd"
+      }
+    ],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "avgjort",
+    "steps": [
+      {
+        "date": "2019-05-29",
+        "decision": null,
+        "instance": "kommunfullmaktige",
+        "protocol_anteckning": [],
+        "quote": "Glenn Pettersson (SD) har till kommunfullmäktige den 29 maj 2019, § 111 lämnat en motion om tandvård för fattiga pensionärer.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/kommunfullmaktige/2019-10-30/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunfullmaktige/mote-2019-10-30/protocol/protokoll-for-kf-30-oktober-2019pdf-77890?downloadMode=open",
+          "protocol_ref": "§202 KOMMUNFULLMAKTIGE 2019-10-30"
+        },
+        "step_id": "kf-202-motion-inlamnad",
+        "type": "motion_inlamnad",
+        "voting": null
+      },
+      {
+        "date": "2019-08-28",
+        "decision": null,
+        "instance": "socialnamnden",
+        "protocol_anteckning": [],
+        "quote": "Socialnämnden har behandlat ärendet den 28 augusti 2019, § 78. Socialnämnden har genomfört en utredning, i enlighet med motionens intention, där bland annat följande framgår: Personer över 65 år kan ansöka om både bostadstillägg och äldreförsörjningsstöd hos Pensionsmyndigheten om man saknar tillräcklig pension för att kunna ha en skälig levnadsnivå.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/kommunfullmaktige/2019-10-30/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunfullmaktige/mote-2019-10-30/protocol/protokoll-for-kf-30-oktober-2019pdf-77890?downloadMode=open",
+          "protocol_ref": "§202 KOMMUNFULLMAKTIGE 2019-10-30"
+        },
+        "step_id": "namnd-202-socialnamnden",
+        "type": "namndyttrande",
+        "voting": null
+      },
+      {
+        "date": "2019-10-14",
+        "decision": "tillstyrker",
+        "instance": "kommunstyrelsen",
+        "protocol_anteckning": [],
+        "quote": "Kommunstyrelsen har den 14 oktober 2019, § 171 behandlat ärendet och lämnat följande förslag till kommunfullmäktige för beslut: Motionen anses besvarad.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/kommunfullmaktige/2019-10-30/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunfullmaktige/mote-2019-10-30/protocol/protokoll-for-kf-30-oktober-2019pdf-77890?downloadMode=open",
+          "protocol_ref": "§202 KOMMUNFULLMAKTIGE 2019-10-30"
+        },
+        "step_id": "ks-202-beredning",
+        "type": "beredning",
+        "voting": null
+      },
+      {
+        "date": "2019-10-30",
+        "decision": "besvarad",
+        "instance": "kommunfullmaktige",
+        "protocol_anteckning": [],
+        "quote": "Motionen anses besvarad.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/kommunfullmaktige/2019-10-30/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunfullmaktige/mote-2019-10-30/protocol/protokoll-for-kf-30-oktober-2019pdf-77890?downloadMode=open",
+          "protocol_ref": "§202 KOMMUNFULLMAKTIGE 2019-10-30"
+        },
+        "step_id": "kf-202-beslut",
+        "type": "beslut",
+        "voting": {
+          "note": "Röstfördelning ej redovisad i protokollet",
+          "recorded": false
+        }
+      }
+    ],
+    "title": "Svar på motion om tandvård för fattiga pensionärer - Glenn Pettersson (SD)"
+  },
+  {
+    "category": "miljö-klimat",
+    "diarienummer": "2019.432 KS",
+    "id": "a-2019-0181",
+    "initiativ_typ": "motion",
+    "initiators": [
+      {
+        "name": "Amanda Andersson",
+        "party": "mp"
+      }
+    ],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "avgjort",
+    "steps": [
+      {
+        "date": "2019-05-29",
+        "decision": null,
+        "instance": "kommunfullmaktige",
+        "protocol_anteckning": [],
+        "quote": "Amanda Andersson (MP) lämnade den 29 maj 2019, § 112 en motion till kommunfullmäktige om deltagande i Sveriges Ekokommuner (SEKOM).",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/kommunfullmaktige/2019-10-30/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunfullmaktige/mote-2019-10-30/protocol/protokoll-for-kf-30-oktober-2019pdf-77890?downloadMode=open",
+          "protocol_ref": "§203 KOMMUNFULLMAKTIGE 2019-10-30"
+        },
+        "step_id": "kf-203-motion-inlamnad",
+        "type": "motion_inlamnad",
+        "voting": null
+      },
+      {
+        "date": "2019-10-14",
+        "decision": "avstyrker",
+        "instance": "kommunstyrelsen",
+        "protocol_anteckning": [],
+        "quote": "Kommunstyrelsen har den 14 oktober 2019, § 172 behandlat ärendet och lämnat följande förslag till beslut: Motionen avslås.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/kommunfullmaktige/2019-10-30/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunfullmaktige/mote-2019-10-30/protocol/protokoll-for-kf-30-oktober-2019pdf-77890?downloadMode=open",
+          "protocol_ref": "§203 KOMMUNFULLMAKTIGE 2019-10-30"
+        },
+        "step_id": "ks-203-beredning",
+        "type": "beredning",
+        "voting": null
+      },
+      {
+        "date": "2019-10-30",
+        "decision": "avslag",
+        "instance": "kommunfullmaktige",
+        "protocol_anteckning": [],
+        "quote": "Med 39 ja-röster mot 11 nej-röster bifalls kommunstyrelsens förslag till beslut.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/kommunfullmaktige/2019-10-30/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunfullmaktige/mote-2019-10-30/protocol/protokoll-for-kf-30-oktober-2019pdf-77890?downloadMode=open",
+          "protocol_ref": "§203 KOMMUNFULLMAKTIGE 2019-10-30"
+        },
+        "step_id": "kf-203-beslut",
+        "type": "beslut",
+        "voting": {
+          "question": "Ja-röst för bifall till kommunstyrelsens förslag. Nej-röst för bifall till motionen.",
+          "recorded": true,
+          "result": {
+            "avstar": 0,
+            "ja": 39,
+            "nej": 11
+          }
+        }
+      }
+    ],
+    "title": "Svar på motion om medlemskap i Sveriges Ekokommuner - Amanda Andersson (MP)"
+  },
+  {
+    "category": "infrastruktur",
+    "diarienummer": "2018.461 KS",
+    "id": "a-2018-0003",
+    "initiativ_typ": "motion",
+    "initiators": [
+      {
+        "name": "Anita Brodén",
+        "party": "l"
+      },
+      {
+        "name": "Kristina Grapenholm",
+        "party": "l"
+      },
+      {
+        "name": "Per Palm",
+        "party": "l"
+      }
+    ],
+    "mandatperioder": [
+      "2014-2018",
+      "2018-2022"
+    ],
+    "status": "avgjort",
+    "steps": [
+      {
+        "date": "2018-09-05",
+        "decision": null,
+        "instance": "kommunfullmaktige",
+        "protocol_anteckning": [],
+        "quote": "Anita Brodén (L), Kristina Grapenholm (L) och Per Palm (L) har till kommunfullmäktige den 5 september 2018 § 152 inlämnat en motion om att starta en utredning om placering av E20",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/kommunfullmaktige/2019-10-30/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunfullmaktige/mote-2019-10-30/protocol/protokoll-for-kf-30-oktober-2019pdf-77890?downloadMode=open",
+          "protocol_ref": "§204 KOMMUNFULLMAKTIGE 2019-10-30"
+        },
+        "step_id": "kf-204-motion-inlamnad",
+        "type": "motion_inlamnad",
+        "voting": null
+      },
+      {
+        "date": "2019-10-14",
+        "decision": null,
+        "instance": "kommunstyrelsen",
+        "protocol_anteckning": [],
+        "quote": "Kommunstyrelsen har den 14 oktober 2019, § 173 behandlat ärendet.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/kommunfullmaktige/2019-10-30/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunfullmaktige/mote-2019-10-30/protocol/protokoll-for-kf-30-oktober-2019pdf-77890?downloadMode=open",
+          "protocol_ref": "§204 KOMMUNFULLMAKTIGE 2019-10-30"
+        },
+        "step_id": "ks-204-beredning",
+        "type": "beredning",
+        "voting": null
+      },
+      {
+        "date": "2019-10-30",
+        "decision": "besvarad",
+        "instance": "kommunfullmaktige",
+        "protocol_anteckning": [
+          {
+            "parties": [
+              "l"
+            ],
+            "quote": "Liberalerna anser det vara nödvändigt att kommunstyrelsen löpande, samt kommunfullmäktige på förslagsvis halvårsbasis, uppdateras och hålls väl informerade om hur kommunen genom sin aktiva medverkan i Västra Stambanegruppen"
+          }
+        ],
+        "quote": "Motionen anses besvarad.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/kommunfullmaktige/2019-10-30/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunfullmaktige/mote-2019-10-30/protocol/protokoll-for-kf-30-oktober-2019pdf-77890?downloadMode=open",
+          "protocol_ref": "§204 KOMMUNFULLMAKTIGE 2019-10-30"
+        },
+        "step_id": "kf-204-beslut",
+        "type": "beslut",
+        "voting": null
+      }
+    ],
+    "title": "Svar på motion angående utredning om placering av E20 - Anita Brodén (L), Kristina Grapenholm (L) och Per Palm (L)"
+  },
+  {
+    "category": "miljö-klimat",
+    "diarienummer": "2019.521 KS",
+    "id": "a-2019-0182",
+    "initiativ_typ": "motion",
+    "initiators": [
+      {
+        "name": "Anna Hansson",
+        "party": "mp"
+      },
+      {
+        "name": "Christian Wiberg",
+        "party": "mp"
+      },
+      {
+        "name": "Britt-Marie Kuylenstierna",
+        "party": "mp"
+      }
+    ],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "avgjort",
+    "steps": [
+      {
+        "date": "2019-09-04",
+        "decision": null,
+        "instance": "kommunfullmaktige",
+        "protocol_anteckning": [],
+        "quote": "Anna Hansson (MP), Christian Wiberg (MP) och Britt-Marie Kuylenstierna MP) har till kommunfullmäktige den 4 september 2019, § 154 lämnat en motion om att utlysa klimatnödläge i Alingsås kommun",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/kommunfullmaktige/2019-10-30/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunfullmaktige/mote-2019-10-30/protocol/protokoll-for-kf-30-oktober-2019pdf-77890?downloadMode=open",
+          "protocol_ref": "§206 KOMMUNFULLMAKTIGE 2019-10-30"
+        },
+        "step_id": "kf-206-motion-inlamnad",
+        "type": "motion_inlamnad",
+        "voting": null
+      },
+      {
+        "date": "2019-10-14",
+        "decision": "avstyrker",
+        "instance": "kommunstyrelsen",
+        "protocol_anteckning": [],
+        "quote": "Kommunstyrelsen har den 14 oktober 2019, § 174 behandlat ärendet och lämnat följande förslag till kommunfullmäktige för beslut: Motionen avslås.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/kommunfullmaktige/2019-10-30/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunfullmaktige/mote-2019-10-30/protocol/protokoll-for-kf-30-oktober-2019pdf-77890?downloadMode=open",
+          "protocol_ref": "§206 KOMMUNFULLMAKTIGE 2019-10-30"
+        },
+        "step_id": "ks-206-beredning",
+        "type": "beredning",
+        "voting": null
+      },
+      {
+        "date": "2019-10-30",
+        "decision": "avslag",
+        "instance": "kommunfullmaktige",
+        "protocol_anteckning": [],
+        "quote": "Med 46 ja-röster mot 3 nej-röster och 1 som avstår att rösta bifalls kommunstyrelsens förslag till beslut.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/kommunfullmaktige/2019-10-30/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunfullmaktige/mote-2019-10-30/protocol/protokoll-for-kf-30-oktober-2019pdf-77890?downloadMode=open",
+          "protocol_ref": "§206 KOMMUNFULLMAKTIGE 2019-10-30"
+        },
+        "step_id": "kf-206-aterremiss-omrostning",
+        "type": "beslut",
+        "voting": {
+          "question": "Ja-röst för bifall till kommunstyrelsens förslag. Nej-röst för återremiss av ärendet.",
+          "recorded": true,
+          "result": {
+            "avstar": 1,
+            "ja": 46,
+            "nej": 3
+          }
+        }
+      },
+      {
+        "date": "2019-10-30",
+        "decision": "avslag",
+        "instance": "kommunfullmaktige",
+        "protocol_anteckning": [
+          {
+            "parties": [
+              "s"
+            ],
+            "quote": "Att världen idag befinner sig i ett verkligt nödläge vad gäller klimatet är alldeles uppenbart. För att möta klimathotet måste även lokalsamhället och vi som kommun agera och dra vårt strå till stacken. Att utlysa klimatnödläge är en symbolisk gest."
+          }
+        ],
+        "quote": "Med 44 ja-röster mot 6 nej-röster bifalls kommunstyrelsens förslag till beslut.",
+        "reservations": [
+          {
+            "parties": [
+              "mp"
+            ],
+            "quote": "Anna Hansson (MP), Britt-Marie Kuylenstierna (MP) och Amanda Andersson (MP) reserverar sig till förmån för egna förslag."
+          }
+        ],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/kommunfullmaktige/2019-10-30/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunfullmaktige/mote-2019-10-30/protocol/protokoll-for-kf-30-oktober-2019pdf-77890?downloadMode=open",
+          "protocol_ref": "§206 KOMMUNFULLMAKTIGE 2019-10-30"
+        },
+        "step_id": "kf-206-beslut",
+        "type": "beslut",
+        "voting": {
+          "question": "Ja-röst för bifall till kommunstyrelsens förslag. Nej-röst för bifall till motionen.",
+          "recorded": true,
+          "result": {
+            "avstar": 0,
+            "ja": 44,
+            "nej": 6
+          }
+        }
+      }
+    ],
+    "title": "Svar på motion om att utlysa klimatnödläge i Alingsås kommun - Anna Hansson (MP), Christian Wiberg (MP) och Britt-Marie Kuylenstierna (MP)"
+  },
+  {
+    "category": "övrigt",
+    "diarienummer": "2014.283 KS",
+    "id": "a-2019-0183",
+    "initiativ_typ": "styrelseforslag",
+    "initiators": [],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "avgjort",
+    "steps": [
+      {
+        "date": "2019-10-14",
+        "decision": null,
+        "instance": "kommunstyrelsen",
+        "protocol_anteckning": [],
+        "quote": "Kommunstyrelsen har den 14 oktober, § 176 behandlat ärendet.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/kommunfullmaktige/2019-10-30/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunfullmaktige/mote-2019-10-30/protocol/protokoll-for-kf-30-oktober-2019pdf-77890?downloadMode=open",
+          "protocol_ref": "§207 KOMMUNFULLMAKTIGE 2019-10-30"
+        },
+        "step_id": "ks-207-beredning",
+        "type": "beredning",
+        "voting": null
+      },
+      {
+        "date": "2019-10-30",
+        "decision": "avslag",
+        "instance": "kommunfullmaktige",
+        "protocol_anteckning": [],
+        "quote": "Uppdraget att ta fram en konsekvensanalys och utredning om ansvarsfördelning gällande Nolhaga park genomförs ej.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/kommunfullmaktige/2019-10-30/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunfullmaktige/mote-2019-10-30/protocol/protokoll-for-kf-30-oktober-2019pdf-77890?downloadMode=open",
+          "protocol_ref": "§207 KOMMUNFULLMAKTIGE 2019-10-30"
+        },
+        "step_id": "kf-207-beslut",
+        "type": "beslut",
+        "voting": null
+      }
+    ],
+    "title": "Ansvarsutredning - Alingsås verksamhetsparker"
+  },
+  {
+    "category": "ekonomi",
+    "diarienummer": "2018.438 KS",
+    "id": "a-2019-0184",
+    "initiativ_typ": "styrelseforslag",
+    "initiators": [],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "avgjort",
+    "steps": [
+      {
+        "date": "2019-10-14",
+        "decision": null,
+        "instance": "kommunstyrelsen",
+        "protocol_anteckning": [],
+        "quote": "Kommunstyrelsen har den 14 oktober 2019, § 177 behandlat ärendet.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/kommunfullmaktige/2019-10-30/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunfullmaktige/mote-2019-10-30/protocol/protokoll-for-kf-30-oktober-2019pdf-77890?downloadMode=open",
+          "protocol_ref": "§208 KOMMUNFULLMAKTIGE 2019-10-30"
+        },
+        "step_id": "ks-208-beredning",
+        "type": "beredning",
+        "voting": null
+      },
+      {
+        "date": "2019-10-30",
+        "decision": "bifall",
+        "instance": "kommunfullmaktige",
+        "protocol_anteckning": [],
+        "quote": "Den samlade rapporten över Alingsås kommuns ekonomiska situation 2013-2018 godkänns.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/kommunfullmaktige/2019-10-30/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunfullmaktige/mote-2019-10-30/protocol/protokoll-for-kf-30-oktober-2019pdf-77890?downloadMode=open",
+          "protocol_ref": "§208 KOMMUNFULLMAKTIGE 2019-10-30"
+        },
+        "step_id": "kf-208-beslut",
+        "type": "beslut",
+        "voting": null
+      }
+    ],
+    "title": "Samlad rapport över Alingsås kommuns ekonomiska situation 2013 - 2018"
+  },
+  {
+    "category": "övrigt",
+    "diarienummer": "2019.549 KS",
+    "id": "a-2019-0185",
+    "initiativ_typ": "styrelseforslag",
+    "initiators": [],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "avgjort",
+    "steps": [
+      {
+        "date": "2019-10-14",
+        "decision": null,
+        "instance": "kommunstyrelsen",
+        "protocol_anteckning": [],
+        "quote": "Kommunstyrelsen har den 14 oktober 2019, § 178 behandlat ärendet.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/kommunfullmaktige/2019-10-30/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunfullmaktige/mote-2019-10-30/protocol/protokoll-for-kf-30-oktober-2019pdf-77890?downloadMode=open",
+          "protocol_ref": "§209 KOMMUNFULLMAKTIGE 2019-10-30"
+        },
+        "step_id": "ks-209-beredning",
+        "type": "beredning",
+        "voting": null
+      },
+      {
+        "date": "2019-10-30",
+        "decision": "bifall",
+        "instance": "kommunfullmaktige",
+        "protocol_anteckning": [],
+        "quote": "Säkerhetspolicy antas.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/kommunfullmaktige/2019-10-30/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunfullmaktige/mote-2019-10-30/protocol/protokoll-for-kf-30-oktober-2019pdf-77890?downloadMode=open",
+          "protocol_ref": "§209 KOMMUNFULLMAKTIGE 2019-10-30"
+        },
+        "step_id": "kf-209-beslut",
+        "type": "beslut",
+        "voting": null
+      }
+    ],
+    "title": "Säkerhetspolicy"
+  },
+  {
+    "_link_flag": "Möjlig dubblett av a-2023-0467 (titel-likhet 0.80) — ej auto-sammanslagen",
+    "category": "demokrati",
+    "diarienummer": "2019.679 KS",
+    "id": "a-2019-0186",
+    "initiativ_typ": "styrelseforslag",
+    "initiators": [],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "avgjort",
+    "steps": [
+      {
+        "date": "2019-10-14",
+        "decision": null,
+        "instance": "kommunstyrelsen",
+        "protocol_anteckning": [],
+        "quote": "Kommunstyrelsen har den 14 oktober 2019, § 179 behandlat ärendet.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/kommunfullmaktige/2019-10-30/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunfullmaktige/mote-2019-10-30/protocol/protokoll-for-kf-30-oktober-2019pdf-77890?downloadMode=open",
+          "protocol_ref": "§210 KOMMUNFULLMAKTIGE 2019-10-30"
+        },
+        "step_id": "ks-210-beredning",
+        "type": "beredning",
+        "voting": null
+      },
+      {
+        "date": "2019-10-30",
+        "decision": "bifall",
+        "instance": "kommunfullmaktige",
+        "protocol_anteckning": [],
+        "quote": "Föreslagen förbundsordning för Göteborgsregionens kommunalförbund fastställs.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/kommunfullmaktige/2019-10-30/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunfullmaktige/mote-2019-10-30/protocol/protokoll-for-kf-30-oktober-2019pdf-77890?downloadMode=open",
+          "protocol_ref": "§210 KOMMUNFULLMAKTIGE 2019-10-30"
+        },
+        "step_id": "kf-210-beslut",
+        "type": "beslut",
+        "voting": null
+      }
+    ],
+    "title": "Förslag till reviderad förbundsordning för Göteborgsregionens kommunalförbund"
+  },
+  {
+    "category": "barn-utbildning",
+    "diarienummer": "2019.719 KS",
+    "id": "a-2019-0187",
+    "initiativ_typ": "enkel_fraga",
+    "initiators": [
+      {
+        "name": "Stina Karlsson",
+        "party": "v"
+      }
+    ],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "avgjort",
+    "steps": [
+      {
+        "date": "2019-10-30",
+        "decision": null,
+        "instance": "kommunfullmaktige",
+        "protocol_anteckning": [],
+        "quote": "Vad tror du det beror på att Alingsås har backat från plats 116 till 236 bland landets 290 kommuner? Följdfrågan blir given: Vad finns det för planer för att vända prognosen till bättre resultat?",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/kommunfullmaktige/2019-10-30/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunfullmaktige/mote-2019-10-30/protocol/protokoll-for-kf-30-oktober-2019pdf-77890?downloadMode=open",
+          "protocol_ref": "§211 KOMMUNFULLMAKTIGE 2019-10-30"
+        },
+        "step_id": "kf-211-fraga-stalld",
+        "type": "enkel_fraga_stalld",
+        "voting": null
+      },
+      {
+        "date": "2019-10-30",
+        "decision": null,
+        "instance": "kommunfullmaktige",
+        "protocol_anteckning": [],
+        "quote": "Barn- och ungdomsnämndens ordförande Kent Perciwall (KD) besvarar frågan muntligt vid dagens sammanträde.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/kommunfullmaktige/2019-10-30/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunfullmaktige/mote-2019-10-30/protocol/protokoll-for-kf-30-oktober-2019pdf-77890?downloadMode=open",
+          "protocol_ref": "§211 KOMMUNFULLMAKTIGE 2019-10-30"
+        },
+        "step_id": "kf-211-fraga-svarad",
+        "type": "enkel_fraga_svarad",
+        "voting": null
+      }
+    ],
+    "title": "Enkel fråga till barn- och ungdomsnämndens ordförande om Lärarförbundets ranking Bästa skolkommun – Stina Karlsson (V)"
+  },
+  {
+    "_link_flag": "Möjlig dubblett av a-2019-0006 (titel-likhet 0.94) — ej auto-sammanslagen",
+    "category": "infrastruktur",
+    "diarienummer": "2019.714 KS",
+    "id": "a-2019-0188",
+    "initiativ_typ": "motion",
+    "initiators": [
+      {
+        "name": "Camilla Stensson",
+        "party": "s"
+      },
+      {
+        "name": "Anton César",
+        "party": "s"
+      },
+      {
+        "name": "Anita Hedén Unosson",
+        "party": "s"
+      },
+      {
+        "name": "Simon Waern",
+        "party": "s"
+      }
+    ],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "pågående",
+    "steps": [
+      {
+        "date": "2019-10-30",
+        "decision": null,
+        "instance": "kommunfullmaktige",
+        "protocol_anteckning": [],
+        "quote": "Camilla Stensson (S), Anton César (S), Anita Hedén Unosson (S) och Simon Waern (S) lämnar en motion med förslag om revidering av Alingsås kommuns bostadsförsörjningsprogram samt att komplettera programmet med en handlingsplan för bostadsbyggandet.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/kommunfullmaktige/2019-10-30/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunfullmaktige/mote-2019-10-30/protocol/protokoll-for-kf-30-oktober-2019pdf-77890?downloadMode=open",
+          "protocol_ref": "§212 KOMMUNFULLMAKTIGE 2019-10-30"
+        },
+        "step_id": "kf-212-motion-inlamnad",
+        "type": "motion_inlamnad",
+        "voting": null
+      },
+      {
+        "date": "2019-10-30",
+        "decision": null,
+        "instance": "kommunfullmaktige",
+        "protocol_anteckning": [],
+        "quote": "Motionen lämnas till kommunstyrelsen för beredning.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/kommunfullmaktige/2019-10-30/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunfullmaktige/mote-2019-10-30/protocol/protokoll-for-kf-30-oktober-2019pdf-77890?downloadMode=open",
+          "protocol_ref": "§212 KOMMUNFULLMAKTIGE 2019-10-30"
+        },
+        "step_id": "kf-212-remiss",
+        "type": "beslut",
+        "voting": null
+      }
+    ],
+    "title": "Motion om handlingsplan för bostadsbyggandet - Camilla Stensson (S), Anton César, Anita Hedén Unosson (S) och Simon Waern (S)"
+  },
+  {
+    "_link_flag": "Möjlig dubblett av a-2019-0007 (titel-likhet 0.80) — ej auto-sammanslagen",
+    "category": "demokrati",
+    "diarienummer": "2019.713 KS",
+    "id": "a-2019-0189",
+    "initiativ_typ": "motion",
+    "initiators": [
+      {
+        "name": "Björn Wallin Salthammer",
+        "party": "s"
+      },
+      {
+        "name": "Karin Johansson",
+        "party": "s"
+      },
+      {
+        "name": "Simon Waern",
+        "party": "s"
+      },
+      {
+        "name": "Roger Andersson",
+        "party": "s"
+      }
+    ],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "pågående",
+    "steps": [
+      {
+        "date": "2019-10-30",
+        "decision": null,
+        "instance": "kommunfullmaktige",
+        "protocol_anteckning": [],
+        "quote": "Björn Wallin Salthammer (S), Karin Johansson (S), Karin Johansson (S), Simon Waern (S) och Roger Andersson (S) lämnar en motion med förslag om Alingsås kommun ska avskaffa utmaningsrätten.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/kommunfullmaktige/2019-10-30/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunfullmaktige/mote-2019-10-30/protocol/protokoll-for-kf-30-oktober-2019pdf-77890?downloadMode=open",
+          "protocol_ref": "§213 KOMMUNFULLMAKTIGE 2019-10-30"
+        },
+        "step_id": "kf-213-motion-inlamnad",
+        "type": "motion_inlamnad",
+        "voting": null
+      },
+      {
+        "date": "2019-10-30",
+        "decision": null,
+        "instance": "kommunfullmaktige",
+        "protocol_anteckning": [],
+        "quote": "Motionen lämnas till kommunstyrelsen för beredning.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/kommunfullmaktige/2019-10-30/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunfullmaktige/mote-2019-10-30/protocol/protokoll-for-kf-30-oktober-2019pdf-77890?downloadMode=open",
+          "protocol_ref": "§213 KOMMUNFULLMAKTIGE 2019-10-30"
+        },
+        "step_id": "kf-213-remiss",
+        "type": "beslut",
+        "voting": null
+      }
+    ],
+    "title": "Motion om avskaffande av utmaningsrätten - Björn Wallin Salthammer (S), Karin Johansson (S), Simon Waern (S) och Roger Andersson (S)"
+  },
+  {
+    "category": "övrigt",
+    "diarienummer": "2019.724 KS",
+    "id": "a-2019-0190",
+    "initiativ_typ": "motion",
+    "initiators": [
+      {
+        "name": "Glenn Pettersson",
+        "party": "sd"
+      },
+      {
+        "name": "Boris Jernskiegg",
+        "party": "sd"
+      },
+      {
+        "name": "Agneta Grange",
+        "party": "sd"
+      },
+      {
+        "name": "Zandra Pettersson",
+        "party": "sd"
+      },
+      {
+        "name": "Otto Stryhn",
+        "party": "sd"
+      },
+      {
+        "name": "Kristian Poulsen",
+        "party": "sd"
+      },
+      {
+        "name": "Lars-Olof Jaeger",
+        "party": "sd"
+      }
+    ],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "pågående",
+    "steps": [
+      {
+        "date": "2019-10-30",
+        "decision": null,
+        "instance": "kommunfullmaktige",
+        "protocol_anteckning": [],
+        "quote": "Glenn Pettersson (S), Boris Jernskiegg (SD), Agneta Grange (SD), Zandra Pettersson (SD), Otto Stryhn (SD), Kristina Poulsen (SD) och Lars-Olof Jaeger (SD) lämnar en motion med förslag gällande återvändande IS-terrorister.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/kommunfullmaktige/2019-10-30/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunfullmaktige/mote-2019-10-30/protocol/protokoll-for-kf-30-oktober-2019pdf-77890?downloadMode=open",
+          "protocol_ref": "§214 KOMMUNFULLMAKTIGE 2019-10-30"
+        },
+        "step_id": "kf-214-motion-inlamnad",
+        "type": "motion_inlamnad",
+        "voting": null
+      },
+      {
+        "date": "2019-10-30",
+        "decision": null,
+        "instance": "kommunfullmaktige",
+        "protocol_anteckning": [],
+        "quote": "Motionen lämnas till kommunstyrelsen för beredning.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/kommunfullmaktige/2019-10-30/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunfullmaktige/mote-2019-10-30/protocol/protokoll-for-kf-30-oktober-2019pdf-77890?downloadMode=open",
+          "protocol_ref": "§214 KOMMUNFULLMAKTIGE 2019-10-30"
+        },
+        "step_id": "kf-214-remiss",
+        "type": "beslut",
+        "voting": null
+      }
+    ],
+    "title": "Motion om återvändande IS-krigare - Glenn Pettersson (SD), Boris Jernskiegg (SD), Agneta Grange (SD), Zandra Pettersson (SD), Otto Stryhn (SD), Kristian Poulsen (SD) och Lars-Olof Jaeger (SD)"
+  },
+  {
+    "_link_flag": "Möjlig dubblett av a-2020-0371 (titel-likhet 1.00) — ej auto-sammanslagen",
+    "category": "övrigt",
+    "diarienummer": "2019.140 SN",
+    "id": "a-2019-0191",
+    "initiativ_typ": "styrelseforslag",
+    "initiators": [],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "avgjort",
+    "steps": [
+      {
+        "date": "2019-10-29",
+        "decision": null,
+        "instance": "socialnamnden",
+        "protocol_anteckning": [],
+        "quote": "Socialnämnden har att fatta beslut om dag och tid för sina och arbetsutskottets sammanträdesdagar enligt 6 kapitlet 23 § kommunallagen.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/socialnamnden/2019-10-29/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/socialnamnden/mote-2019-10-29/protocol/protokoll-sn-2019-10-29pdf-57021?downloadMode=open",
+          "protocol_ref": "§89 SOCIALNAMNDEN 2019-10-29"
+        },
+        "step_id": "sn-89-beslut",
+        "type": "beslut",
+        "voting": null
+      }
+    ],
+    "title": "Sammanträdestider för Socialnämnden år 2020"
+  },
+  {
+    "category": "övrigt",
+    "diarienummer": "2018.204 SN",
+    "id": "a-2019-0192",
+    "initiativ_typ": "styrelseforslag",
+    "initiators": [],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "avgjort",
+    "steps": [
+      {
+        "date": "2019-10-29",
+        "decision": "bifall",
+        "instance": "socialnamnden",
+        "protocol_anteckning": [],
+        "quote": "Socialnämnden beslutar att reviderad delegationsordning gäller fr o m 2019-10-30.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/socialnamnden/2019-10-29/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/socialnamnden/mote-2019-10-29/protocol/protokoll-sn-2019-10-29pdf-57021?downloadMode=open",
+          "protocol_ref": "§90 SOCIALNAMNDEN 2019-10-29"
+        },
+        "step_id": "sn-90-beslut",
+        "type": "beslut",
+        "voting": {
+          "note": "Röstfördelning ej redovisad i protokollet",
+          "recorded": false
+        }
+      }
+    ],
+    "title": "Delegationsordning 2019"
+  },
+  {
+    "_link_flag": "Möjlig dubblett av a-2019-0043 (titel-likhet 1.00) — ej auto-sammanslagen",
+    "category": "ekonomi",
+    "diarienummer": "2019.039 SN",
+    "id": "a-2019-0193",
+    "initiativ_typ": "styrelseforslag",
+    "initiators": [],
+    "mandatperioder": [
+      "2018-2022"
+    ],
+    "status": "avgjort",
+    "steps": [
+      {
+        "date": "2019-10-29",
+        "decision": "bifall",
+        "instance": "socialnamnden",
+        "protocol_anteckning": [],
+        "quote": "Socialnämnden fastställer ekonomisk uppföljning för september 2019.",
+        "reservations": [],
+        "source": {
+          "archive_url": "git-pending:Knarrbyn/Kommundata-arkiv:data/raw/socialnamnden/2019-10-29/protokoll.pdf",
+          "pdf_url": "https://sammantradesportal.alingsas.se/committees/socialnamnden/mote-2019-10-29/protocol/protokoll-sn-2019-10-29pdf-57021?downloadMode=open",
+          "protocol_ref": "§91 SOCIALNAMNDEN 2019-10-29"
+        },
+        "step_id": "sn-91-beslut",
+        "type": "beslut",
+        "voting": {
+          "note": "Röstfördelning ej redovisad i protokollet",
+          "recorded": false
+        }
+      }
+    ],
+    "title": "Ekonomisk uppföljning 2019"
   }
 ]

@@ -1,0 +1,531 @@
+[
+  {
+    "arende": {
+      "title": "Förhöjd habiliteringsersättning 2019",
+      "initiativ_typ": "styrelseforslag",
+      "initiators": [],
+      "category": "vård-omsorg",
+      "status": "avgjort",
+      "diarienummer": "2019.283 VON",
+      "steps": [
+        {
+          "step_id": "von-98-beslut",
+          "instance": "vard-och-omsorgsnamnden",
+          "type": "beslut",
+          "date": "2019-11-18",
+          "quote": "Nämnden godkänner ytterligare höjning av habiliteringsbidraget med 1,0 mnkr. Nämnden godkänner vidare att höjningen utbetalas som ett engångsbelopp i december månad, och beräknas utifrån deltagandefrekvens under verksamhetsår 2019",
+          "decision": "bifall",
+          "voting": null,
+          "reservations": [],
+          "protocol_anteckning": [],
+          "source": {
+            "protocol_ref": "§98 VARD-OCH-OMSORGSNAMNDEN 2019-11-18",
+            "pdf_url": "https://sammantradesportal.alingsas.se/committees/vard-och-omsorgsnamnden/mote-2019-11-18/protocol/protokoll-skapad-von-2019-11-22-072145pdf-22617?downloadMode=open"
+          }
+        }
+      ]
+    },
+    "passed": false,
+    "checks": [
+      {
+        "step_id": "von-98-beslut",
+        "field": "quote",
+        "quote": "Nämnden godkänner ytterligare höjning av habiliteringsbidraget med 1,0 mnkr. Nämnden godkänner vidare att höjningen utbetalas som ett engångsbelopp i december månad, och beräknas utifrån deltagandefrekvens under verksamhetsår 2019",
+        "passed": false,
+        "reason": "KUNDE INTE ÅTERFINNAS ordagrant i källdokumentet — needs_review.json, publiceras EJ (R2)"
+      }
+    ]
+  },
+  {
+    "arende": {
+      "title": "Vård- och omsorgsnämndens taxor och avgifter inför 2020",
+      "initiativ_typ": "styrelseforslag",
+      "initiators": [],
+      "category": "ekonomi",
+      "status": "avgjort",
+      "diarienummer": "2019.288 VON",
+      "steps": [
+        {
+          "step_id": "von-99-beslut",
+          "instance": "vard-och-omsorgsnamnden",
+          "type": "beslut",
+          "date": "2019-11-18",
+          "quote": "Nämnden beslutar att låta avgifter som styrs av eller begränsas av maxtaxan, förändras i enlighet med maxtaxans förändring enligt tabell på sidan ett från 2020-01-01.",
+          "decision": "bifall",
+          "voting": null,
+          "reservations": [],
+          "protocol_anteckning": [],
+          "source": {
+            "protocol_ref": "§99 VARD-OCH-OMSORGSNAMNDEN 2019-11-18",
+            "pdf_url": "https://sammantradesportal.alingsas.se/committees/vard-och-omsorgsnamnden/mote-2019-11-18/protocol/protokoll-skapad-von-2019-11-22-072145pdf-22617?downloadMode=open"
+          }
+        }
+      ]
+    },
+    "passed": false,
+    "checks": [
+      {
+        "step_id": "von-99-beslut",
+        "field": "quote",
+        "quote": "Nämnden beslutar att låta avgifter som styrs av eller begränsas av maxtaxan, förändras i enlighet med maxtaxans förändring enligt tabell på sidan ett från 2020-01-01.",
+        "passed": false,
+        "reason": "KUNDE INTE ÅTERFINNAS ordagrant i källdokumentet — needs_review.json, publiceras EJ (R2)"
+      }
+    ]
+  },
+  {
+    "arende": {
+      "title": "Ej verkställda beslut SOL 2019",
+      "initiativ_typ": "styrelseforslag",
+      "initiators": [],
+      "category": "vård-omsorg",
+      "status": "avgjort",
+      "diarienummer": "2019.049 VÄN",
+      "steps": [
+        {
+          "step_id": "von-106-beslut",
+          "instance": "vard-och-omsorgsnamnden",
+          "type": "beslut",
+          "date": "2019-11-18",
+          "quote": "Vård och omsorgsnämnden antar förvaltningens kvartals- och individrapport för Q3 2019 som sitt svar till IVO. Vård och omsorgsnämnden beslutar att överlämna upprättad statistikrapport för Q3 2019 till kommunfullmäktige och revisorerna.",
+          "decision": "bifall",
+          "voting": null,
+          "reservations": [],
+          "protocol_anteckning": [],
+          "source": {
+            "protocol_ref": "§106 VARD-OCH-OMSORGSNAMNDEN 2019-11-18",
+            "pdf_url": "https://sammantradesportal.alingsas.se/committees/vard-och-omsorgsnamnden/mote-2019-11-18/protocol/protokoll-skapad-von-2019-11-22-072145pdf-22617?downloadMode=open"
+          }
+        }
+      ]
+    },
+    "passed": false,
+    "checks": [
+      {
+        "step_id": "von-106-beslut",
+        "field": "quote",
+        "quote": "Vård och omsorgsnämnden antar förvaltningens kvartals- och individrapport för Q3 2019 som sitt svar till IVO. Vård och omsorgsnämnden beslutar att överlämna upprättad statistikrapport för Q3 2019 till kommunfullmäktige och revisorerna.",
+        "passed": false,
+        "reason": "KUNDE INTE ÅTERFINNAS ordagrant i källdokumentet — needs_review.json, publiceras EJ (R2)"
+      }
+    ]
+  },
+  {
+    "arende": {
+      "title": "Sammanträdestider för Samhällsbyggnadsnämnden 2020",
+      "initiativ_typ": "styrelseforslag",
+      "initiators": [],
+      "category": "övrigt",
+      "status": "avgjort",
+      "diarienummer": "2019.465 SBN",
+      "steps": [
+        {
+          "step_id": "sbn-188-beslut",
+          "instance": "samhallsbyggnadsnamnden",
+          "type": "beslut",
+          "date": "2019-11-18",
+          "quote": "Samhällsbyggnadsnämndens sammanträdesdagar 2020 är följande:\nSBNau: 20 jan, 6 feb, 16 mars, 14 april, 4 maj, 8 juni, 17 aug, 14 sept, 12 okt, 9 nov, 7 dec\nSBN: 27 jan, 17 feb, 23 mars, 20 april, 11 maj, 15 juni, 24 aug, 21 sept, 19 okt, 16 nov, 14\ndec",
+          "decision": "bifall",
+          "voting": null,
+          "reservations": [],
+          "protocol_anteckning": [],
+          "source": {
+            "protocol_ref": "§188 SAMHALLSBYGGNADSNAMNDEN 2019-11-18",
+            "pdf_url": "https://sammantradesportal.alingsas.se/committees/samhallsbyggnadsnamnden/mote-2019-11-18/protocol/protokoll-sbn-2019-11-18pdf?downloadMode=open"
+          }
+        }
+      ]
+    },
+    "passed": false,
+    "checks": [
+      {
+        "step_id": "sbn-188-beslut",
+        "field": "quote",
+        "quote": "Samhällsbyggnadsnämndens sammanträdesdagar 2020 är följande:\nSBNau: 20 jan, 6 feb, 16 mars, 14 april, 4 maj, 8 juni, 17 aug, 14 sept, 12 okt, 9 nov, 7 dec\nSBN: 27 jan, 17 feb, 23 mars, 20 april, 11 maj, 15 juni, 24 aug, 21 sept, 19 okt, 16 nov, 14\ndec",
+        "passed": false,
+        "reason": "Citat överskrider 40 ord (51 ord) — se spec §4.2 R2"
+      }
+    ]
+  },
+  {
+    "arende": {
+      "title": "Detaljplan för Ingared, bostäder m.m. vid Ingaredsgatan 5 (fastigheten Ingared 5:230)",
+      "initiativ_typ": "styrelseforslag",
+      "initiators": [],
+      "category": "infrastruktur",
+      "status": "avgjort",
+      "diarienummer": "2017.201 SBN",
+      "steps": [
+        {
+          "step_id": "sbn-189-beslut",
+          "instance": "samhallsbyggnadsnamnden",
+          "type": "beslut",
+          "date": "2019-11-18",
+          "quote": "Samhällsbyggnadsnämnden antar \"Detaljplan för Ingared, bostäder m.m. vid Ingaredsgatan 5 (fastigheten Ingared 5:230)\" enligt plan- och bygglagen 5:27.",
+          "decision": "bifall",
+          "voting": null,
+          "reservations": [],
+          "protocol_anteckning": [],
+          "source": {
+            "protocol_ref": "§189 SAMHALLSBYGGNADSNAMNDEN 2019-11-18",
+            "pdf_url": "https://sammantradesportal.alingsas.se/committees/samhallsbyggnadsnamnden/mote-2019-11-18/protocol/protokoll-sbn-2019-11-18pdf?downloadMode=open"
+          }
+        }
+      ]
+    },
+    "passed": false,
+    "checks": [
+      {
+        "step_id": "sbn-189-beslut",
+        "field": "quote",
+        "quote": "Samhällsbyggnadsnämnden antar \"Detaljplan för Ingared, bostäder m.m. vid Ingaredsgatan 5 (fastigheten Ingared 5:230)\" enligt plan- och bygglagen 5:27.",
+        "passed": false,
+        "reason": "KUNDE INTE ÅTERFINNAS ordagrant i källdokumentet — needs_review.json, publiceras EJ (R2)"
+      }
+    ]
+  },
+  {
+    "arende": {
+      "title": "Upphävande av områdesbestämmelse (OB9) för Snasenvägen (Boråsen 1:7 & 1:10, Sågen 1:8 m.fl.)",
+      "initiativ_typ": "styrelseforslag",
+      "initiators": [],
+      "category": "infrastruktur",
+      "status": "avgjort",
+      "diarienummer": "2019.175 SBN",
+      "steps": [
+        {
+          "step_id": "sbn-190-beslut",
+          "instance": "samhallsbyggnadsnamnden",
+          "type": "beslut",
+          "date": "2019-11-18",
+          "quote": "Samhällsbyggnadsnämnden antar förslag till \"Upphävande av OB 9 Områdesbestämmelser för Sjöbäcken, Snasenvägen\" enligt plan- och bygglagen 5:27 (delegation från kommunfullmäktige i Reglemente för Samhällsbyggnadsnämnden).",
+          "decision": "bifall",
+          "voting": null,
+          "reservations": [],
+          "protocol_anteckning": [],
+          "source": {
+            "protocol_ref": "§190 SAMHALLSBYGGNADSNAMNDEN 2019-11-18",
+            "pdf_url": "https://sammantradesportal.alingsas.se/committees/samhallsbyggnadsnamnden/mote-2019-11-18/protocol/protokoll-sbn-2019-11-18pdf?downloadMode=open"
+          }
+        }
+      ]
+    },
+    "passed": false,
+    "checks": [
+      {
+        "step_id": "sbn-190-beslut",
+        "field": "quote",
+        "quote": "Samhällsbyggnadsnämnden antar förslag till \"Upphävande av OB 9 Områdesbestämmelser för Sjöbäcken, Snasenvägen\" enligt plan- och bygglagen 5:27 (delegation från kommunfullmäktige i Reglemente för Samhällsbyggnadsnämnden).",
+        "passed": false,
+        "reason": "KUNDE INTE ÅTERFINNAS ordagrant i källdokumentet — needs_review.json, publiceras EJ (R2)"
+      }
+    ]
+  },
+  {
+    "arende": {
+      "title": "Hästeryd 1:3, strandskyddsdispens (bygglov dnr 2018-0053)",
+      "initiativ_typ": "styrelseforslag",
+      "initiators": [],
+      "category": "miljö-klimat",
+      "status": "avgjort",
+      "diarienummer": "2019.255 SBN",
+      "steps": [
+        {
+          "step_id": "sbn-191-beslut",
+          "instance": "samhallsbyggnadsnamnden",
+          "type": "beslut",
+          "date": "2019-11-18",
+          "quote": "Samhällsbyggnadsnämnden beslutar att följande motivering, tillhörande tidigare fattat beslut om att bevilja strandskyddsdispens, ska översändas till Mark-och miljödomstolen:\n Det område som dispensen avser är väl avskilt från området närmast strandlinjen genom bebyggelse.",
+          "decision": "bifall",
+          "voting": null,
+          "reservations": [],
+          "protocol_anteckning": [],
+          "source": {
+            "protocol_ref": "§191 SAMHALLSBYGGNADSNAMNDEN 2019-11-18",
+            "pdf_url": "https://sammantradesportal.alingsas.se/committees/samhallsbyggnadsnamnden/mote-2019-11-18/protocol/protokoll-sbn-2019-11-18pdf?downloadMode=open"
+          }
+        }
+      ]
+    },
+    "passed": false,
+    "checks": [
+      {
+        "step_id": "sbn-191-beslut",
+        "field": "quote",
+        "quote": "Samhällsbyggnadsnämnden beslutar att följande motivering, tillhörande tidigare fattat beslut om att bevilja strandskyddsdispens, ska översändas till Mark-och miljödomstolen:\n Det område som dispensen avser är väl avskilt från området närmast strandlinjen genom bebyggelse.",
+        "passed": false,
+        "reason": "KUNDE INTE ÅTERFINNAS ordagrant i källdokumentet — needs_review.json, publiceras EJ (R2)"
+      }
+    ]
+  },
+  {
+    "arende": {
+      "title": "Ankaret 12, bygglov utvändig ändring av balkonger och cykelförråd (2018-0696)",
+      "initiativ_typ": "styrelseforslag",
+      "initiators": [],
+      "category": "infrastruktur",
+      "status": "pågående",
+      "diarienummer": "2019.477 SBN",
+      "steps": [
+        {
+          "step_id": "sbn-193-beslut",
+          "instance": "samhallsbyggnadsnamnden",
+          "type": "beslut",
+          "date": "2019-11-18",
+          "quote": "Samhällsbyggnadsnämnden återremitterar ärendet för beredning för omprövning av förvaltningens förslag till beslut, punkt 1.\nSamhällsbyggnadsnämnden bifaller förvaltningens förslag till beslut, punkt 2:\nBeviljande för den del av ansökan som avser bygglov för nybyggnad av fyra stycken cykelförråd med stöd av 9 kap. 30 § plan- och bygglagen (2010:900).",
+          "decision": "delvis",
+          "voting": {
+            "recorded": false,
+            "note": "Röstfördelning ej redovisad i protokollet"
+          },
+          "reservations": [
+            {
+              "parties": [
+                "s",
+                "mp",
+                "v"
+              ],
+              "quote": "Bo Olsson (S), Thomas Olofsson (S), Lars Larsson (S), Lennart Pettersson (S), Christian Wiberg (MP) och John Hedlund (V) reserverar sig mot beslutet att återremittera punkt 1."
+            }
+          ],
+          "protocol_anteckning": [],
+          "source": {
+            "protocol_ref": "§193 SAMHALLSBYGGNADSNAMNDEN 2019-11-18",
+            "pdf_url": "https://sammantradesportal.alingsas.se/committees/samhallsbyggnadsnamnden/mote-2019-11-18/protocol/protokoll-sbn-2019-11-18pdf?downloadMode=open"
+          }
+        }
+      ]
+    },
+    "passed": false,
+    "checks": [
+      {
+        "step_id": "sbn-193-beslut",
+        "field": "quote",
+        "quote": "Samhällsbyggnadsnämnden återremitterar ärendet för beredning för omprövning av förvaltningens förslag till beslut, punkt 1.\nSamhällsbyggnadsnämnden bifaller förvaltningens förslag till beslut, punkt 2:\nBeviljande för den del av ansökan som avser bygglov för nybyggnad av fyra stycken cykelförråd med stöd av 9 kap. 30 § plan- och bygglagen (2010:900).",
+        "passed": false,
+        "reason": "Citat överskrider 40 ord (48 ord) — se spec §4.2 R2"
+      },
+      {
+        "step_id": "sbn-193-beslut",
+        "field": "reservation[s+mp+v]",
+        "quote": "Bo Olsson (S), Thomas Olofsson (S), Lars Larsson (S), Lennart Pettersson (S), Christian Wiberg (MP) och John Hedlund (V) reserverar sig mot beslutet att återremittera punkt 1.",
+        "passed": true,
+        "reason": "Citat verifierat ordagrant mot källdokumentet"
+      }
+    ]
+  },
+  {
+    "arende": {
+      "title": "Kristina 4, bygglov tillbyggnad kontorsbyggnad och rivning av garage (2019-0270)",
+      "initiativ_typ": "styrelseforslag",
+      "initiators": [],
+      "category": "infrastruktur",
+      "status": "avgjort",
+      "diarienummer": "2019.519 SBN",
+      "steps": [
+        {
+          "step_id": "sbn-197-beslut",
+          "instance": "samhallsbyggnadsnamnden",
+          "type": "beslut",
+          "date": "2019-11-18",
+          "quote": "Ansökan om rivningslov för garage beviljas med stöd av 9 kap 34 § plan- och bygglagen (PBL). Avgiften för beslut om rivningslov efter avdragen rabatt är 2139 kr i enlighet med taxa fastställd av kommunfullmäktige.\nAnsökan om bygglov för tillbyggnad kontorsbyggnad beviljas med stöd av 9 kap 30 § PBL.",
+          "decision": "bifall",
+          "voting": null,
+          "reservations": [],
+          "protocol_anteckning": [],
+          "source": {
+            "protocol_ref": "§197 SAMHALLSBYGGNADSNAMNDEN 2019-11-18",
+            "pdf_url": "https://sammantradesportal.alingsas.se/committees/samhallsbyggnadsnamnden/mote-2019-11-18/protocol/protokoll-sbn-2019-11-18pdf?downloadMode=open"
+          }
+        }
+      ]
+    },
+    "passed": false,
+    "checks": [
+      {
+        "step_id": "sbn-197-beslut",
+        "field": "quote",
+        "quote": "Ansökan om rivningslov för garage beviljas med stöd av 9 kap 34 § plan- och bygglagen (PBL). Avgiften för beslut om rivningslov efter avdragen rabatt är 2139 kr i enlighet med taxa fastställd av kommunfullmäktige.\nAnsökan om bygglov för tillbyggnad kontorsbyggnad beviljas med stöd av 9 kap 30 § PBL.",
+        "passed": false,
+        "reason": "Citat överskrider 40 ord (50 ord) — se spec §4.2 R2"
+      }
+    ]
+  },
+  {
+    "arende": {
+      "title": "Partistöd 2020",
+      "initiativ_typ": "styrelseforslag",
+      "initiators": [],
+      "category": "demokrati",
+      "status": "pågående",
+      "diarienummer": "2019.696 KS",
+      "steps": [
+        {
+          "step_id": "ks-193-beslut",
+          "instance": "kommunstyrelsen",
+          "type": "beslut",
+          "date": "2019-11-11",
+          "quote": "Kommunstyrelsens förslag till kommunfullmäktige för beslut:\n1 .Partistöd för 2020 utbetalas enligt Regler för partistöd i Alingsås kommun;\nCenterpartiet 190 200 kr\nKristdemokraterna 142 300 kr\nLiberalerna 190 200 kr\nMiljöpartiet 118 350 kr\nModераterna 238 100 kr\nSocialdemokraterna 381 800 kr\nSverigedemokraterna 190 200 kr\nVänsterpartiet 142 300 kr",
+          "decision": "bifall",
+          "voting": {
+            "recorded": true,
+            "question": "Ja-röst för bifall till arbetsutskottets förslag. Nej-röst bifall till Glenn Petterssons ändringsförslag.",
+            "result": {
+              "ja": 13,
+              "nej": 2,
+              "avstar": 0
+            }
+          },
+          "reservations": [
+            {
+              "parties": [
+                "sd"
+              ],
+              "quote": "Glenn Pettersson (SD) och Boris Jernskiegg (SD) reserverar sig till förmån för eget förslag."
+            }
+          ],
+          "protocol_anteckning": [],
+          "source": {
+            "protocol_ref": "§193 KOMMUNSTYRELSEN 2019-11-11",
+            "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunstyrelsen/mote-2019-11-11/protocol/protokoll-for-ks-den-11-november-2019pdf-96947?downloadMode=open"
+          }
+        }
+      ]
+    },
+    "passed": false,
+    "checks": [
+      {
+        "step_id": "ks-193-beslut",
+        "field": "quote",
+        "quote": "Kommunstyrelsens förslag till kommunfullmäktige för beslut:\n1 .Partistöd för 2020 utbetalas enligt Regler för partistöd i Alingsås kommun;\nCenterpartiet 190 200 kr\nKristdemokraterna 142 300 kr\nLiberalerna 190 200 kr\nMiljöpartiet 118 350 kr\nModераterna 238 100 kr\nSocialdemokraterna 381 800 kr\nSverigedemokraterna 190 200 kr\nVänsterpartiet 142 300 kr",
+        "passed": false,
+        "reason": "Citat överskrider 40 ord (50 ord) — se spec §4.2 R2"
+      },
+      {
+        "step_id": "ks-193-beslut",
+        "field": "reservation[sd]",
+        "quote": "Glenn Pettersson (SD) och Boris Jernskiegg (SD) reserverar sig till förmån för eget förslag.",
+        "passed": true,
+        "reason": "Citat verifierat ordagrant mot källdokumentet"
+      }
+    ]
+  },
+  {
+    "arende": {
+      "title": "Delårsbokslut 2019 för Alingsås kommun",
+      "initiativ_typ": "styrelseforslag",
+      "initiators": [],
+      "category": "ekonomi",
+      "status": "avgjort",
+      "diarienummer": "2019.526 KS",
+      "steps": [
+        {
+          "step_id": "ks-198-beredning",
+          "instance": "kommunstyrelsen",
+          "type": "beredning",
+          "date": "2019-10-14",
+          "quote": "Kommunstyrelsen har den 14 oktober 2019, § 166 behandlat ärendet.",
+          "decision": null,
+          "voting": null,
+          "reservations": [],
+          "protocol_anteckning": [],
+          "source": {
+            "protocol_ref": "§198 KOMMUNFULLMAKTIGE 2019-10-30",
+            "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunfullmaktige/mote-2019-10-30/protocol/protokoll-for-kf-30-oktober-2019pdf-77890?downloadMode=open"
+          }
+        },
+        {
+          "step_id": "kf-198-beslut",
+          "instance": "kommunfullmaktige",
+          "type": "beslut",
+          "date": "2019-10-30",
+          "quote": "1. Delårsbokslut för Alingsås kommun godkänns. 2. De nämnder som prognostiserar underskott innevarande år ska aktivt verka för en ekonomi i balans till kommande år. 3. Barn- och ungdomsnämndens investeringsbudget utökas med 1,5 mnkr innevarande år. 4. Kommunstyrelsens investeringsbudget minskas med 1,5 mnkr innevarande år.",
+          "decision": "bifall",
+          "voting": null,
+          "reservations": [],
+          "protocol_anteckning": [],
+          "source": {
+            "protocol_ref": "§198 KOMMUNFULLMAKTIGE 2019-10-30",
+            "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunfullmaktige/mote-2019-10-30/protocol/protokoll-for-kf-30-oktober-2019pdf-77890?downloadMode=open"
+          }
+        }
+      ]
+    },
+    "passed": false,
+    "checks": [
+      {
+        "step_id": "ks-198-beredning",
+        "field": "quote",
+        "quote": "Kommunstyrelsen har den 14 oktober 2019, § 166 behandlat ärendet.",
+        "passed": true,
+        "reason": "Citat verifierat ordagrant mot källdokumentet"
+      },
+      {
+        "step_id": "kf-198-beslut",
+        "field": "quote",
+        "quote": "1. Delårsbokslut för Alingsås kommun godkänns. 2. De nämnder som prognostiserar underskott innevarande år ska aktivt verka för en ekonomi i balans till kommande år. 3. Barn- och ungdomsnämndens investeringsbudget utökas med 1,5 mnkr innevarande år. 4. Kommunstyrelsens investeringsbudget minskas med 1,5 mnkr innevarande år.",
+        "passed": false,
+        "reason": "Citat överskrider 40 ord (45 ord) — se spec §4.2 R2"
+      }
+    ]
+  },
+  {
+    "arende": {
+      "title": "Redovisning av obesvarade motioner 2019",
+      "initiativ_typ": "styrelseforslag",
+      "initiators": [],
+      "category": "demokrati",
+      "status": "avgjort",
+      "diarienummer": "2019.137 KS",
+      "steps": [
+        {
+          "step_id": "ks-205-beredning",
+          "instance": "kommunstyrelsen",
+          "type": "beredning",
+          "date": "2019-10-14",
+          "quote": "Kommunstyrelsen har den 14 oktober 2019, § 175 behandlat ärendet och lämnat följande förslag till kommunfullmäktige för beslut: Handläggningen ska fortsätta för följande motioner som är äldre än ett år",
+          "decision": "tillstyrker",
+          "voting": null,
+          "reservations": [],
+          "protocol_anteckning": [],
+          "source": {
+            "protocol_ref": "§205 KOMMUNFULLMAKTIGE 2019-10-30",
+            "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunfullmaktige/mote-2019-10-30/protocol/protokoll-for-kf-30-oktober-2019pdf-77890?downloadMode=open"
+          }
+        },
+        {
+          "step_id": "kf-205-beslut",
+          "instance": "kommunfullmaktige",
+          "type": "beslut",
+          "date": "2019-10-30",
+          "quote": "Handläggningen ska fortsätta för följande motioner som är äldre än ett år: -Motion angående införande av strukturerade riskanalyser inom dricksvattenförsörjning - Thomas Pettersson (C), 2016.813 KS -Motion angående utredning om placering av E20 - Anita Brodén (L), Kristina Grapenholm (L) och Per Palm (L), 2018.461 KS",
+          "decision": "bifall",
+          "voting": null,
+          "reservations": [],
+          "protocol_anteckning": [],
+          "source": {
+            "protocol_ref": "§205 KOMMUNFULLMAKTIGE 2019-10-30",
+            "pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunfullmaktige/mote-2019-10-30/protocol/protokoll-for-kf-30-oktober-2019pdf-77890?downloadMode=open"
+          }
+        }
+      ]
+    },
+    "passed": false,
+    "checks": [
+      {
+        "step_id": "ks-205-beredning",
+        "field": "quote",
+        "quote": "Kommunstyrelsen har den 14 oktober 2019, § 175 behandlat ärendet och lämnat följande förslag till kommunfullmäktige för beslut: Handläggningen ska fortsätta för följande motioner som är äldre än ett år",
+        "passed": true,
+        "reason": "Citat verifierat ordagrant mot källdokumentet"
+      },
+      {
+        "step_id": "kf-205-beslut",
+        "field": "quote",
+        "quote": "Handläggningen ska fortsätta för följande motioner som är äldre än ett år: -Motion angående införande av strukturerade riskanalyser inom dricksvattenförsörjning - Thomas Pettersson (C), 2016.813 KS -Motion angående utredning om placering av E20 - Anita Brodén (L), Kristina Grapenholm (L) och Per Palm (L), 2018.461 KS",
+        "passed": false,
+        "reason": "Citat överskrider 40 ord (46 ord) — se spec §4.2 R2"
+      }
+    ]
+  }
+]

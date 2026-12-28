@@ -1,8 +1,5 @@
 [
   {
-    "instance": "barn-och-ungdomsnamnden",
-    "date": "2019-11-26",
-    "protocol_pdf_url": "https://sammantradesportal.alingsas.se/committees/barn-och-ungdomsnamnden/mote-2019-11-26/protocol/protokoll-skapad-bun-2019-11-26-185618pdf-60828?downloadMode=open",
     "archive_url": null,
     "arende_ids": [
       "a-2019-0105",
@@ -17,12 +14,12 @@
       "a-2019-0114",
       "a-2019-0115"
     ],
-    "mandatperiod": "2018-2022"
+    "date": "2019-11-26",
+    "instance": "barn-och-ungdomsnamnden",
+    "mandatperiod": "2018-2022",
+    "protocol_pdf_url": "https://sammantradesportal.alingsas.se/committees/barn-och-ungdomsnamnden/mote-2019-11-26/protocol/protokoll-skapad-bun-2019-11-26-185618pdf-60828?downloadMode=open"
   },
   {
-    "instance": "barn-och-ungdomsnamnden",
-    "date": "2019-12-17",
-    "protocol_pdf_url": "https://sammantradesportal.alingsas.se/committees/barn-och-ungdomsnamnden/mote-2019-12-17/protocol/protokoll-skapad-bun-2019-12-19-151254pdf-61807?downloadMode=open",
     "archive_url": null,
     "arende_ids": [
       "a-2019-0044",
@@ -34,7 +31,10 @@
       "a-2019-0050",
       "a-2019-0051"
     ],
-    "mandatperiod": "2018-2022"
+    "date": "2019-12-17",
+    "instance": "barn-och-ungdomsnamnden",
+    "mandatperiod": "2018-2022",
+    "protocol_pdf_url": "https://sammantradesportal.alingsas.se/committees/barn-och-ungdomsnamnden/mote-2019-12-17/protocol/protokoll-skapad-bun-2019-12-19-151254pdf-61807?downloadMode=open"
   },
   {
     "archive_url": null,
@@ -1931,19 +1931,41 @@
   },
   {
     "instance": "kommunfullmaktige",
-    "date": "2019-11-27",
-    "protocol_pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunfullmaktige/mote-2019-11-27/protocol/protokoll-for-kf-den-27-november-2019pdf-85448?downloadMode=open",
+    "date": "2019-10-30",
+    "protocol_pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunfullmaktige/mote-2019-10-30/protocol/protokoll-for-kf-30-oktober-2019pdf-77890?downloadMode=open",
+    "archive_url": null,
+    "arende_ids": [
+      "a-2016-0001",
+      "a-2018-0003",
+      "a-2019-0177",
+      "a-2019-0178",
+      "a-2019-0179",
+      "a-2019-0180",
+      "a-2019-0181",
+      "a-2019-0182",
+      "a-2019-0183",
+      "a-2019-0184",
+      "a-2019-0185",
+      "a-2019-0186",
+      "a-2019-0187",
+      "a-2019-0188",
+      "a-2019-0189",
+      "a-2019-0190"
+    ],
+    "mandatperiod": "2018-2022"
+  },
+  {
     "archive_url": null,
     "arende_ids": [
       "a-2019-0103",
       "a-2019-0104"
     ],
-    "mandatperiod": "2018-2022"
+    "date": "2019-11-27",
+    "instance": "kommunfullmaktige",
+    "mandatperiod": "2018-2022",
+    "protocol_pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunfullmaktige/mote-2019-11-27/protocol/protokoll-for-kf-den-27-november-2019pdf-85448?downloadMode=open"
   },
   {
-    "instance": "kommunfullmaktige",
-    "date": "2019-12-11",
-    "protocol_pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunfullmaktige/mote-2019-12-11/protocol/protokoll-kf-11-december-2019pdf-45018?downloadMode=open",
     "archive_url": null,
     "arende_ids": [
       "a-2019-0082",
@@ -1955,7 +1977,10 @@
       "a-2019-0088",
       "a-2019-0089"
     ],
-    "mandatperiod": "2018-2022"
+    "date": "2019-12-11",
+    "instance": "kommunfullmaktige",
+    "mandatperiod": "2018-2022",
+    "protocol_pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunfullmaktige/mote-2019-12-11/protocol/protokoll-kf-11-december-2019pdf-45018?downloadMode=open"
   },
   {
     "archive_url": null,
@@ -3375,9 +3400,6 @@
     "protocol_pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunfullmaktige/mote-2026-11-25/protocol/protokoll-kf-2026-12-08pdf?downloadMode=open"
   },
   {
-    "instance": "kommunfullmaktige",
-    "date": "2026-12-09",
-    "protocol_pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunfullmaktige/mote-2026-12-09/protocol/protokoll-skapad-kf-2026-12-21-093039pdf?downloadMode=open",
     "archive_url": null,
     "arende_ids": [
       "a-2026-0522",
@@ -3400,12 +3422,51 @@
       "a-2026-0539",
       "a-2026-0540"
     ],
-    "mandatperiod": "2022-2026"
+    "date": "2026-12-09",
+    "instance": "kommunfullmaktige",
+    "mandatperiod": "2022-2026",
+    "protocol_pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunfullmaktige/mote-2026-12-09/protocol/protokoll-skapad-kf-2026-12-21-093039pdf?downloadMode=open"
   },
   {
     "instance": "kommunstyrelsen",
-    "date": "2019-12-09",
-    "protocol_pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunstyrelsen/mote-2019-12-09/protocol/protokoll-for-ks-den-9-december-2019pdf-49349?downloadMode=open",
+    "date": "2019-11-11",
+    "protocol_pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunstyrelsen/mote-2019-11-11/protocol/protokoll-for-ks-den-11-november-2019pdf-96947?downloadMode=open",
+    "archive_url": null,
+    "arende_ids": [
+      "a-2019-0174",
+      "a-2019-0175",
+      "a-2019-0176"
+    ],
+    "mandatperiod": "2018-2022"
+  },
+  {
+    "instance": "kommunstyrelsen",
+    "date": "2019-11-25",
+    "protocol_pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunstyrelsen/mote-2019-11-25/protocol/protokoll-ks-25-nov-2020pdf-89780?downloadMode=open",
+    "archive_url": null,
+    "arende_ids": [
+      "a-2018-0002",
+      "a-2019-0116",
+      "a-2019-0117",
+      "a-2019-0118",
+      "a-2019-0119",
+      "a-2019-0120",
+      "a-2019-0121",
+      "a-2019-0122",
+      "a-2019-0123",
+      "a-2019-0124",
+      "a-2019-0125",
+      "a-2019-0126",
+      "a-2019-0127",
+      "a-2019-0128",
+      "a-2019-0129",
+      "a-2019-0130",
+      "a-2019-0131",
+      "a-2019-0132"
+    ],
+    "mandatperiod": "2018-2022"
+  },
+  {
     "archive_url": null,
     "arende_ids": [
       "a-2019-0090",
@@ -3422,7 +3483,10 @@
       "a-2019-0101",
       "a-2019-0102"
     ],
-    "mandatperiod": "2018-2022"
+    "date": "2019-12-09",
+    "instance": "kommunstyrelsen",
+    "mandatperiod": "2018-2022",
+    "protocol_pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunstyrelsen/mote-2019-12-09/protocol/protokoll-for-ks-den-9-december-2019pdf-49349?downloadMode=open"
   },
   {
     "archive_url": null,
@@ -5486,6 +5550,27 @@
     "protocol_pdf_url": "https://sammantradesportal.alingsas.se/committees/kommunstyrelsen/mote-2026-12-14/protocol/protokoll-ks-2026-12-14-ss-218pdf?downloadMode=open"
   },
   {
+    "instance": "kultur-och-utbildningsnamnden",
+    "date": "2019-11-20",
+    "protocol_pdf_url": "https://sammantradesportal.alingsas.se/committees/kultur-och-utbildningsnamnden/mote-2019-11-20/protocol/protokoll-skapad-kun-2019-11-21-155026pdf?downloadMode=open",
+    "archive_url": null,
+    "arende_ids": [
+      "a-2019-0133",
+      "a-2019-0134",
+      "a-2019-0135",
+      "a-2019-0136",
+      "a-2019-0137",
+      "a-2019-0138",
+      "a-2019-0139",
+      "a-2019-0140",
+      "a-2019-0141",
+      "a-2019-0142",
+      "a-2019-0143",
+      "a-2019-0144"
+    ],
+    "mandatperiod": "2018-2022"
+  },
+  {
     "archive_url": null,
     "arende_ids": [
       "a-2019-0030",
@@ -6641,8 +6726,32 @@
   },
   {
     "instance": "samhallsbyggnadsnamnden",
-    "date": "2019-12-16",
-    "protocol_pdf_url": "https://sammantradesportal.alingsas.se/committees/samhallsbyggnadsnamnden/mote-2019-12-16/protocol/protokoll-sbn-2019-12-16pdf?downloadMode=open",
+    "date": "2019-11-18",
+    "protocol_pdf_url": "https://sammantradesportal.alingsas.se/committees/samhallsbyggnadsnamnden/mote-2019-11-18/protocol/protokoll-sbn-2019-11-18pdf?downloadMode=open",
+    "archive_url": null,
+    "arende_ids": [
+      "a-2019-0156",
+      "a-2019-0157",
+      "a-2019-0158",
+      "a-2019-0159",
+      "a-2019-0160",
+      "a-2019-0161",
+      "a-2019-0162",
+      "a-2019-0163",
+      "a-2019-0164",
+      "a-2019-0165",
+      "a-2019-0166",
+      "a-2019-0167",
+      "a-2019-0168",
+      "a-2019-0169",
+      "a-2019-0170",
+      "a-2019-0171",
+      "a-2019-0172",
+      "a-2019-0173"
+    ],
+    "mandatperiod": "2018-2022"
+  },
+  {
     "archive_url": null,
     "arende_ids": [
       "a-2019-0059",
@@ -6669,7 +6778,10 @@
       "a-2019-0080",
       "a-2019-0081"
     ],
-    "mandatperiod": "2018-2022"
+    "date": "2019-12-16",
+    "instance": "samhallsbyggnadsnamnden",
+    "mandatperiod": "2018-2022",
+    "protocol_pdf_url": "https://sammantradesportal.alingsas.se/committees/samhallsbyggnadsnamnden/mote-2019-12-16/protocol/protokoll-sbn-2019-12-16pdf?downloadMode=open"
   },
   {
     "archive_url": null,
@@ -7295,6 +7407,30 @@
     "instance": "samhallsbyggnadsnamnden",
     "mandatperiod": "2018-2022",
     "protocol_pdf_url": "https://sammantradesportal.alingsas.se/committees/samhallsbyggnadsnamnden/mote-2022-12-19/protocol/protokoll-sbn-2022-12-19-ssss-208-209-justeratpdf-55367?downloadMode=open"
+  },
+  {
+    "instance": "socialnamnden",
+    "date": "2019-10-29",
+    "protocol_pdf_url": "https://sammantradesportal.alingsas.se/committees/socialnamnden/mote-2019-10-29/protocol/protokoll-sn-2019-10-29pdf-57021?downloadMode=open",
+    "archive_url": null,
+    "arende_ids": [
+      "a-2019-0191",
+      "a-2019-0192",
+      "a-2019-0193"
+    ],
+    "mandatperiod": "2018-2022"
+  },
+  {
+    "instance": "socialnamnden",
+    "date": "2019-11-19",
+    "protocol_pdf_url": "https://sammantradesportal.alingsas.se/committees/socialnamnden/mote-2019-11-19/protocol/protokoll-sn-2019-11-19pdf-71739?downloadMode=open",
+    "archive_url": null,
+    "arende_ids": [
+      "a-2019-0145",
+      "a-2019-0146",
+      "a-2019-0147"
+    ],
+    "mandatperiod": "2018-2022"
   },
   {
     "archive_url": null,
@@ -8816,8 +8952,22 @@
   },
   {
     "instance": "vard-och-omsorgsnamnden",
-    "date": "2019-12-16",
-    "protocol_pdf_url": "https://sammantradesportal.alingsas.se/committees/vard-och-omsorgsnamnden/mote-2019-12-16/protocol/protokoll-skapad-von-2019-12-23-114455pdf-68743?downloadMode=open",
+    "date": "2019-11-18",
+    "protocol_pdf_url": "https://sammantradesportal.alingsas.se/committees/vard-och-omsorgsnamnden/mote-2019-11-18/protocol/protokoll-skapad-von-2019-11-22-072145pdf-22617?downloadMode=open",
+    "archive_url": null,
+    "arende_ids": [
+      "a-2019-0148",
+      "a-2019-0149",
+      "a-2019-0150",
+      "a-2019-0151",
+      "a-2019-0152",
+      "a-2019-0153",
+      "a-2019-0154",
+      "a-2019-0155"
+    ],
+    "mandatperiod": "2018-2022"
+  },
+  {
     "archive_url": null,
     "arende_ids": [
       "a-2019-0052",
@@ -8828,7 +8978,10 @@
       "a-2019-0057",
       "a-2019-0058"
     ],
-    "mandatperiod": "2018-2022"
+    "date": "2019-12-16",
+    "instance": "vard-och-omsorgsnamnden",
+    "mandatperiod": "2018-2022",
+    "protocol_pdf_url": "https://sammantradesportal.alingsas.se/committees/vard-och-omsorgsnamnden/mote-2019-12-16/protocol/protokoll-skapad-von-2019-12-23-114455pdf-68743?downloadMode=open"
   },
   {
     "archive_url": null,
